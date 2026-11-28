@@ -3077,7 +3077,7 @@
 },
 "eightfold:netflix.com:790300762468": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "eightfold:netflix.com:790300763299": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -5197,7 +5197,7 @@
 },
 "greenhouse:waymo:8301900": {
 "first_seen": "2026-10-20T05:36:42Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "greenhouse:waymo:8354166": {
 "first_seen": "2026-11-05T07:39:54Z",
@@ -6582,6 +6582,10 @@
 "himalayas:https://himalayas.app/companies/bright-vision-technologies/jobs/kubernetes-engineer-35759754": {
 "first_seen": "2026-11-14T07:20:42Z",
 "last_seen": "2026-11-18"
+},
+"himalayas:https://himalayas.app/companies/bright-vision-technologies/jobs/kubernetes-engineer-6234288948": {
+"first_seen": "2026-11-28T21:43:52Z",
+"last_seen": "2026-11-28"
 },
 "himalayas:https://himalayas.app/companies/bright-vision-technologies/jobs/kubernetes-engineer-6279891899": {
 "first_seen": "2026-11-20T21:51:00Z",
@@ -10131,6 +10135,10 @@
 "first_seen": "2026-11-17T08:50:08Z",
 "last_seen": "2026-11-28"
 },
+"himalayas:https://himalayas.app/companies/positron-ai/jobs/production-systems-engineer-llm-inference-appliances-mid-senior": {
+"first_seen": "2026-11-28T21:43:52Z",
+"last_seen": "2026-11-28"
+},
 "himalayas:https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/senior-software-development-engineer-core-infrastructure": {
 "first_seen": "2026-10-22T18:25:58Z",
 "last_seen": "2026-10-24"
@@ -11267,6 +11275,10 @@
 "first_seen": "2026-10-19T19:46:42Z",
 "last_seen": "2026-11-20"
 },
+"himalayas:https://himalayas.app/companies/travoom/jobs/principal-backend-architect-rust-distributed-systems": {
+"first_seen": "2026-11-28T21:43:52Z",
+"last_seen": "2026-11-28"
+},
 "himalayas:https://himalayas.app/companies/trbitix/jobs/cloud-devops-engineer": {
 "first_seen": "2026-10-14T18:25:44Z",
 "last_seen": "2026-11-01"
@@ -12183,6 +12195,10 @@
 "first_seen": "2026-11-27T22:39:44Z",
 "last_seen": "2026-11-28"
 },
+"jobicy:164643": {
+"first_seen": "2026-11-28T21:43:52Z",
+"last_seen": "2026-11-28"
+},
 "lever:zoox:1825c7df-ea96-4a2d-b57b-609a61300382": {
 "first_seen": "2026-11-14T07:20:42Z",
 "last_seen": "2026-11-28"
@@ -12333,7 +12349,7 @@
 },
 "oracle:eeho.fa.us2.oraclecloud.com:336142": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "oracle:eeho.fa.us2.oraclecloud.com:336278": {
 "first_seen": "2026-10-13T20:11:39Z",
@@ -12705,7 +12721,7 @@
 },
 "oracle:eeho.fa.us2.oraclecloud.com:344032": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "oracle:eeho.fa.us2.oraclecloud.com:344037": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -12853,7 +12869,7 @@
 },
 "oracle:eeho.fa.us2.oraclecloud.com:346672": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "oracle:eeho.fa.us2.oraclecloud.com:346794": {
 "first_seen": "2026-10-13T20:11:39Z",
@@ -13477,15 +13493,15 @@
 },
 "role:adobe|principal architect distributed systems and agentic ai security governance": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:adobe|senior ai systems engineer c++ applied ai": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:adobe|senior backend engineer cloud platform": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:advisiondevelopment|devops platform engineer": {
 "first_seen": "2026-11-05T07:39:54Z",
@@ -15113,7 +15129,7 @@
 },
 "role:brightvision|kubernetes engineer": {
 "first_seen": "2026-11-06T07:35:29Z",
-"last_seen": "2026-11-25"
+"last_seen": "2026-11-28"
 },
 "role:brightvision|kubernetes service engineer": {
 "first_seen": "2026-10-18T05:21:21Z",
@@ -15757,7 +15773,7 @@
 },
 "role:cisco|ai infrastructure technical systems engineer hybrid": {
 "first_seen": "2026-10-23T05:39:16Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:cisco|ai llmops engineering technical leader": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -15765,7 +15781,7 @@
 },
 "role:cisco|ai observability engineering technical leader": {
 "first_seen": "2026-10-28T06:32:39Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:cisco|ai researcher infrastructure 3 united states engineer cpo aiswp etr": {
 "first_seen": "2026-11-04T20:44:14Z",
@@ -15777,7 +15793,7 @@
 },
 "role:cisco|lead site reliability engineer fedramp thousandeyes": {
 "first_seen": "2026-10-18T17:09:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:cisco|platform software engineer ai machine learning and gpu infrastructure": {
 "first_seen": "2026-10-22T18:25:58Z",
@@ -15797,11 +15813,11 @@
 },
 "role:cisco|senior site reliability engineer observability": {
 "first_seen": "2026-10-12T22:02:31Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:cisco|senior site reliability engineer production engineer thousandeyes": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:cisco|senior site reliability engineer site reliability engineer": {
 "first_seen": "2026-10-16T05:20:42Z",
@@ -15837,7 +15853,7 @@
 },
 "role:cisco|site reliability engineering technical leader": {
 "first_seen": "2026-11-24T23:32:58Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:cisco|software engineer cloud platform splunk": {
 "first_seen": "2026-10-15T05:28:23Z",
@@ -15877,7 +15893,7 @@
 },
 "role:cisco|technical leader site reliability engineer go development": {
 "first_seen": "2026-10-16T05:20:42Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:cisco|technical leader software engineering agentic ai platform identity and security": {
 "first_seen": "2026-10-22T05:40:45Z",
@@ -18303,6 +18319,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-28"
 },
+"role:godaddy|senior ceph storage engineer site reliability engineer": {
+"first_seen": "2026-11-28T21:43:52Z",
+"last_seen": "2026-11-28"
+},
 "role:gofasti|1150 senior data platform architect palantir foundry and databricks integratio": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-10-15"
@@ -18589,7 +18609,7 @@
 },
 "role:hpe|c++ compiler developer": {
 "first_seen": "2026-11-06T20:23:22Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:hpe|devops engineer hpe networking": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -18597,7 +18617,7 @@
 },
 "role:hpe|devops engineer sunnyvale ca": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:hpe|hpc and ai performance engineer": {
 "first_seen": "2026-11-16T07:37:50Z",
@@ -18609,31 +18629,31 @@
 },
 "role:hpe|kernel developer": {
 "first_seen": "2026-11-10T08:00:15Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:hpe|l and d training support": {
 "first_seen": "2026-10-29T19:29:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:hpe|linux systems administrator hpc ai wi mn tx ca": {
 "first_seen": "2026-11-24T01:39:02Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:hpe|senior presales technical architect compute cloud solution provider": {
 "first_seen": "2026-11-02T22:42:24Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:hpe|site reliability engineer": {
 "first_seen": "2026-11-10T08:00:15Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:hpe|slingshot platform engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:hpe|technical cloud architect virtualization and cloud infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:hudsonmanpower|senior infrastructure pm": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -20529,7 +20549,7 @@
 },
 "role:netflix|software engineer 5 training platform ai platform": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:netflix|software engineer 5 tv developer lifecycle test infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -20829,7 +20849,7 @@
 },
 "role:nvidia|ai compute engineer nvis": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|ai gpu power architect new college grad 2026": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -20837,7 +20857,7 @@
 },
 "role:nvidia|ai infrastructure engineer nvis": {
 "first_seen": "2026-11-26T22:59:46Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|c++ software engineer infrastructure tools new college grad 2027": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -20845,7 +20865,7 @@
 },
 "role:nvidia|data and platform engineer": {
 "first_seen": "2026-11-21T20:32:58Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|datacenter gpu power architect": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -20857,7 +20877,7 @@
 },
 "role:nvidia|distinguished engineer end to end scaling performance architecture": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|distinguished engineer production engineering data center automation": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -20869,7 +20889,7 @@
 },
 "role:nvidia|dsx infrastructure integration engineer": {
 "first_seen": "2026-11-03T20:32:37Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|emulation front end infrastructure engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -20885,27 +20905,27 @@
 },
 "role:nvidia|gpu pcie and boot architect new college grad 2027": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|gpu performance profiling engineer": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|gpu sw security engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|gpu sw security psirt lead": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|gpu system and scheduling architect new college grad 2026": {
 "first_seen": "2026-11-03T20:32:37Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|gpu system performance architect": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|growth engineer developer platform": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -20921,7 +20941,7 @@
 },
 "role:nvidia|hpc middleware developer": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|hpc operations engineer eda infrastructure": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -20929,7 +20949,7 @@
 },
 "role:nvidia|hpc performance engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|implementation methodology engineer gpu": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -20937,7 +20957,7 @@
 },
 "role:nvidia|inference performance engineer agent driven inference optimization": {
 "first_seen": "2026-11-10T08:00:15Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|lead principal engineer enterprise agentic ai platform": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -20949,15 +20969,15 @@
 },
 "role:nvidia|mlops senior lead engineer": {
 "first_seen": "2026-11-19T22:08:10Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|network site reliability engineer": {
 "first_seen": "2026-11-04T07:12:43Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|performance engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|performance engineer deep learning": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -20969,19 +20989,19 @@
 },
 "role:nvidia|principal ai and machine learning infrastructure software engineer gpu clusters": {
 "first_seen": "2026-10-15T05:28:23Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|principal architect accelerated computing": {
 "first_seen": "2026-10-21T05:37:26Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|principal data and platform engineer dgx cloud": {
 "first_seen": "2026-11-09T23:23:01Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|principal engineer cuda umd gpu kernel scheduling": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|principal engineer enterprise content and ai data platform": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -20993,11 +21013,11 @@
 },
 "role:nvidia|principal gpu memory architect": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|principal high performance llm training engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|principal linux kernel engineer nvidia cpu server platforms": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21005,15 +21025,15 @@
 },
 "role:nvidia|principal site reliability engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|principal software engineer at scale reliability and fleet intelligence csp engagements": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|principal software engineer cloud infrastructure": {
 "first_seen": "2026-11-10T08:00:15Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|principal software engineer compute infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21033,7 +21053,7 @@
 },
 "role:nvidia|principal software engineer rack scale systems infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|product engineer developer platform": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21049,19 +21069,19 @@
 },
 "role:nvidia|security engineer gpu kernel driver": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior accelerated computing architect": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior ai and hpc observability engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior ai compiler engineer algorithms and code generation": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior ai compute engineer nvis": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -21073,7 +21093,7 @@
 },
 "role:nvidia|senior ai infrastructure engineer eda infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior ai systems and algorithms engineer": {
 "first_seen": "2026-11-02T22:42:24Z",
@@ -21089,15 +21109,15 @@
 },
 "role:nvidia|senior ai training performance architect": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior application engineer hpc and ai for physics": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior applied power architect gpu": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior applied research scientist gpu native numerical algorithms": {
 "first_seen": "2026-11-06T07:35:29Z",
@@ -21105,7 +21125,7 @@
 },
 "role:nvidia|senior architect model performance and post training": {
 "first_seen": "2026-10-14T05:41:11Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior automation infrastructure engineer": {
 "first_seen": "2026-11-20T07:57:00Z",
@@ -21113,7 +21133,7 @@
 },
 "role:nvidia|senior cloud platform engineer ai education systems": {
 "first_seen": "2026-11-16T23:19:52Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior code generator compiler engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -21121,27 +21141,27 @@
 },
 "role:nvidia|senior compiler engineer": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior compiler engineer agentic compiler systems": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior compiler engineer ai": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior compiler engineer ai inference platforms": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior compiler engineer backend gpu": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior compiler engineer gpu compute": {
 "first_seen": "2026-10-21T05:37:26Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior compiler engineer infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21149,15 +21169,15 @@
 },
 "role:nvidia|senior compiler engineer network programmability": {
 "first_seen": "2026-11-18T08:13:05Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior compiler engineer rust gpu": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior compiler optimization engineer mlir": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior compute platform engineer lsf eda infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21165,7 +21185,7 @@
 },
 "role:nvidia|senior compute system software engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior cpu compiler engineer hpc": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -21181,7 +21201,7 @@
 },
 "role:nvidia|senior deep learning compiler engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior deep learning compiler engineer hw sw codesign": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -21197,11 +21217,11 @@
 },
 "role:nvidia|senior deep learning software infrastructure engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior devops and infrastructure engineer": {
 "first_seen": "2026-11-20T21:51:00Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior devops engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21213,19 +21233,19 @@
 },
 "role:nvidia|senior devtech compute engineer compression and data processing": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior dgx cloud ai infrastructure software engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior dl compiler engineer cuda tile": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior dl compiler engineer cuda tile lpu": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior engineer dgx cloud resilience engineering data platform": {
 "first_seen": "2026-11-09T23:23:01Z",
@@ -21233,11 +21253,11 @@
 },
 "role:nvidia|senior field application engineer ai compute systems": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior field applications engineer ai infrastructure build execution": {
 "first_seen": "2026-10-14T18:25:44Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior fortran compiler engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -21245,11 +21265,11 @@
 },
 "role:nvidia|senior gpu architect": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior gpu architect deep learning": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior gpu architect performance and yield optimization": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21257,7 +21277,7 @@
 },
 "role:nvidia|senior gpu architect simulation systemc tlm": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior gpu compiler development engineer": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -21265,15 +21285,15 @@
 },
 "role:nvidia|senior gpu compiler engineer": {
 "first_seen": "2026-10-16T05:20:42Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior gpu functional modeling architect": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior gpu memory architect": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior gpu memory system architect": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21281,7 +21301,7 @@
 },
 "role:nvidia|senior gpu pcie and boot architect": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior gpu supercomputer scheduler engineer": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -21289,11 +21309,11 @@
 },
 "role:nvidia|senior gpu system architect": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior gpu system software engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior gpu validation engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21301,11 +21321,11 @@
 },
 "role:nvidia|senior high performance llm training engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior hpc ai cluster engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior hpc and lsf operations developer eda infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21321,11 +21341,11 @@
 },
 "role:nvidia|senior hpc architect automation and at scale deployment": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior hpc architect identity and security at scale": {
 "first_seen": "2026-11-24T01:39:02Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior hpc performance engineer": {
 "first_seen": "2026-10-14T18:25:44Z",
@@ -21333,15 +21353,15 @@
 },
 "role:nvidia|senior hpc storage engineer eda infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior inference engineer gpu kernel optimization": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior infrastructure automation engineer compute platform eda infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior infrastructure engineer ai automation observability and monitoring": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21353,39 +21373,39 @@
 },
 "role:nvidia|senior infrastructure engineer infrastructure security and core services": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior infrastructure security engineer eda clusters": {
 "first_seen": "2026-10-21T05:37:26Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior linux kernel systems software engineer csp engagements": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior linux systems engineer eda infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior llvm compiler engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior machine learning applications and compiler engineer lpx": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior machine learning engineer accelerated apache spark": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior math libraries engineer ai and hpc": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior mep engineer datacenter lab infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior mlops engineer dsx enablement": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -21393,23 +21413,23 @@
 },
 "role:nvidia|senior network reliability engineer dgx cloud": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior performance compiler engineer triton": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior performance engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior performance engineer deep learning": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior performance engineer dgx cloud": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior platform engineer enterprise products": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21417,7 +21437,7 @@
 },
 "role:nvidia|senior power and performance engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior product architect kubernetes based ai infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21425,11 +21445,11 @@
 },
 "role:nvidia|senior production engineer dgx cloud": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior production engineer object store dgx cloud": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior release infrastructure architect": {
 "first_seen": "2026-10-31T18:20:53Z",
@@ -21437,11 +21457,11 @@
 },
 "role:nvidia|senior reliability engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior research engineer foundation model training infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior site reliability engineer": {
 "first_seen": "2026-10-27T19:19:54Z",
@@ -21457,11 +21477,11 @@
 },
 "role:nvidia|senior site reliability engineer distributed storage": {
 "first_seen": "2026-11-19T22:08:10Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior site reliability engineer kubernetes platform": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior site reliability engineer storage": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21469,7 +21489,7 @@
 },
 "role:nvidia|senior software architect ai systems and networking": {
 "first_seen": "2026-10-29T19:29:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior software architect gpu networking": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21477,15 +21497,15 @@
 },
 "role:nvidia|senior software development engineer neural graph infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior software engineer accelerated kubernetes runtime team": {
 "first_seen": "2026-11-09T23:23:01Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior software engineer accelerated quantum chemistry and cuest": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior software engineer ai agent compute": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -21493,7 +21513,7 @@
 },
 "role:nvidia|senior software engineer ai compute scheduling": {
 "first_seen": "2026-11-10T20:48:18Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior software engineer ai inference performance": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21501,7 +21521,7 @@
 },
 "role:nvidia|senior software engineer ai infrastructure solutions": {
 "first_seen": "2026-10-23T05:39:16Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior software engineer aiops and observability": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21513,7 +21533,7 @@
 },
 "role:nvidia|senior software engineer bare metal infrastructure dgx cloud": {
 "first_seen": "2026-10-28T19:26:30Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior software engineer cloud infrastructure": {
 "first_seen": "2026-10-14T05:41:11Z",
@@ -21525,7 +21545,7 @@
 },
 "role:nvidia|senior software engineer cluster networking": {
 "first_seen": "2026-10-14T18:25:44Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior software engineer core infrastructure services dgx cloud": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21533,15 +21553,15 @@
 },
 "role:nvidia|senior software engineer cuda umd gpu kernel scheduling": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior software engineer cuda umd graphs and gpu sharing": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior software engineer dgx cloud ai infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior software engineer dgx cloud production engineering": {
 "first_seen": "2026-10-14T05:41:11Z",
@@ -21549,15 +21569,15 @@
 },
 "role:nvidia|senior software engineer distributed systems": {
 "first_seen": "2026-11-19T22:08:10Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior software engineer distributed systems engineer eda infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior software engineer distributed systems engineering dgx cloud": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior software engineer distributed systems nim factory": {
 "first_seen": "2026-11-02T22:42:24Z",
@@ -21569,11 +21589,11 @@
 },
 "role:nvidia|senior software engineer gpu": {
 "first_seen": "2026-10-12T22:02:31Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior software engineer gpu code generation for machine learning inference": {
 "first_seen": "2026-10-21T18:31:58Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior software engineer infrastructure and tooling driveos": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21597,7 +21617,7 @@
 },
 "role:nvidia|senior software engineer platform engineering eda infrastructure": {
 "first_seen": "2026-11-11T07:32:01Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior software engineer rl post training frameworks": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -21605,19 +21625,19 @@
 },
 "role:nvidia|senior software engineer site reliability engineer and production engineering dgx cloud": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior software engineer system validation eda infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior software engineer virtualization and linux kernel": {
 "first_seen": "2026-10-23T05:39:16Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior software performance engineer autonomous vehicles": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior staff client platform engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21629,19 +21649,19 @@
 },
 "role:nvidia|senior storage infrastructure software engineer eda infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior storage platform engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior storage production engineer dgx cloud": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior system and scheduling architect gpu": {
 "first_seen": "2026-10-24T05:15:35Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior system reliability engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21649,67 +21669,67 @@
 },
 "role:nvidia|senior system software engineer agentic inference dynamo": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior system software engineer agentic kernel development": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior system software engineer dgx cloud ai infrastructure": {
 "first_seen": "2026-11-07T06:46:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior system software engineer dynamo triton inference server": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior system software engineer gpu performance": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior system software engineer gpu performance profiling": {
 "first_seen": "2026-11-20T21:51:00Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior system software engineer gpu server": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior system software engineer gpu sw": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior systems performance engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior systems software engineer accelerated kubernetes performance and scale dgx cloud": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior systems software engineer accelerated spark applications": {
 "first_seen": "2026-10-19T19:46:42Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior systems software engineer compute stack acceleration": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior systems software engineer containers and kubernetes": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior systems software engineer containers kubernetes and confidential computing": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior systems software engineer eda infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior systems software engineer gpu diagnostics": {
 "first_seen": "2026-10-13T20:11:39Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior systems software engineer gpu fleet telemetry": {
 "first_seen": "2026-10-20T05:36:42Z",
@@ -21717,15 +21737,15 @@
 },
 "role:nvidia|senior systems software engineer gpu performance at scale": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior systems software engineer gpu software": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior systems software engineer infrastructure": {
 "first_seen": "2026-10-16T05:20:42Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior systems software engineer kubernetes node lifecycle dgx cloud": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -21737,23 +21757,23 @@
 },
 "role:nvidia|senior technical support lead ethernet and ai infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior technical trainer and content developer ai compute systems": {
 "first_seen": "2026-11-24T10:43:10Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior technical training lead nci program": {
 "first_seen": "2026-11-21T20:32:58Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|senior test infrastructure engineer": {
 "first_seen": "2026-11-02T22:42:24Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|software devops engineer networking": {
 "first_seen": "2026-10-27T05:53:37Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|software engineer dgx cloud ai infrastructure": {
 "first_seen": "2026-10-16T05:20:42Z",
@@ -21761,19 +21781,19 @@
 },
 "role:nvidia|software engineer dl kernel libraries new college grad 2027": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|software engineer site reliability engineer and production engineering dgx cloud": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|software engineer technical lead performance data platform": {
 "first_seen": "2026-10-30T06:43:54Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|staff cloud infrastructure engineer it cloud foundation": {
 "first_seen": "2026-11-19T22:08:10Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvidia|staff site reliability engineer ai platform runtime": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -21781,7 +21801,7 @@
 },
 "role:nvidia|systems software engineer infrastructure": {
 "first_seen": "2026-10-22T18:25:58Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:nvisioninfotech|devops consultant": {
 "first_seen": "2026-11-17T22:13:03Z",
@@ -23165,6 +23185,10 @@
 },
 "role:positron|performance modeling engineer ai inference deployments senior principal": {
 "first_seen": "2026-11-17T08:50:08Z",
+"last_seen": "2026-11-28"
+},
+"role:positron|production systems engineer llm inference appliances mid senior": {
+"first_seen": "2026-11-28T21:43:52Z",
 "last_seen": "2026-11-28"
 },
 "role:pradeepitconsultingservicespvt|senior software development engineer core infrastructure": {
@@ -25899,6 +25923,10 @@
 "first_seen": "2026-10-19T19:46:42Z",
 "last_seen": "2026-11-20"
 },
+"role:travoom|principal backend architect rust and distributed systems": {
+"first_seen": "2026-11-28T21:43:52Z",
+"last_seen": "2026-11-28"
+},
 "role:trbitix|cloud devops engineer": {
 "first_seen": "2026-10-14T18:25:44Z",
 "last_seen": "2026-11-01"
@@ -26445,7 +26473,7 @@
 },
 "role:waymo|staff machine learning accelerator architect": {
 "first_seen": "2026-10-20T05:36:42Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:waymo|staff machine learning engineer ai infrastructure": {
 "first_seen": "2026-11-05T21:03:30Z",
@@ -26545,15 +26573,15 @@
 },
 "role:workday|p2 site reliability engineer and platform engineer sana search": {
 "first_seen": "2026-11-05T07:39:54Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:workday|principal dataops engineer devops for data": {
 "first_seen": "2026-10-30T19:06:55Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:workday|principal distributed systems engineer": {
 "first_seen": "2026-10-23T05:39:16Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:workday|principal distributed systems engineer observability": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -26561,7 +26589,7 @@
 },
 "role:workday|principal forward deployed engineer fde developer platform": {
 "first_seen": "2026-11-06T20:23:22Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:workday|senior devops engineer": {
 "first_seen": "2026-10-26T19:52:07Z",
@@ -26569,7 +26597,7 @@
 },
 "role:workday|senior forward deployed engineer fde developer platform": {
 "first_seen": "2026-11-06T20:23:22Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:workday|senior principal architect ai platform": {
 "first_seen": "2026-10-27T05:53:37Z",
@@ -26577,11 +26605,11 @@
 },
 "role:workday|senior principal architect observability": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:workday|senior software development engineer core platform integration": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:workday|senior software engineer distributed systems": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -26589,7 +26617,7 @@
 },
 "role:workday|software development engineer distributed systems": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:workday|software engineer senior software engineer ai platform agent cell": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -26965,15 +26993,15 @@
 },
 "role:zillow|senior applied scientist post training": {
 "first_seen": "2026-10-21T05:37:26Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:zillow|senior enterprise ai platform administrator": {
 "first_seen": "2026-11-16T07:37:50Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:zillow|senior software development engineer platform engineering": {
 "first_seen": "2026-11-17T22:13:03Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "role:zingtree|senior devops platform reliability engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -27569,15 +27597,15 @@
 },
 "workday:adobe:/job/San-Jose/Principal-AI-Systems-Engineer---C-----Applied-AI_R170076": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:adobe:/job/San-Jose/Principal-Architect---Security--Privacy-and-Governance-in-Large-scale-Enterprise-Agentic-AI-Solutions_R171198": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:adobe:/job/San-Jose/Senior-Backend-Engineer---Cloud-Platform_R168509": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:autodesk:/job/Idaho-USA---Remote/Senior-Site-Reliability-Engineer_26WD99276-2": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -27605,7 +27633,7 @@
 },
 "workday:cisco:/job/Glendale-California-US/Site-Reliability-Engineering-Technical-Leader_2031554": {
 "first_seen": "2026-11-24T23:32:58Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:cisco:/job/Irvine-California-US/Site-Reliability-Engineering-Technical-Leader_2022910-1": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -27613,7 +27641,7 @@
 },
 "workday:cisco:/job/Milpitas-California-US/AI-Observability-Engineering-Technical-Leader_2029203": {
 "first_seen": "2026-10-28T06:32:39Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:cisco:/job/Milpitas-California-US/Senior-Software-Engineer---AI-Cluster-Networking-Performance-Engineer_2025213": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -27629,7 +27657,7 @@
 },
 "workday:cisco:/job/RTP-North-Carolina-US/AI-Infrastructure-Technical-Systems-Engineer_2026031": {
 "first_seen": "2026-10-23T05:39:16Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:cisco:/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Full-Time----United-States_2028788": {
 "first_seen": "2026-10-15T05:28:23Z",
@@ -27645,11 +27673,11 @@
 },
 "workday:cisco:/job/San-Francisco-California-US/Lead-Site-Reliability-Engineer--FedRAMP---ThousandEyes-Hybrid-_2026074": {
 "first_seen": "2026-10-18T17:09:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:cisco:/job/San-Francisco-California-US/Senior-Site-Reliability-Engineer---Observability_2028160": {
 "first_seen": "2026-10-12T22:02:31Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:cisco:/job/San-Francisco-California-US/Senior-Site-Reliability-Engineer--Hybrid-_2028475": {
 "first_seen": "2026-10-31T18:20:53Z",
@@ -27657,7 +27685,7 @@
 },
 "workday:cisco:/job/San-Francisco-California-US/Senior-Site-Reliability-Engineer--Production-Engineer---ThousandEyes_2019204": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:cisco:/job/San-Francisco-California-US/Senior-Site-Reliability-Engineer--SRE---Hybrid-_2020207-1": {
 "first_seen": "2026-10-16T05:20:42Z",
@@ -27665,7 +27693,7 @@
 },
 "workday:cisco:/job/San-Francisco-California-US/Site-Reliability-Engineering-Technical-Leader_2025037-1": {
 "first_seen": "2026-10-16T05:20:42Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:cisco:/job/San-Francisco-California-US/Staff-Site-Reliability-Engineer--SRE---Hybrid-_2020208-1": {
 "first_seen": "2026-10-16T05:20:42Z",
@@ -27737,23 +27765,23 @@
 },
 "workday:hpe:/job/Bloomington-Minnesota-United-States-of-America/Slingshot-Platform-Engineer_1214304-2": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:hpe:/job/Chippewa-Falls-Wisconsin-United-States-of-America/Linux-Systems-Administrator-HPC-AI--WI--MN--TX--CA-_1217411-2": {
 "first_seen": "2026-11-24T01:39:02Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:hpe:/job/Ft-Collins-Colorado-United-States-of-America/C---Compiler-Developer_1217583-2": {
 "first_seen": "2026-11-06T20:23:22Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:hpe:/job/Ft-Collins-Colorado-United-States-of-America/Kernel-Developer_1217585-2": {
 "first_seen": "2026-11-10T08:00:15Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:hpe:/job/Ft-Collins-Colorado-United-States-of-America/Principal-Cloud-Developer_1201564-2": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:hpe:/job/Milpitas-California-United-States-of-America/HPE-Labs---Senior-Software-Engineer---Integrated-HPC---Quantum-Solutions_1207366-1": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -27765,11 +27793,11 @@
 },
 "workday:hpe:/job/San-Jose-California-United-States-of-America/L-D-Training-Support_1218034": {
 "first_seen": "2026-10-29T19:29:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:hpe:/job/San-Jose-California-United-States-of-America/Senior-Presales-Technical-Architect---Compute---Cloud-Solution-Provider_1216315-2": {
 "first_seen": "2026-11-02T22:42:24Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:hpe:/job/San-Jose-California/HPC---AI-Performance-Engineer_1206826-3": {
 "first_seen": "2026-11-16T07:37:50Z",
@@ -27777,11 +27805,11 @@
 },
 "workday:hpe:/job/Sunnyvale-California-United-States-of-America/DevOps-Engineer--Sunnyvale--CA-_1213659-2": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:hpe:/job/Sunnyvale-California-United-States-of-America/Site-Reliability-Engineer_1217883-1": {
 "first_seen": "2026-11-10T08:00:15Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:intel:/job/US-California-Folsom/GPU-Logic-Design-Engineer_JR0288429": {
 "first_seen": "2026-10-30T06:43:54Z",
@@ -27841,7 +27869,7 @@
 },
 "workday:nvidia:/job/US-CA-Remote/Data-and-Platform-Engineer_JR2025619": {
 "first_seen": "2026-11-21T20:32:58Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Remote/Principal-Software-Engineer--Developer-Compute-Platform_JR2028182": {
 "first_seen": "2026-10-19T19:46:42Z",
@@ -27853,11 +27881,11 @@
 },
 "workday:nvidia:/job/US-CA-Remote/Senior-AI-infrastructure-engineer---Hardware-Infrastructure-Engineering_JR2024816": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Remote/Senior-Application-Engineer--HPC-and-AI-for-Physics_JR2023469": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Remote/Senior-Applied-Research-Scientist---GPU-Native-Numerical-Algorithms_JR2023075": {
 "first_seen": "2026-11-06T07:35:29Z",
@@ -27881,15 +27909,15 @@
 },
 "workday:nvidia:/job/US-CA-Remote/Senior-Deep-Learning-Sofware-Infrastructure-Engineer_JR2022034": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Remote/Senior-Infrastructure-Security-Engineer---EDA-Clusters_JR2028279": {
 "first_seen": "2026-10-21T05:37:26Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Remote/Senior-Linux-Systems-Engineer---EDA-Infrastructure_JR2025019": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Remote/Senior-Site-Reliability-Engineer_JR2028236": {
 "first_seen": "2026-10-27T19:19:54Z",
@@ -27897,7 +27925,7 @@
 },
 "workday:nvidia:/job/US-CA-Remote/Senior-Software-Engineer---Accelerated-Quantum-Chemistry-and-cuEST_JR2019563": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Remote/Senior-Software-Engineer--AI-Agent-Compute_JR2021516-1": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -27913,15 +27941,15 @@
 },
 "workday:nvidia:/job/US-CA-Remote/Senior-Systems-Software-Engineer--Containers--Kubernetes--and-Confidential-Computing_JR2026957": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Remote/Senior-Systems-Software-Engineer--EDA-Infrastructure_JR2024972-1": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/AI-Compute-Engineer---NVIS_JR2025216": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/C---Software-Engineer--Infrastructure-Tools---New-College-Grad-2027_JR2027431": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -27929,7 +27957,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Critical-Facilities-Mechanical-Engineer---Data-Center_JR2029109": {
 "first_seen": "2026-11-03T20:32:37Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Datacenter-GPU-Power-Architect_JR1992618": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -27941,7 +27969,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Distinguished-Engineer--End-to-End-Scaling-Performance-Architecture_JR2021847": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Distinguished-Engineer--Production-Engineering--Data-Center-Automation_JR2024978": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -27961,7 +27989,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/GPU-PCIe-and-Boot-Architect---New-College-Grad-2027_JR2026276": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/GPU-Power-Architect---New-College-Grad-2026_JR2017169": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -27969,19 +27997,19 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/GPU-SW-Security-Engineer_JR2026536": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/GPU-SW-Security-PSIRT-Lead_JR2026531": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/GPU-System-Performance-Architect_JR2025475": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/GPU-System-and-Scheduling-Architect---New-College-Grad-2026_JR2028824": {
 "first_seen": "2026-11-03T20:32:37Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Growth-Engineer--Developer-Platform_JR2026245-1": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -27989,7 +28017,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/HPC-Middleware-Developer_JR2020918": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/HPC-Operations-Engineer_JR2014178": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -28009,7 +28037,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Inference-Performance-Engineer--AI-Inference-Configuration-Optimization_JR2021689": {
 "first_seen": "2026-11-10T08:00:15Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Lead-Principal-Engineer--Enterprise-Agentic-AI-Platform_JR2013809": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28021,11 +28049,11 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/MLOps-Senior-Lead-Engineer_JR2030324": {
 "first_seen": "2026-11-19T22:08:10Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Network-Site-Reliability-Engineer_JR2029104": {
 "first_seen": "2026-11-04T07:12:43Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Performance-Engineer---Deep-Learning_JR2026547": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28037,19 +28065,19 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Performance-Engineer_JR2025748": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Principal-AI-and-ML-Infra-Software-Engineer--GPU-Clusters_JR2017185": {
 "first_seen": "2026-10-15T05:28:23Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Principal-Architect--Accelerated-Computing_JR2028139": {
 "first_seen": "2026-10-21T05:37:26Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Principal-Data-and-Platform-Engineer--DGX-Cloud_JR2028938": {
 "first_seen": "2026-11-09T23:23:01Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Principal-Engineer---Enterprise-Content-and-AI-Data-Platform_JR2021526": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28061,15 +28089,15 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Principal-Engineer--CUDA-UMD---Kernel-Scheduling_JR2014055": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Principal-GPU-Memory-Architect_JR2014031": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Principal-High-Performance-LLM-Training-Engineer_JR2017016": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Principal-Linux-Kernel-Engineer---NVIDIA-CPU-Server-Platforms_JR2022535": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28081,7 +28109,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Principal-Site-Reliability-Engineer_JR2028267": {
 "first_seen": "2026-11-06T07:35:29Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Principal-Software-Engineer---Compute-Infrastructure_JR2024369": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28093,15 +28121,15 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Principal-Software-Engineer---Rack-Scale-Systems-Infrastructure_JR2017966": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Principal-Software-Engineer--At-Scale-Reliability-and-Fleet-Intelligence---CSP-Engagements_JR2020320": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Principal-Software-Engineer--Cloud-Infrastructure_JR2029455": {
 "first_seen": "2026-11-10T08:00:15Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Principal-Software-Engineer--DGX-Cloud-Production-Engineering_JR2018233": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28129,11 +28157,11 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Security-Engineer--GPU-Kernel-Driver_JR2026525": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-AI-Compiler-Engineer--Algorithms-and-Code-Generation_JR2021350": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-AI-Compute-Engineer---NVIS_JR2027081": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -28145,59 +28173,59 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-AI-Training-Performance-Architect_JR2021938": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-AI-and-HPC-Observability-Engineer_JR2013994": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Accelerated-Computing-Architect_JR2016279": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Accelerated-Computing-Architect_JR2017722": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Applied-Power-Architect---GPU_JR1997556": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Architect--Model-Performance-and-Post-Training_JR2027887": {
 "first_seen": "2026-10-14T05:41:11Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Architect--Simulation-Kernel-Modelling_JR2017737": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-CAD-Infrastructure-Development-Engineer_JR2010334": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Cloud-Platform-Engineer---AI-Education-Systems_JR2029849": {
 "first_seen": "2026-11-16T23:19:52Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Compiler-Engineer---AI_JR2029239-1": {
 "first_seen": "2026-11-03T07:29:23Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Compiler-Engineer---Backend-GPU_JR2014033-1": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Compiler-Engineer---GPU-Compute_JR2023068": {
 "first_seen": "2026-10-21T05:37:26Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Compiler-Engineer---Rust-GPU_JR2021852": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Compiler-Engineer--AI-Inference-Platforms_JR2013800": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Compiler-Engineer--Agentic-Compiler-Systems_JR2026138-1": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -28209,11 +28237,11 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Compiler-Engineer--Agentic-Compiler-Systems_JR2029015": {
 "first_seen": "2026-11-03T07:29:23Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Compiler-Engineer--Network-Programmability_JR2030091": {
 "first_seen": "2026-11-18T08:13:05Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Compiler-Engineer-Infrastructure_JR2021595": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28221,23 +28249,23 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Compiler-Engineer_JR2025008-1": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Compute-System-Software-Engineer_JR2022574": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-DGX-Cloud-AI-Infrastructure-Software-Engineer_JR2012361": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-DL-Compiler-Engineer---CUDA-Tile-LPU_JR2020008": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-DL-Compiler-Engineer--CUDA-Tile_JR2020007-1": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-DL-Compiler-Engineer--CUDA-Tile_JR2023315": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -28253,7 +28281,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Deep-Learning-Compiler-Engineer_JR2016814": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Deep-Learning-Software-Engineer--Inference-and-Model-Optimization_JR2027397": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -28265,7 +28293,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Deep-Learning-Software-Infrastructure-Engineer_JR2027872": {
 "first_seen": "2026-11-07T06:46:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-DevOps-Engineer--AIOPs_JR2012791": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28281,11 +28309,11 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-DevOps-and-Infrastructure-Engineer_JR2030272": {
 "first_seen": "2026-11-20T21:51:00Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-DevTech-Compute-Engineer--Compression-and-Data-Processing_JR2023439": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Engineer--DGX-Cloud-Resilience-Engineering---Data-Platform_JR2028918": {
 "first_seen": "2026-11-09T23:23:01Z",
@@ -28297,7 +28325,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-GPU-Architect--Deep-Learning_JR2009168": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-GPU-Architect--Performance-and-Scalability_JR2016562": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28305,7 +28333,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-GPU-Architect_JR2015492": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-GPU-Compiler-Development-Engineer_JR2017242": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -28313,7 +28341,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-GPU-Functional-Modeling-Architect_JR2013736-1": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-GPU-Memory-Architect_JR2014030": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -28321,7 +28349,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-GPU-Memory-Architect_JR2018641": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-GPU-Memory-System-Architect_JR2014156": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28329,7 +28357,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-GPU-PCIe-and-Boot-Architect_JR2008450": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-GPU-Supercomputer-Scheduler-Engineer_JR2013609": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -28337,11 +28365,11 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-GPU-System-Architect_JR2017254": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-GPU-System-Software-Engineer_JR2022837": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-GPU-Validation-Engineer_JR2028848": {
 "first_seen": "2026-10-27T05:53:37Z",
@@ -28349,23 +28377,23 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-HPC-AI-Cluster-Engineer_JR2023577": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-HPC-Architect--Identity-and-Security-at-Scale_JR2030465": {
 "first_seen": "2026-11-24T01:39:02Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-HPC-Architect_JR1999579": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-HPC-Performance-Engineer_JR1997214": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-HPC-Storage-Engineer_JR2014997": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-HPC-and-LSF-Operations-Engineer_JR2014127": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28373,11 +28401,11 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-High-Performance-LLM-Training-Engineer_JR2015813": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Inference-Engineer--GPU-Kernel-Optimization_JR2021962": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Infrastructure-Engineer---AI--Automation--Observability-and-Monitoring_JR2025003": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28389,19 +28417,19 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Infrastructure-Engineer---Infrastructure-Security-and-Core-Services_JR2025013": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-LLVM-Compiler-Engineer_JR2017389-1": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Linux-Kernel-Systems-Software-Engineer---CSP-Engagements_JR2015287": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-MEP-Engineer---Datacenter-Lab-Infrastructure_JR2016959": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-MLOps-Engineer---DSX-Enablement_JR2023055": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -28409,39 +28437,39 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Machine-Learning-Applications-and-Compiler-Engineer_JR2012559": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Machine-Learning-Engineer--Accelerated-Apache-Spark_JR2024455": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Math-Libraries-Engineer---AI-and-HPC_JR1998721": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Math-Libraries-Engineer---AI-and-HPC_JR2030024": {
 "first_seen": "2026-11-16T23:19:52Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Network-Reliability-Engineer---DGX-Cloud_JR2018113": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Performance-Engineer---DGX-Cloud_JR2022185": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Performance-Engineer---Deep-Learning_JR2014047": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Performance-Engineer_JR1996987": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Performance-Engineer_JR2025059": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Platform-Engineer--Enterprise-Products_JR2026916": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28449,7 +28477,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Power-and-Performance-Engineer_JR2019066": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Product-Architect--K8s-Based-AI-Infrastructure_JR2023964": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28457,7 +28485,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Production-Engineer---DGX-Cloud_JR2027078": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Release-Infrastructure-Architect_JR2028878": {
 "first_seen": "2026-10-31T18:20:53Z",
@@ -28469,11 +28497,11 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Reliability-Engineer_JR2021101": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Research-Engineer--Foundation-Model-Training-Infrastructure_JR1992361": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Silicon-Power-and-Thermal-Controllers-Engineer_JR2019686": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -28485,11 +28513,11 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Site-Reliability-Engineer---Distributed-Storage_JR2029878": {
 "first_seen": "2026-11-19T22:08:10Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Site-Reliability-Engineer---HPC_JR2013271": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Site-Reliability-Engineer---Storage_JR2022324": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28501,7 +28529,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Architect--AI-Networking_JR2008501": {
 "first_seen": "2026-10-29T19:29:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Architect--GPU-Networking_JR1998985": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28513,19 +28541,19 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer---Cluster-Networking_JR2025464": {
 "first_seen": "2026-10-14T18:25:44Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer---GPU_JR2027781": {
 "first_seen": "2026-10-12T22:02:31Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer--AI-Compute-Scheduling_JR2029701": {
 "first_seen": "2026-11-10T20:48:18Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer--AI-Infrastructure-Solutions_JR2028372": {
 "first_seen": "2026-10-23T05:39:16Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer--AIOps-and-Observability_JR2022104": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28533,11 +28561,11 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer--Bare-Metal-Infrastructure---DGX-Cloud_JR2028557": {
 "first_seen": "2026-10-28T19:26:30Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer--CUDA-UMD---Graphs-and-GPU-Sharing_JR2014056": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer--Cloud-Infrastructure_JR2027101-1": {
 "first_seen": "2026-10-14T05:41:11Z",
@@ -28545,7 +28573,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer--DGX-Cloud-AI-Infrastructure_JR2019246": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer--DGX-Cloud-Production-Engineering_JR2018817": {
 "first_seen": "2026-10-14T05:41:11Z",
@@ -28557,7 +28585,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer--Distributed-Systems-Engineer---DGX-Cloud_JR2026619": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer--Distributed-Systems-Engineering---DGX-Cloud_JR2027126": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28565,7 +28593,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer--Distributed-Systems_JR2030254": {
 "first_seen": "2026-11-19T22:08:10Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer--Fleet-Intelligence-Agent-Systems_JR2023940": {
 "first_seen": "2026-10-20T05:36:42Z",
@@ -28577,7 +28605,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer--GPU-Code-Generation-for-Machine-Learning-Inference_JR2028415": {
 "first_seen": "2026-10-21T18:31:58Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer--Infrastructure-and-Tooling---DriveOS_JR2026731": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28593,7 +28621,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer--Next-Generation-Architecture---EDA-Infrastructure_JR2014880": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer--Platform-Engineering_JR2015832": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28609,7 +28637,7 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer--SRE-and-Production-Engineering---DGX-Cloud_JR2027658": {
 "first_seen": "2026-10-12T22:02:31Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer--VLSI-AI-Agent_JR2012538": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -28617,15 +28645,15 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer--Virtualization-and-Linux-Kernel_JR2028528": {
 "first_seen": "2026-10-23T05:39:16Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Engineer-CUDA-UMD---GPU-Kernel-Scheduling_JR2024920": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Software-Performance-Engineer---AV-Platform_JR2016777": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Staff-Client-Platform-Engineer_JR2021034": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28637,19 +28665,19 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Storage-Infrastructure-Software-Engineer_JR2026658": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Storage-Platform-Engineer_JR2024601-1": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Storage-Production-Engineer---DGX-Cloud_JR2019643": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Storage-Production-Engineer---DGX-Cloud_JR2021335": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-System-Reliability-Engineer_JR2018308": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28657,39 +28685,39 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-System-Software-Engineer---Dynamo-Triton-Inference-Server_JR2013405": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-System-Software-Engineer---Dynamo-Triton-Inference-Server_JR2025165": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-System-Software-Engineer---GPU-SW_JR2026393-1": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-System-Software-Engineer---GPU-Server_JR2001533": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-System-Software-Engineer--Agentic-Inference---Dynamo_JR2021665-1": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-System-Software-Engineer--Agentic-Kernel-Development_JR2025621": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-System-Software-Engineer--DGX-Cloud-AI-Infrastructure_JR2029457": {
 "first_seen": "2026-11-07T06:46:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-System-Software-Engineer--GPU-Server_JR2026838": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-System-and-Scheduling-Architect---GPU_JR2028422": {
 "first_seen": "2026-10-24T05:15:35Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Systems-Performance-Engineer-_JR2015731": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28697,19 +28725,19 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Systems-Performance-Engineer_JR2029006": {
 "first_seen": "2026-10-29T06:43:08Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Systems-Software-Engineer---GPU-Diagnostics_JR2012287": {
 "first_seen": "2026-10-13T20:11:39Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Systems-Software-Engineer---GPU-Software_JR2020271": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Systems-Software-Engineer---Infrastructure_JR2022763": {
 "first_seen": "2026-10-22T18:25:58Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Systems-Software-Engineer---Infrastructure_JR2024492": {
 "first_seen": "2026-10-16T05:20:42Z",
@@ -28717,15 +28745,15 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Systems-Software-Engineer--Accelerated-Kubernetes-Performance-and-Scale---DGX-Cloud_JR2020019": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Systems-Software-Engineer--Compute-Stack-Acceleration_JR2021549": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Systems-Software-Engineer--Containers-and-Kubernetes_JR2024616-1": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Systems-Software-Engineer--Kubernetes-Node-Lifecycle---DGX-Cloud_JR2019395": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -28737,19 +28765,19 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Technical-Support-Lead---Ethernet-and-AI-Infrastructure_JR2027017-1": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Technical-Training-Lead---NCI-Program_JR2029864": {
 "first_seen": "2026-11-21T20:32:58Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Test-Infrastructure-Engineer_JR2023429": {
 "first_seen": "2026-11-02T22:42:24Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Software-DevOps-Engineer--Networking_JR2025882": {
 "first_seen": "2026-10-27T05:53:37Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Software-Engineer--DGX-Cloud-AI-Infrastructure_JR2019248": {
 "first_seen": "2026-10-16T05:20:42Z",
@@ -28757,19 +28785,19 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Software-Engineer--SRE-and-Production-Engineering---DGX-Cloud_JR2026802": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Software-Engineer--Technical-Lead---Performance-Data-Platform_JR2029009": {
 "first_seen": "2026-10-30T06:43:54Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Staff-Cloud-Infrastructure-Engineer---IT-Cloud-Foundation_JR2028272": {
 "first_seen": "2026-11-19T22:08:10Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Staff-Site-Reliability-Engineer---AI-Platform-Runtime_JR2023969": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28781,11 +28809,11 @@
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Systems-Software-Engineer---Infrastructure_JR2022783": {
 "first_seen": "2026-10-22T18:25:58Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-IL-Champaign/Senior-Systems-Software-Engineer---Accelerated-Spark-Applications_JR2028114": {
 "first_seen": "2026-10-19T19:46:42Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-MA-Westford/Senior-HPC-and-Quantum-Systems-Engineer_JR2023428": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -28793,7 +28821,7 @@
 },
 "workday:nvidia:/job/US-NC-Remote/Senior-Infrastructure-Automation-Engineer--Compute-Platform_JR2023962": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-OR-Hillsboro/Senior-CPU-Compiler-Engineer---HPC_JR2020843": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -28805,7 +28833,7 @@
 },
 "workday:nvidia:/job/US-OR-Remote/HPC-Performance-Engineer_JR2021671": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-OR-Remote/Senior-HPC-Performance-Engineer_JR2016206": {
 "first_seen": "2026-10-14T18:25:44Z",
@@ -28825,11 +28853,11 @@
 },
 "workday:nvidia:/job/US-TX-Austin/GPU-Performance-Profiling-Engineer_JR2001798-1": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-TX-Austin/Senior-Compiler-Engineer---AI_JR2018275": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-TX-Austin/Senior-Compiler-Engineer---Backend_JR2017210": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -28837,47 +28865,47 @@
 },
 "workday:nvidia:/job/US-TX-Austin/Senior-GPU-Compiler-Engineer_JR2027978": {
 "first_seen": "2026-10-16T05:20:42Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-TX-Austin/Senior-System-Software-Engineer--GPU-Performance-Profiling_JR2013302": {
 "first_seen": "2026-11-20T21:51:00Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-TX-Remote/AI-Infrastructure-Engineer---NVIS_JR2030522": {
 "first_seen": "2026-11-26T22:59:46Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-TX-Remote/Senior-Field-Applications-Engineer--AI-Infrastructure-Build---Execution_JR2027591": {
 "first_seen": "2026-10-14T18:25:44Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-TX-Remote/Senior-Technical-Trainer-and-Content-Developer--AI-Compute-Systems_JR2030132": {
 "first_seen": "2026-11-24T10:43:10Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-WA-Redmond/Senior-Compiler-Optimization-Engineer---MLIR_JR2021622": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-WA-Redmond/Senior-Performance-Compiler-Engineer---Triton_JR2017806-1": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-WA-Remote/Senior-Software-Engineer---Accelerated-Kubernetes-Runtime-Team_JR2015235": {
 "first_seen": "2026-11-09T23:23:01Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-WA-Remote/Senior-Software-Engineer---Distributed-Systems-Engineer--EDA-Infrastructure_JR2024825-1": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-WA-Remote/Senior-Software-Engineer--Platform-Engineering---EDA-Infrastructure_JR2029683": {
 "first_seen": "2026-11-11T07:32:01Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:nvidia:/job/US-WI-Remote/Senior-Field-Application-Engineer---AI-Compute-Systems_JR2021006-1": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:paypal:/job/Austin-Texas-United-States-of-America/Sr-Software-Engineer_R0136054-1": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -29149,11 +29177,11 @@
 },
 "workday:workday:/job/USA-CA-Pleasanton/P2-SRE-and-Platform-Engineer---Sana-Search--US-Federal-_JR-0111102": {
 "first_seen": "2026-11-05T07:39:54Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:workday:/job/USA-CA-Pleasanton/Principal-DataOps-Engineer--DevOps-for-Data-_JR-0111033": {
 "first_seen": "2026-10-30T19:06:55Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:workday:/job/USA-CA-Pleasanton/Principal-Distributed-Systems-Engineer---Observability_JR-0109636": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -29161,11 +29189,11 @@
 },
 "workday:workday:/job/USA-CA-Pleasanton/Principal-Distributed-Systems-Engineer_JR-0110621": {
 "first_seen": "2026-10-23T05:39:16Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:workday:/job/USA-CA-Pleasanton/Principal-Forward-Deployed-Engineer_JR-0111467-1": {
 "first_seen": "2026-11-06T20:23:22Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:workday:/job/USA-CA-Pleasanton/Senior-Forward-Deployed-Engineer--FDE----Developer-Platform_JR-0111490": {
 "first_seen": "2026-11-06T20:23:22Z",
@@ -29173,7 +29201,7 @@
 },
 "workday:workday:/job/USA-CA-Pleasanton/Senior-Forward-Deployed-Engineer_JR-0111466": {
 "first_seen": "2026-11-06T20:23:22Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:workday:/job/USA-CA-Pleasanton/Senior-Principal-Architect--AI-Platform_JR-0110530": {
 "first_seen": "2026-10-27T05:53:37Z",
@@ -29189,7 +29217,7 @@
 },
 "workday:workday:/job/USA-CA-Pleasanton/Software-Development-Engineer-Distributed-Systems-_JR-0109641": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:workday:/job/USA-CA-Pleasanton/Sr-DevOps-Engineer_JR-0110883": {
 "first_seen": "2026-10-26T19:52:07Z",
@@ -29197,11 +29225,11 @@
 },
 "workday:workday:/job/USA-CA-Pleasanton/Sr-Principal-Architect---Observability_JR-0110234": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:workday:/job/USA-CA-Pleasanton/Sr-Software-Development-Engineer---Core-Platform-Integration_JR-0108019": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:workday:/job/USA-CA-Santa-Clara/Sr-Software-Engineer---Distributed-Systems_JR-0110113": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -29213,14 +29241,14 @@
 },
 "workday:zillow:/job/Remote-USA/Senior-Applied-Scientist_P751331": {
 "first_seen": "2026-10-21T05:37:26Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:zillow:/job/Remote-USA/Senior-Enterprise-AI-Platform-Administrator_P751850-1": {
 "first_seen": "2026-11-16T07:37:50Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "workday:zillow:/job/Remote-USA/Senior-Software-Development-Engineer--Backend_P751857-1": {
 "first_seen": "2026-11-17T22:13:03Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 }
 }
