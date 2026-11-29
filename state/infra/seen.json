@@ -5427,6 +5427,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-05"
 },
+"himalayas:https://himalayas.app/companies/affirm/jobs/senior-software-engineer-backend-trust-infra": {
+"first_seen": "2026-11-29T21:44:59Z",
+"last_seen": "2026-11-29"
+},
 "himalayas:https://himalayas.app/companies/affirm/jobs/senior-staff-software-engineer-backend-compute-platform-4106812596": {
 "first_seen": "2026-10-31T18:20:53Z",
 "last_seen": "2026-11-29"
@@ -7305,7 +7309,7 @@
 },
 "himalayas:https://himalayas.app/companies/crowdstrike/jobs/sr-software-engineer-infrastructure": {
 "first_seen": "2026-10-14T05:41:11Z",
-"last_seen": "2026-11-28"
+"last_seen": "2026-11-29"
 },
 "himalayas:https://himalayas.app/companies/crum-forster/jobs/lead-infrastructure-site-reliability-engineering": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -7429,11 +7433,11 @@
 },
 "himalayas:https://himalayas.app/companies/dell/jobs/principal-consultant-ai-infrastructure-services-561070357": {
 "first_seen": "2026-10-30T19:06:55Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-11-29"
 },
 "himalayas:https://himalayas.app/companies/dell/jobs/principal-consultant-ai-infrastructure-services-8681443449": {
 "first_seen": "2026-11-02T22:42:24Z",
-"last_seen": "2026-11-22"
+"last_seen": "2026-11-29"
 },
 "himalayas:https://himalayas.app/companies/dell/jobs/systems-engineer-research-infrastructure-lab-platforms": {
 "first_seen": "2026-11-22T20:44:48Z",
@@ -7994,6 +7998,10 @@
 "himalayas:https://himalayas.app/companies/ge-healthcare/jobs/service-training-operations-leader": {
 "first_seen": "2026-10-30T06:43:54Z",
 "last_seen": "2026-11-04"
+},
+"himalayas:https://himalayas.app/companies/ge-vernova/jobs/technical-training-technical-leader": {
+"first_seen": "2026-11-29T21:44:59Z",
+"last_seen": "2026-11-29"
 },
 "himalayas:https://himalayas.app/companies/general-dynamics-information-technology/jobs/cloud-infrastructure-engineer": {
 "first_seen": "2026-11-14T19:07:00Z",
@@ -10387,6 +10395,10 @@
 "first_seen": "2026-11-08T18:45:31Z",
 "last_seen": "2026-11-16"
 },
+"himalayas:https://himalayas.app/companies/rtx/jobs/principal-site-reliability-engineer-arincdirect": {
+"first_seen": "2026-11-29T21:44:59Z",
+"last_seen": "2026-11-29"
+},
 "himalayas:https://himalayas.app/companies/rustlabs/jobs/remote-image-edit-reviewer-ai-training": {
 "first_seen": "2026-11-08T06:53:11Z",
 "last_seen": "2026-11-29"
@@ -10585,6 +10597,14 @@
 },
 "himalayas:https://himalayas.app/companies/sky-solutions-llc/jobs/sr-devops-engineer-multiple-roles-remote": {
 "first_seen": "2026-10-11T23:44:47Z",
+"last_seen": "2026-11-29"
+},
+"himalayas:https://himalayas.app/companies/skyepoint-decisions/jobs/devsecops-platform-engineer": {
+"first_seen": "2026-11-29T21:44:59Z",
+"last_seen": "2026-11-29"
+},
+"himalayas:https://himalayas.app/companies/skyepoint-decisions/jobs/technical-guidance-and-training-lead": {
+"first_seen": "2026-11-29T21:44:59Z",
 "last_seen": "2026-11-29"
 },
 "himalayas:https://himalayas.app/companies/slate-auto/jobs/senior-software-engineer-devops": {
@@ -11195,6 +11215,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-29"
 },
+"himalayas:https://himalayas.app/companies/unity/jobs/staff-engineer-data-platform": {
+"first_seen": "2026-11-29T21:44:59Z",
+"last_seen": "2026-11-29"
+},
 "himalayas:https://himalayas.app/companies/university-of-miami/jobs/systems-architect-2-mlops-engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-29"
@@ -11625,7 +11649,7 @@
 },
 "himalayas:https://himalayas.app/companies/zencore/jobs/principal-architect-infrastructure": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-28"
+"last_seen": "2026-11-29"
 },
 "himalayas:https://himalayas.app/companies/zenlayer/jobs/staff-software-engineer-llm-inference-platform": {
 "first_seen": "2026-11-16T07:37:50Z",
@@ -13326,6 +13350,10 @@
 "role:affirm|senior software engineer backend reliability platform": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-05"
+},
+"role:affirm|senior software engineer backend trust infrastructure": {
+"first_seen": "2026-11-29T21:44:59Z",
+"last_seen": "2026-11-29"
 },
 "role:affirm|senior staff software engineer backend compute platform": {
 "first_seen": "2026-10-31T18:20:53Z",
@@ -16309,7 +16337,7 @@
 },
 "role:crowdstrike|senior software engineer infrastructure": {
 "first_seen": "2026-10-14T05:41:11Z",
-"last_seen": "2026-11-28"
+"last_seen": "2026-11-29"
 },
 "role:crumandforster|lead infrastructure and site reliability engineering": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -16693,7 +16721,7 @@
 },
 "role:dell|principal consultant ai infrastructure services": {
 "first_seen": "2026-10-30T19:06:55Z",
-"last_seen": "2026-11-22"
+"last_seen": "2026-11-29"
 },
 "role:dell|systems engineer research infrastructure and lab platforms": {
 "first_seen": "2026-11-22T20:44:48Z",
@@ -17921,6 +17949,10 @@
 },
 "role:genuineparts|autotech training content developer": {
 "first_seen": "2026-10-11T23:44:47Z",
+"last_seen": "2026-11-29"
+},
+"role:gevernova|technical training technical leader": {
+"first_seen": "2026-11-29T21:44:59Z",
 "last_seen": "2026-11-29"
 },
 "role:gitlab|cloud platform engineer": {
@@ -23799,6 +23831,10 @@
 "first_seen": "2026-11-08T18:45:31Z",
 "last_seen": "2026-11-16"
 },
+"role:rtx|principal site reliability engineer arincdirect": {
+"first_seen": "2026-11-29T21:44:59Z",
+"last_seen": "2026-11-29"
+},
 "role:rubrik|senior software engineer backend and cloud infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-11-29"
@@ -24594,6 +24630,14 @@
 "role:sivadconsulting|software engineer distributed systems core": {
 "first_seen": "2026-11-11T07:32:01Z",
 "last_seen": "2026-11-27"
+},
+"role:skyepointdecisions|devsecops platform engineer": {
+"first_seen": "2026-11-29T21:44:59Z",
+"last_seen": "2026-11-29"
+},
+"role:skyepointdecisions|technical guidance and training lead": {
+"first_seen": "2026-11-29T21:44:59Z",
+"last_seen": "2026-11-29"
 },
 "role:skysolutions|senior devops engineer multiple roles": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -25683,6 +25727,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-29"
 },
+"role:unity|staff engineer data platform": {
+"first_seen": "2026-11-29T21:44:59Z",
+"last_seen": "2026-11-29"
+},
 "role:universityofcumberlands|senior ai platform engineer": {
 "first_seen": "2026-11-14T07:20:42Z",
 "last_seen": "2026-11-29"
@@ -26593,7 +26641,7 @@
 },
 "role:zencore|principal architect infrastructure": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-28"
+"last_seen": "2026-11-29"
 },
 "role:zenlayer|staff software engineer llm inference platform": {
 "first_seen": "2026-11-16T07:37:50Z",
@@ -27041,6 +27089,10 @@
 },
 "weworkremotely:beyondtrust-site-reliability-engineer": {
 "first_seen": "2026-11-23T08:34:57Z",
+"last_seen": "2026-11-29"
+},
+"weworkremotely:beyondtrust-sr-site-reliability-engineer": {
+"first_seen": "2026-11-29T21:44:59Z",
 "last_seen": "2026-11-29"
 },
 "weworkremotely:bitovi-backend-platform-developer-consultant-temporal-kubernetes": {

@@ -771,6 +771,10 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-11-29"
 },
+"himalayas:https://himalayas.app/companies/davita-kidney-care/jobs/salesforce-technical-lead": {
+"first_seen": "2026-11-29T21:49:13Z",
+"last_seen": "2026-11-29"
+},
 "himalayas:https://himalayas.app/companies/dealer-tire/jobs/salesforce-administrator": {
 "first_seen": "2026-11-06T20:27:13Z",
 "last_seen": "2026-11-29"
@@ -3053,6 +3057,10 @@
 },
 "role:datasysconsultingandsoftware|salesforce servicemax developer": {
 "first_seen": "2026-10-11T22:45:08Z",
+"last_seen": "2026-11-29"
+},
+"role:davitakidneycare|salesforce technical lead": {
+"first_seen": "2026-11-29T21:49:13Z",
 "last_seen": "2026-11-29"
 },
 "role:dealertire|salesforce administrator": {
