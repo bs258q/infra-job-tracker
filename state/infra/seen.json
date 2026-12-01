@@ -5243,6 +5243,14 @@
 "first_seen": "2026-11-11T07:32:01Z",
 "last_seen": "2026-12-01"
 },
+"hackernews:50716855:0": {
+"first_seen": "2026-12-01T16:56:42Z",
+"last_seen": "2026-12-01"
+},
+"hackernews:50717072:0": {
+"first_seen": "2026-12-01T16:56:42Z",
+"last_seen": "2026-12-01"
+},
 "himalayas:https://himalayas.app/companies/3cloud/jobs/senior-consultant-data-platforms-architecture-9160361106": {
 "first_seen": "2026-11-18T08:13:05Z",
 "last_seen": "2026-12-01"
@@ -11731,6 +11739,18 @@
 "first_seen": "2026-11-30T09:23:52Z",
 "last_seen": "2026-12-01"
 },
+"jobicy:158167": {
+"first_seen": "2026-12-01T16:56:42Z",
+"last_seen": "2026-12-01"
+},
+"jobicy:158217": {
+"first_seen": "2026-12-01T16:56:42Z",
+"last_seen": "2026-12-01"
+},
+"jobicy:158231": {
+"first_seen": "2026-12-01T16:56:42Z",
+"last_seen": "2026-12-01"
+},
 "jobicy:160303": {
 "first_seen": "2026-11-15T19:44:47Z",
 "last_seen": "2026-11-16"
@@ -11845,6 +11865,22 @@
 },
 "jobicy:164643": {
 "first_seen": "2026-11-28T21:43:52Z",
+"last_seen": "2026-12-01"
+},
+"jobicy:165137": {
+"first_seen": "2026-12-01T16:56:42Z",
+"last_seen": "2026-12-01"
+},
+"jobicy:165183": {
+"first_seen": "2026-12-01T16:56:42Z",
+"last_seen": "2026-12-01"
+},
+"jobicy:165234": {
+"first_seen": "2026-12-01T16:56:42Z",
+"last_seen": "2026-12-01"
+},
+"jobicy:165239": {
+"first_seen": "2026-12-01T16:56:42Z",
 "last_seen": "2026-12-01"
 },
 "lever:zoox:1825c7df-ea96-4a2d-b57b-609a61300382": {
@@ -12853,6 +12889,10 @@
 },
 "oracle:eeho.fa.us2.oraclecloud.com:351907": {
 "first_seen": "2026-12-01T04:37:50Z",
+"last_seen": "2026-12-01"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:352194": {
+"first_seen": "2026-12-01T16:56:42Z",
 "last_seen": "2026-12-01"
 },
 "oracle:jpmc.fa.oraclecloud.com:210700972": {
@@ -16503,6 +16543,10 @@
 "first_seen": "2026-11-22T20:44:48Z",
 "last_seen": "2026-11-25"
 },
+"role:demandbase|staff devops engineer developer experience devex": {
+"first_seen": "2026-12-01T16:56:42Z",
+"last_seen": "2026-12-01"
+},
 "role:democraticnationalcommittee|infrastructure security engineer": {
 "first_seen": "2026-11-20T21:51:00Z",
 "last_seen": "2026-12-01"
@@ -17146,6 +17190,10 @@
 "role:fairarena|founding software engineer backend and cloud infrastructure": {
 "first_seen": "2026-10-25T17:31:08Z",
 "last_seen": "2026-11-20"
+},
+"role:fairstonebankna|senior site reliability engineer": {
+"first_seen": "2026-12-01T16:56:42Z",
+"last_seen": "2026-12-01"
 },
 "role:fal|capital markets and compute strategy": {
 "first_seen": "2026-11-02T22:42:24Z",
@@ -18063,6 +18111,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-15"
 },
+"role:himsandhers|senior staff platform engineer": {
+"first_seen": "2026-12-01T16:56:42Z",
+"last_seen": "2026-12-01"
+},
 "role:hivemapper|software engineer core platform": {
 "first_seen": "2026-11-03T20:32:37Z",
 "last_seen": "2026-12-01"
@@ -18733,6 +18785,10 @@
 },
 "role:kong|site reliability engineer 2": {
 "first_seen": "2026-10-11T23:44:47Z",
+"last_seen": "2026-12-01"
+},
+"role:kong|staff software engineer konnect core platform": {
+"first_seen": "2026-12-01T16:56:42Z",
 "last_seen": "2026-12-01"
 },
 "role:koniaggovernmentservices|architect devops engineer": {
@@ -22771,6 +22827,10 @@
 "first_seen": "2026-11-19T22:08:10Z",
 "last_seen": "2026-12-01"
 },
+"role:prowork|senior site reliability engineer": {
+"first_seen": "2026-12-01T16:56:42Z",
+"last_seen": "2026-12-01"
+},
 "role:proxifyab|senior devops engineer azure": {
 "first_seen": "2026-10-19T19:46:42Z",
 "last_seen": "2026-11-24"
@@ -25463,6 +25523,10 @@
 "first_seen": "2026-10-20T18:29:04Z",
 "last_seen": "2026-11-18"
 },
+"role:upstart|senior data platform engineer": {
+"first_seen": "2026-12-01T16:56:42Z",
+"last_seen": "2026-12-01"
+},
 "role:upstart|senior infrastructure engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-01"
@@ -25622,6 +25686,10 @@
 "role:verygoodsecurity|staff infrastructure engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-24"
+},
+"role:vestainnovations|software engineer infrastructure": {
+"first_seen": "2026-12-01T16:56:42Z",
+"last_seen": "2026-12-01"
 },
 "role:vesta|senior infrastructure engineer": {
 "first_seen": "2026-11-20T21:51:00Z",
@@ -26934,6 +27002,10 @@
 "weworkremotely:upstart-devops-engineer-ii-cloud-platform": {
 "first_seen": "2026-10-26T19:52:07Z",
 "last_seen": "2026-11-18"
+},
+"weworkremotely:upstart-senior-data-platform-engineer": {
+"first_seen": "2026-12-01T16:56:42Z",
+"last_seen": "2026-12-01"
 },
 "weworkremotely:upsun-senior-site-reliability-engineer": {
 "first_seen": "2026-11-19T22:08:10Z",
