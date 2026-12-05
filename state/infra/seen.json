@@ -5589,7 +5589,7 @@
 },
 "himalayas:https://himalayas.app/companies/alphahire/jobs/decentralized-water-systems-training-partner-wells-septic-wil-collaborator": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-05"
 },
 "himalayas:https://himalayas.app/companies/alphahire/jobs/ev-charging-infrastructure-engineer-pe-preferred": {
 "first_seen": "2026-10-30T06:43:54Z",
@@ -6895,6 +6895,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-03"
 },
+"himalayas:https://himalayas.app/companies/cherokeefederal/jobs/mid-cloud-devops-engineer-kubernetes": {
+"first_seen": "2026-12-05T21:54:44Z",
+"last_seen": "2026-12-05"
+},
 "himalayas:https://himalayas.app/companies/cherokeefederal/jobs/remote-site-reliability-engineer": {
 "first_seen": "2026-11-26T22:59:46Z",
 "last_seen": "2026-12-05"
@@ -7334,6 +7338,10 @@
 "himalayas:https://himalayas.app/companies/defense-unicorns/jobs/senior-platform-engineer": {
 "first_seen": "2026-10-22T05:40:45Z",
 "last_seen": "2026-10-22"
+},
+"himalayas:https://himalayas.app/companies/defense-unicorns/jobs/senior-software-engineer-uds-fleet-rd285": {
+"first_seen": "2026-12-05T21:54:44Z",
+"last_seen": "2026-12-05"
 },
 "himalayas:https://himalayas.app/companies/defense-unicorns/jobs/staff-platform-engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -8087,6 +8095,14 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-05"
 },
+"himalayas:https://himalayas.app/companies/hammerspace/jobs/senior-staff-platform-engineer-kubernetes": {
+"first_seen": "2026-12-05T21:54:44Z",
+"last_seen": "2026-12-05"
+},
+"himalayas:https://himalayas.app/companies/handshake/jobs/reliability-engineer": {
+"first_seen": "2026-12-05T21:54:44Z",
+"last_seen": "2026-12-05"
+},
 "himalayas:https://himalayas.app/companies/hard-rock-digital/jobs/senior-engineer-database-infrastructure": {
 "first_seen": "2026-11-08T06:53:11Z",
 "last_seen": "2026-12-05"
@@ -8177,7 +8193,7 @@
 },
 "himalayas:https://himalayas.app/companies/home-depot-u-s-a-inc/jobs/software-engineer-backend-distributed-systems": {
 "first_seen": "2026-10-28T06:32:39Z",
-"last_seen": "2026-12-03"
+"last_seen": "2026-12-05"
 },
 "himalayas:https://himalayas.app/companies/home-depot-u-s-a-inc/jobs/software-engineer-senior-principal-reliability-engineering": {
 "first_seen": "2026-11-01T18:50:49Z",
@@ -8382,6 +8398,10 @@
 "himalayas:https://himalayas.app/companies/intermedia-intelligent-communications/jobs/sr-devops-engineer-gcp": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-04"
+},
+"himalayas:https://himalayas.app/companies/intermedia-intelligent-communications/jobs/sr-devops-engineer-gcp-4834949496": {
+"first_seen": "2026-12-05T21:54:44Z",
+"last_seen": "2026-12-05"
 },
 "himalayas:https://himalayas.app/companies/international-rescue-committee/jobs/ai-platform-engineer": {
 "first_seen": "2026-10-20T05:36:42Z",
@@ -10307,6 +10327,10 @@
 "first_seen": "2026-10-28T19:26:30Z",
 "last_seen": "2026-11-16"
 },
+"himalayas:https://himalayas.app/companies/rise8/jobs/senior-platform-engineer-gcp": {
+"first_seen": "2026-12-05T21:54:44Z",
+"last_seen": "2026-12-05"
+},
 "himalayas:https://himalayas.app/companies/rise8/jobs/senior-site-reliability-engineer": {
 "first_seen": "2026-11-19T22:08:10Z",
 "last_seen": "2026-12-05"
@@ -11275,6 +11299,10 @@
 "first_seen": "2026-11-05T21:03:30Z",
 "last_seen": "2026-12-05"
 },
+"himalayas:https://himalayas.app/companies/valenz/jobs/site-reliability-engineer-ii": {
+"first_seen": "2026-12-05T21:54:44Z",
+"last_seen": "2026-12-05"
+},
 "himalayas:https://himalayas.app/companies/valtech-us/jobs/cloud-engineer-google-cloud-platform": {
 "first_seen": "2026-10-22T05:40:45Z",
 "last_seen": "2026-10-28"
@@ -12081,6 +12109,10 @@
 },
 "jobicy:166945": {
 "first_seen": "2026-12-04T21:59:45Z",
+"last_seen": "2026-12-05"
+},
+"jobicy:167514": {
+"first_seen": "2026-12-05T21:54:44Z",
 "last_seen": "2026-12-05"
 },
 "lever:zoox:17553007-7510-462d-b51f-be00606f7265": {
@@ -13335,6 +13367,10 @@
 "first_seen": "2026-11-30T09:23:52Z",
 "last_seen": "2026-12-04"
 },
+"remoteok:1138559": {
+"first_seen": "2026-12-05T21:54:44Z",
+"last_seen": "2026-12-05"
+},
 "role:1x|senior devops engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-05"
@@ -13741,7 +13777,7 @@
 },
 "role:alphahire|decentralized water systems training partner wells and septic wil collaborator": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-05"
 },
 "role:alphahire|ev charging infrastructure engineer pe preferred": {
 "first_seen": "2026-10-30T06:43:54Z",
@@ -15783,6 +15819,10 @@
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-05"
 },
+"role:cherokeefederal|mid cloud devops engineer kubernetes": {
+"first_seen": "2026-12-05T21:54:44Z",
+"last_seen": "2026-12-05"
+},
 "role:cherokeefederal|remote site reliability engineer": {
 "first_seen": "2026-11-26T22:59:46Z",
 "last_seen": "2026-12-05"
@@ -16959,6 +16999,10 @@
 "first_seen": "2026-10-22T05:40:45Z",
 "last_seen": "2026-10-22"
 },
+"role:defenseunicorns|senior software engineer uds fleet rd285": {
+"first_seen": "2026-12-05T21:54:44Z",
+"last_seen": "2026-12-05"
+},
 "role:defenseunicorns|staff platform engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-05"
@@ -17061,6 +17105,10 @@
 },
 "role:dmatrix|staff test and release engineer inference cloud": {
 "first_seen": "2026-10-16T05:20:42Z",
+"last_seen": "2026-12-05"
+},
+"role:docker|principal software engineer runtime": {
+"first_seen": "2026-12-05T21:54:44Z",
 "last_seen": "2026-12-05"
 },
 "role:documo|senior devops engineer": {
@@ -18375,6 +18423,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-10-30"
 },
+"role:govsignals|platform engineer": {
+"first_seen": "2026-12-05T21:54:44Z",
+"last_seen": "2026-12-05"
+},
 "role:gradle|senior site reliability engineer": {
 "first_seen": "2026-11-01T07:04:38Z",
 "last_seen": "2026-12-05"
@@ -18417,6 +18469,14 @@
 },
 "role:hadrian|infrastructure engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
+"last_seen": "2026-12-05"
+},
+"role:hammerspace|senior staff platform engineer kubernetes": {
+"first_seen": "2026-12-05T21:54:44Z",
+"last_seen": "2026-12-05"
+},
+"role:handshake|reliability engineer": {
+"first_seen": "2026-12-05T21:54:44Z",
 "last_seen": "2026-12-05"
 },
 "role:hardrockdigital|senior engineer database infrastructure": {
@@ -18605,7 +18665,7 @@
 },
 "role:homedepotusa|software engineer backend and distributed systems": {
 "first_seen": "2026-10-28T06:32:39Z",
-"last_seen": "2026-12-03"
+"last_seen": "2026-12-05"
 },
 "role:homedepotusa|software engineer senior principal reliability engineering": {
 "first_seen": "2026-11-01T18:50:49Z",
@@ -18941,7 +19001,7 @@
 },
 "role:intermediaintelligentcommunications|senior devops engineer gcp": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-05"
 },
 "role:internationalrescuecommittee|ai platform engineer": {
 "first_seen": "2026-10-20T05:36:42Z",
@@ -19041,6 +19101,10 @@
 },
 "role:jfrog|senior professional services devops engineer": {
 "first_seen": "2026-10-30T06:43:54Z",
+"last_seen": "2026-12-05"
+},
+"role:jibblegroup|site reliability engineer devops": {
+"first_seen": "2026-12-05T21:54:44Z",
 "last_seen": "2026-12-05"
 },
 "role:jpmorganchaseand|remote access lead infrastructure engineer": {
@@ -23787,6 +23851,10 @@
 "first_seen": "2026-10-28T19:26:30Z",
 "last_seen": "2026-11-16"
 },
+"role:rise8|senior platform engineer gcp": {
+"first_seen": "2026-12-05T21:54:44Z",
+"last_seen": "2026-12-05"
+},
 "role:rise8|senior site reliability engineer": {
 "first_seen": "2026-11-19T22:08:10Z",
 "last_seen": "2026-12-05"
@@ -26055,6 +26123,10 @@
 "first_seen": "2026-11-05T21:03:30Z",
 "last_seen": "2026-12-05"
 },
+"role:valenz|site reliability engineer 2": {
+"first_seen": "2026-12-05T21:54:44Z",
+"last_seen": "2026-12-05"
+},
 "role:valtech|cloud engineer google cloud platform": {
 "first_seen": "2026-10-22T05:40:45Z",
 "last_seen": "2026-10-28"
@@ -27441,6 +27513,14 @@
 },
 "weworkremotely:jfrog-professional-services-devops-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
 "first_seen": "2026-12-05T08:47:45Z",
+"last_seen": "2026-12-05"
+},
+"weworkremotely:jibble-group-site-reliability-engineer-devops?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+"first_seen": "2026-12-05T21:54:44Z",
+"last_seen": "2026-12-05"
+},
+"weworkremotely:keeper-security-senior-demo-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+"first_seen": "2026-12-05T21:54:44Z",
 "last_seen": "2026-12-05"
 },
 "weworkremotely:lattice-senior-software-engineer-infrastructure-platform": {

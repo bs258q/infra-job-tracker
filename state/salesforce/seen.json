@@ -271,6 +271,10 @@
 "first_seen": "2026-10-14T05:43:06Z",
 "last_seen": "2026-12-05"
 },
+"himalayas:https://himalayas.app/companies/availity/jobs/salesforce-developer-iii": {
+"first_seen": "2026-12-05T22:00:10Z",
+"last_seen": "2026-12-05"
+},
 "himalayas:https://himalayas.app/companies/availity/jobs/salesforce-developer-iii-8765708329": {
 "first_seen": "2026-10-13T20:13:59Z",
 "last_seen": "2026-11-23"
@@ -287,12 +291,20 @@
 "first_seen": "2026-10-12T22:04:41Z",
 "last_seen": "2026-11-01"
 },
+"himalayas:https://himalayas.app/companies/berrydunn/jobs/junior-salesforce-administrator": {
+"first_seen": "2026-12-05T22:00:10Z",
+"last_seen": "2026-12-05"
+},
 "himalayas:https://himalayas.app/companies/better-impact/jobs/salesforce-support-onboarding-lead": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-11-09"
 },
 "himalayas:https://himalayas.app/companies/better-impact/jobs/senior-full-stack-salesforce-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
+"last_seen": "2026-12-05"
+},
+"himalayas:https://himalayas.app/companies/bhg-financial/jobs/salesforce-developer": {
+"first_seen": "2026-12-05T22:00:10Z",
 "last_seen": "2026-12-05"
 },
 "himalayas:https://himalayas.app/companies/bhg-financial/jobs/senior-salesforce-engineer": {
@@ -679,6 +691,10 @@
 "first_seen": "2026-12-05T08:51:08Z",
 "last_seen": "2026-12-05"
 },
+"himalayas:https://himalayas.app/companies/coresphere-llc/jobs/senior-salesforce-developer-integration-lead": {
+"first_seen": "2026-12-05T22:00:10Z",
+"last_seen": "2026-12-05"
+},
 "himalayas:https://himalayas.app/companies/corpay/jobs/salesforce-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-10-24"
@@ -722,6 +738,10 @@
 "himalayas:https://himalayas.app/companies/custom-ink/jobs/salesforce-ai-service-solutions-lead": {
 "first_seen": "2026-11-06T20:27:13Z",
 "last_seen": "2026-11-10"
+},
+"himalayas:https://himalayas.app/companies/cybermedia-technologies-inc/jobs/senior-salesforce-developer": {
+"first_seen": "2026-12-05T22:00:10Z",
+"last_seen": "2026-12-05"
 },
 "himalayas:https://himalayas.app/companies/dariohealth/jobs/software-developer-salesforce-support": {
 "first_seen": "2026-10-24T17:20:37Z",
@@ -1475,6 +1495,10 @@
 "first_seen": "2026-11-15T07:35:16Z",
 "last_seen": "2026-12-05"
 },
+"himalayas:https://himalayas.app/companies/patch-my-pc/jobs/sr-salesforce-admin-cpq-quote-to-cash": {
+"first_seen": "2026-12-05T22:00:10Z",
+"last_seen": "2026-12-05"
+},
 "himalayas:https://himalayas.app/companies/penn-state-university/jobs/salesforce-solution-architect": {
 "first_seen": "2026-11-06T20:27:13Z",
 "last_seen": "2026-12-05"
@@ -1766,6 +1790,10 @@
 "himalayas:https://himalayas.app/companies/trbitix/jobs/salesforce-zuora-cpq-developer": {
 "first_seen": "2026-10-13T20:13:59Z",
 "last_seen": "2026-11-01"
+},
+"himalayas:https://himalayas.app/companies/trilogy-federal/jobs/salesforce-developer": {
+"first_seen": "2026-12-05T22:00:10Z",
+"last_seen": "2026-12-05"
 },
 "himalayas:https://himalayas.app/companies/trilogy-federal/jobs/senior-salesforce-developer": {
 "first_seen": "2026-10-23T18:16:48Z",
@@ -2489,7 +2517,7 @@
 },
 "role:availity|salesforce developer 3": {
 "first_seen": "2026-10-13T20:13:59Z",
-"last_seen": "2026-11-23"
+"last_seen": "2026-12-05"
 },
 "role:bayapps|quote to cash architect salesforce cpq and zuora": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -2503,12 +2531,20 @@
 "first_seen": "2026-10-12T22:04:41Z",
 "last_seen": "2026-11-01"
 },
+"role:berrydunn|junior salesforce administrator": {
+"first_seen": "2026-12-05T22:00:10Z",
+"last_seen": "2026-12-05"
+},
 "role:betterimpact|salesforce support and onboarding lead": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-11-09"
 },
 "role:betterimpact|senior full stack salesforce developer": {
 "first_seen": "2026-10-11T22:45:08Z",
+"last_seen": "2026-12-05"
+},
+"role:bhgfinancial|salesforce developer": {
+"first_seen": "2026-12-05T22:00:10Z",
 "last_seen": "2026-12-05"
 },
 "role:bhgfinancial|senior salesforce engineer": {
@@ -2879,6 +2915,10 @@
 "first_seen": "2026-12-05T08:51:08Z",
 "last_seen": "2026-12-05"
 },
+"role:coresphere|senior salesforce developer integration lead": {
+"first_seen": "2026-12-05T22:00:10Z",
+"last_seen": "2026-12-05"
+},
 "role:coreweave|salesforce administrator": {
 "first_seen": "2026-11-02T22:44:32Z",
 "last_seen": "2026-12-05"
@@ -2942,6 +2982,10 @@
 "role:cvshealth|software engineer salesforce developer": {
 "first_seen": "2026-11-03T20:36:17Z",
 "last_seen": "2026-11-08"
+},
+"role:cybermedia|senior salesforce developer": {
+"first_seen": "2026-12-05T22:00:10Z",
+"last_seen": "2026-12-05"
 },
 "role:dariohealth|software developer salesforce support": {
 "first_seen": "2026-10-24T17:20:37Z",
@@ -3875,6 +3919,10 @@
 "first_seen": "2026-11-15T07:35:16Z",
 "last_seen": "2026-12-05"
 },
+"role:patchmypc|senior salesforce admin cpq quote to cash": {
+"first_seen": "2026-12-05T22:00:10Z",
+"last_seen": "2026-12-05"
+},
 "role:pennstateuniversity|salesforce solution architect": {
 "first_seen": "2026-11-06T20:27:13Z",
 "last_seen": "2026-12-05"
@@ -4426,6 +4474,10 @@
 "role:trbitix|salesforce zuora cpq developer": {
 "first_seen": "2026-10-13T20:13:59Z",
 "last_seen": "2026-11-01"
+},
+"role:trilogyfederal|salesforce developer": {
+"first_seen": "2026-12-05T22:00:10Z",
+"last_seen": "2026-12-05"
 },
 "role:trilogyfederal|senior salesforce developer": {
 "first_seen": "2026-10-23T18:16:48Z",
