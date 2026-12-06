@@ -677,7 +677,7 @@
 },
 "himalayas:https://himalayas.app/companies/crosscountry-consulting/jobs/salesforce-senior-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-05"
+"last_seen": "2026-12-06"
 },
 "himalayas:https://himalayas.app/companies/crosscountry-consulting/jobs/salesforce-solution-architect": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -701,7 +701,7 @@
 },
 "himalayas:https://himalayas.app/companies/custom-ink/jobs/salesforce-ai-service-solutions-lead": {
 "first_seen": "2026-11-06T20:27:13Z",
-"last_seen": "2026-11-10"
+"last_seen": "2026-12-06"
 },
 "himalayas:https://himalayas.app/companies/cybermedia-technologies-inc/jobs/senior-salesforce-developer": {
 "first_seen": "2026-12-05T22:00:10Z",
@@ -837,7 +837,7 @@
 },
 "himalayas:https://himalayas.app/companies/everpeak/jobs/salesforce-hubspot-admin": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-05"
+"last_seen": "2026-12-06"
 },
 "himalayas:https://himalayas.app/companies/exavalu/jobs/salesforce-solutions-lead": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -946,6 +946,10 @@
 "himalayas:https://himalayas.app/companies/growthline-partners-llc/jobs/salesforce-administrator": {
 "first_seen": "2026-10-18T17:11:59Z",
 "last_seen": "2026-11-01"
+},
+"himalayas:https://himalayas.app/companies/halvik/jobs/salesforce-data-architect": {
+"first_seen": "2026-12-06T21:54:25Z",
+"last_seen": "2026-12-06"
 },
 "himalayas:https://himalayas.app/companies/harbor-ai/jobs/salesforce-developer": {
 "first_seen": "2026-11-21T20:37:12Z",
@@ -1201,6 +1205,10 @@
 },
 "himalayas:https://himalayas.app/companies/lifeway-christian-resources/jobs/senior-marketing-platform-administrator-salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
+"last_seen": "2026-12-06"
+},
+"himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/143508-senior-salesforce-ai-integration-engineer-architect-agentforce-ape": {
+"first_seen": "2026-12-06T21:54:25Z",
 "last_seen": "2026-12-06"
 },
 "himalayas:https://himalayas.app/companies/lightspeed-dms/jobs/salesforce-administrator": {
@@ -2845,7 +2853,7 @@
 },
 "role:crosscountryconsulting|salesforce senior developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-05"
+"last_seen": "2026-12-06"
 },
 "role:crosscountryconsulting|salesforce solution architect": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -2869,7 +2877,15 @@
 },
 "role:customink|salesforce ai and service solutions lead": {
 "first_seen": "2026-11-06T20:27:13Z",
-"last_seen": "2026-11-10"
+"last_seen": "2026-12-06"
+},
+"role:cvshealth|salesforce ai and platform architect": {
+"first_seen": "2026-12-06T21:54:25Z",
+"last_seen": "2026-12-06"
+},
+"role:cvshealth|salesforce marketing cloud architect behavior change marketing": {
+"first_seen": "2026-12-06T21:54:25Z",
+"last_seen": "2026-12-06"
 },
 "role:cvshealth|salesforce sales administrator aetna commercial": {
 "first_seen": "2026-11-16T23:23:15Z",
@@ -3025,7 +3041,7 @@
 },
 "role:everpeak|salesforce hubspot admin": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-05"
+"last_seen": "2026-12-06"
 },
 "role:exavalu|salesforce solutions lead": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -3154,6 +3170,10 @@
 "role:guidehouse|senior salesforce technical architect": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-01"
+},
+"role:halvik|salesforce data architect": {
+"first_seen": "2026-12-06T21:54:25Z",
+"last_seen": "2026-12-06"
 },
 "role:harbor|salesforce developer": {
 "first_seen": "2026-11-21T20:37:12Z",
@@ -3493,6 +3513,10 @@
 },
 "role:lifewaychristianresources|senior marketing platform administrator salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
+"last_seen": "2026-12-06"
+},
+"role:lifted|#143508 senior salesforce ai integration engineer architect agentforce ape": {
+"first_seen": "2026-12-06T21:54:25Z",
 "last_seen": "2026-12-06"
 },
 "role:lightspeeddms|salesforce administrator": {
@@ -4739,9 +4763,17 @@
 "first_seen": "2026-10-15T18:10:10Z",
 "last_seen": "2026-12-02"
 },
+"workday:cvshealth:/job/CT---Hartford/Salesforce-AI---Platform-Architect_R1110514": {
+"first_seen": "2026-12-06T21:54:25Z",
+"last_seen": "2026-12-06"
+},
 "workday:cvshealth:/job/Hartford-Farmington-Ave-Rogers/Salesforce-Sales-Administrator-Aetna-Commercial_R1092121": {
 "first_seen": "2026-11-16T23:23:15Z",
 "last_seen": "2026-12-01"
+},
+"workday:cvshealth:/job/NY---New-York/Salesforce-Marketing-Cloud-Architect--Behavior-Change-Marketing-_R1120678": {
+"first_seen": "2026-12-06T21:54:25Z",
+"last_seen": "2026-12-06"
 },
 "workday:cvshealth:/job/PA---Work-from-home/Senior-Manager--Salesforce-Business-Intelligence-Developer-Commercial_R1051842": {
 "first_seen": "2026-10-13T07:20:31Z",
