@@ -7333,7 +7333,7 @@
 },
 "himalayas:https://himalayas.app/companies/ensono/jobs/aws-devops-engineer": {
 "first_seen": "2026-11-08T06:53:11Z",
-"last_seen": "2026-11-29"
+"last_seen": "2026-12-09"
 },
 "himalayas:https://himalayas.app/companies/ensono/jobs/expert-automation-observability-engineer": {
 "first_seen": "2026-11-03T20:32:37Z",
@@ -8509,7 +8509,7 @@
 },
 "himalayas:https://himalayas.app/companies/leolabs/jobs/senior-site-reliability-engineer-sre-5421900163": {
 "first_seen": "2026-10-12T06:49:27Z",
-"last_seen": "2026-11-25"
+"last_seen": "2026-12-09"
 },
 "himalayas:https://himalayas.app/companies/levi-strauss-co/jobs/engineer-ii-systems-reliability-engineering": {
 "first_seen": "2026-11-14T07:20:42Z",
@@ -9991,6 +9991,10 @@
 "first_seen": "2026-10-23T05:39:16Z",
 "last_seen": "2026-12-09"
 },
+"himalayas:https://himalayas.app/companies/rew-technology/jobs/middle-devops-engineer-gcp-migration-7755615562": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
+},
 "himalayas:https://himalayas.app/companies/rew-technology/jobs/principal-architect-hpc-ai-nvidia-ecosystem": {
 "first_seen": "2026-12-08T03:27:50Z",
 "last_seen": "2026-12-09"
@@ -10105,6 +10109,10 @@
 },
 "himalayas:https://himalayas.app/companies/salvo-software/jobs/senior-mlops-engineer-2868102100": {
 "first_seen": "2026-11-16T07:37:50Z",
+"last_seen": "2026-12-09"
+},
+"himalayas:https://himalayas.app/companies/samc-situsamc-holdings-corp/jobs/lead-site-reliability-engineer-gen-ai-team-remote": {
+"first_seen": "2026-12-09T12:15:12Z",
 "last_seen": "2026-12-09"
 },
 "himalayas:https://himalayas.app/companies/samc-situsamc-holdings-corp/jobs/lead-site-reliability-engineer-remote": {
@@ -10413,7 +10421,7 @@
 },
 "himalayas:https://himalayas.app/companies/startup-talents/jobs/devops-engineer": {
 "first_seen": "2026-11-04T07:12:43Z",
-"last_seen": "2026-12-03"
+"last_seen": "2026-12-09"
 },
 "himalayas:https://himalayas.app/companies/statewise/jobs/infrastructure-and-security-engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -11611,6 +11619,10 @@
 "first_seen": "2026-12-08T11:33:58Z",
 "last_seen": "2026-12-09"
 },
+"jobicy:159794": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
+},
 "jobicy:160303": {
 "first_seen": "2026-11-15T19:44:47Z",
 "last_seen": "2026-11-16"
@@ -11957,7 +11969,7 @@
 },
 "oracle:eeho.fa.us2.oraclecloud.com:337840": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-09"
 },
 "oracle:eeho.fa.us2.oraclecloud.com:338542": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -12827,6 +12839,22 @@
 "first_seen": "2026-12-02T12:26:50Z",
 "last_seen": "2026-12-04"
 },
+"oracle:eeho.fa.us2.oraclecloud.com:352069": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:352079": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:352084": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:352087": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
+},
 "oracle:eeho.fa.us2.oraclecloud.com:352099": {
 "first_seen": "2026-12-08T03:27:50Z",
 "last_seen": "2026-12-09"
@@ -12843,12 +12871,56 @@
 "first_seen": "2026-12-03T16:29:48Z",
 "last_seen": "2026-12-09"
 },
+"oracle:eeho.fa.us2.oraclecloud.com:352364": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
+},
 "oracle:eeho.fa.us2.oraclecloud.com:352438": {
 "first_seen": "2026-12-04T21:59:45Z",
 "last_seen": "2026-12-09"
 },
 "oracle:eeho.fa.us2.oraclecloud.com:352935": {
 "first_seen": "2026-12-05T08:47:45Z",
+"last_seen": "2026-12-09"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:352990": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:352992": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:353026": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:353027": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:353029": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:353051": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:353204": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:353246": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:353324": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:353325": {
+"first_seen": "2026-12-09T12:15:12Z",
 "last_seen": "2026-12-09"
 },
 "oracle:jpmc.fa.oraclecloud.com:210700972": {
@@ -13125,19 +13197,19 @@
 },
 "role:adobe|principal architect distributed systems and agentic ai security governance": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-09"
 },
 "role:adobe|senior ai systems engineer c++ applied ai": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-09"
 },
 "role:adobe|senior backend engineer cloud platform": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-09"
 },
 "role:adobe|senior engineer backend and ai systems": {
 "first_seen": "2026-12-04T01:46:48Z",
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-09"
 },
 "role:advisiondevelopment|devops platform engineer": {
 "first_seen": "2026-11-05T07:39:54Z",
@@ -17045,7 +17117,7 @@
 },
 "role:ensono|aws devops engineer": {
 "first_seen": "2026-11-08T06:53:11Z",
-"last_seen": "2026-11-29"
+"last_seen": "2026-12-09"
 },
 "role:ensono|expert automation and observability engineer": {
 "first_seen": "2026-11-03T20:32:37Z",
@@ -19181,7 +19253,7 @@
 },
 "role:leolabs|senior site reliability engineer site reliability engineer": {
 "first_seen": "2026-10-12T06:49:27Z",
-"last_seen": "2026-11-25"
+"last_seen": "2026-12-09"
 },
 "role:levistraussand|engineer 2 systems reliability engineering": {
 "first_seen": "2026-11-14T07:20:42Z",
@@ -21915,9 +21987,17 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-19"
 },
+"role:oracle|lead principal ai systems engineer oci ai infrastructure": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
+},
 "role:oracle|lead principal compute platform security engineer": {
 "first_seen": "2026-12-02T22:25:05Z",
 "last_seen": "2026-12-07"
+},
+"role:oracle|lead principal core infrastructure compute platform security engineer": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
 },
 "role:oracle|lead principal core infrastructure engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -21985,6 +22065,10 @@
 },
 "role:oracle|principal core infrastructure engineer data center telemetry and automation": {
 "first_seen": "2026-10-23T18:13:38Z",
+"last_seen": "2026-12-09"
+},
+"role:oracle|principal core infrastructure engineer gpu data plane": {
+"first_seen": "2026-12-09T12:15:12Z",
 "last_seen": "2026-12-09"
 },
 "role:oracle|principal core infrastructure engineer gpu validation": {
@@ -23327,6 +23411,10 @@
 "first_seen": "2026-10-23T05:39:16Z",
 "last_seen": "2026-12-09"
 },
+"role:rew|middle devops engineer gcp migration": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
+},
 "role:rew|principal architect hpc and ai nvidia ecosystem": {
 "first_seen": "2026-12-08T03:27:50Z",
 "last_seen": "2026-12-09"
@@ -23953,6 +24041,10 @@
 },
 "role:samcsitusamcholdings|lead site reliability engineer": {
 "first_seen": "2026-11-08T06:53:11Z",
+"last_seen": "2026-12-09"
+},
+"role:samcsitusamcholdings|lead site reliability engineer gen ai team": {
+"first_seen": "2026-12-09T12:15:12Z",
 "last_seen": "2026-12-09"
 },
 "role:samcsitusamcholdings|senior site reliability engineer remote us": {
@@ -24641,7 +24733,7 @@
 },
 "role:startuptalents|devops engineer": {
 "first_seen": "2026-11-04T07:12:43Z",
-"last_seen": "2026-12-03"
+"last_seen": "2026-12-09"
 },
 "role:statewise|infrastructure and security engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -25590,6 +25682,10 @@
 "role:vectara|platform engineer": {
 "first_seen": "2026-11-18T08:13:05Z",
 "last_seen": "2026-11-22"
+},
+"role:veeamsoftware|senior staff platform engineer": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
 },
 "role:veevasystems|associate devops engineer": {
 "first_seen": "2026-10-15T18:07:32Z",
@@ -27103,6 +27199,10 @@
 "first_seen": "2026-12-05T08:47:45Z",
 "last_seen": "2026-12-09"
 },
+"weworkremotely:upstart-senior-software-engineer-machine-learning-platform?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs": {
+"first_seen": "2026-12-09T12:15:12Z",
+"last_seen": "2026-12-09"
+},
 "weworkremotely:upsun-senior-site-reliability-engineer": {
 "first_seen": "2026-11-19T22:08:10Z",
 "last_seen": "2026-11-19"
@@ -27149,19 +27249,19 @@
 },
 "workday:adobe:/job/San-Jose/Principal-AI-Systems-Engineer---C-----Applied-AI_R170076": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-09"
 },
 "workday:adobe:/job/San-Jose/Principal-Architect---Security--Privacy-and-Governance-in-Large-scale-Enterprise-Agentic-AI-Solutions_R171198": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-09"
 },
 "workday:adobe:/job/San-Jose/Senior-Backend-Engineer---Cloud-Platform_R168509": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-09"
 },
 "workday:adobe:/job/San-Jose/Senior-Engineer--Backend---AI-Systems_R173802-1": {
 "first_seen": "2026-12-04T01:46:48Z",
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-09"
 },
 "workday:autodesk:/job/Idaho-USA---Remote/Senior-Site-Reliability-Engineer_26WD99276-2": {
 "first_seen": "2026-10-11T23:44:47Z",
