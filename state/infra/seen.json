@@ -5617,7 +5617,7 @@
 },
 "himalayas:https://himalayas.app/companies/altisales/jobs/revops-data-infrastructure-engineer-latam-remote": {
 "first_seen": "2026-11-14T07:20:42Z",
-"last_seen": "2026-11-25"
+"last_seen": "2026-12-10"
 },
 "himalayas:https://himalayas.app/companies/american-express-company/jobs/infrastructure-engineer-ii": {
 "first_seen": "2026-11-09T07:32:44Z",
@@ -7431,6 +7431,10 @@
 "first_seen": "2026-10-16T05:20:42Z",
 "last_seen": "2026-12-10"
 },
+"himalayas:https://himalayas.app/companies/epri/jobs/technical-leader-ii-fuel-materials-reliability": {
+"first_seen": "2026-12-10T15:01:05Z",
+"last_seen": "2026-12-10"
+},
 "himalayas:https://himalayas.app/companies/erp-suites/jobs/data-center-infrastructure-architect": {
 "first_seen": "2026-10-13T20:11:39Z",
 "last_seen": "2026-12-10"
@@ -7661,7 +7665,7 @@
 },
 "himalayas:https://himalayas.app/companies/fullstack-academy/jobs/instuctor-cloud-computing-devops-ccdo": {
 "first_seen": "2026-10-17T05:15:14Z",
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-10"
 },
 "himalayas:https://himalayas.app/companies/fullthrottle-ai/jobs/ai-platform-engineer": {
 "first_seen": "2026-10-12T22:02:31Z",
@@ -8243,6 +8247,10 @@
 "first_seen": "2026-11-21T08:00:55Z",
 "last_seen": "2026-12-10"
 },
+"himalayas:https://himalayas.app/companies/iren/jobs/site-reliability-engineer-i": {
+"first_seen": "2026-12-10T15:01:05Z",
+"last_seen": "2026-12-10"
+},
 "himalayas:https://himalayas.app/companies/iren/jobs/staff-software-engineer-platform-engineering": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-10"
@@ -8581,6 +8589,10 @@
 },
 "himalayas:https://himalayas.app/companies/levi-strauss-co/jobs/engineer-ii-systems-reliability-engineering": {
 "first_seen": "2026-11-14T07:20:42Z",
+"last_seen": "2026-12-10"
+},
+"himalayas:https://himalayas.app/companies/life360/jobs/senior-site-reliability-engineer-ii-infrastructure-ai-native": {
+"first_seen": "2026-12-10T15:01:05Z",
 "last_seen": "2026-12-10"
 },
 "himalayas:https://himalayas.app/companies/life360/jobs/staff-ai-platform-engineer": {
@@ -11545,7 +11557,7 @@
 },
 "jobicy:154909": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-15"
+"last_seen": "2026-12-10"
 },
 "jobicy:154974": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -11705,7 +11717,7 @@
 },
 "jobicy:160313": {
 "first_seen": "2026-11-15T19:44:47Z",
-"last_seen": "2026-11-16"
+"last_seen": "2026-12-10"
 },
 "jobicy:161040": {
 "first_seen": "2026-11-15T19:44:47Z",
@@ -11877,6 +11889,10 @@
 },
 "jobicy:168033": {
 "first_seen": "2026-12-09T00:38:52Z",
+"last_seen": "2026-12-10"
+},
+"jobicy:168297": {
+"first_seen": "2026-12-10T15:01:05Z",
 "last_seen": "2026-12-10"
 },
 "lever:zoox:17553007-7510-462d-b51f-be00606f7265": {
@@ -12829,7 +12845,7 @@
 },
 "oracle:eeho.fa.us2.oraclecloud.com:350843": {
 "first_seen": "2026-11-24T10:43:10Z",
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-10"
 },
 "oracle:eeho.fa.us2.oraclecloud.com:350871": {
 "first_seen": "2026-12-03T16:29:48Z",
@@ -13649,7 +13665,7 @@
 },
 "role:altisales|revops data infrastructure engineer": {
 "first_seen": "2026-11-14T07:20:42Z",
-"last_seen": "2026-11-25"
+"last_seen": "2026-12-10"
 },
 "role:amazonaws|applied scientist machine learning accelerator annapurna labs": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -15893,7 +15909,7 @@
 },
 "role:clickup|senior security engineer infrastructure security": {
 "first_seen": "2026-11-15T19:44:47Z",
-"last_seen": "2026-11-16"
+"last_seen": "2026-12-10"
 },
 "role:climavision|data platform engineer": {
 "first_seen": "2026-12-04T21:59:45Z",
@@ -17295,6 +17311,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-10"
 },
+"role:epri|technical leader 2 fuel materials and reliability": {
+"first_seen": "2026-12-10T15:01:05Z",
+"last_seen": "2026-12-10"
+},
 "role:equinix|distinguished engineer ai infrastructure": {
 "first_seen": "2026-10-17T05:15:14Z",
 "last_seen": "2026-11-12"
@@ -17917,7 +17937,7 @@
 },
 "role:fullstackacademy|instuctor cloud computing and devops ccdo": {
 "first_seen": "2026-10-17T05:15:14Z",
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-10"
 },
 "role:fullthrottle|ai platform engineer": {
 "first_seen": "2026-10-12T22:02:31Z",
@@ -18461,7 +18481,7 @@
 },
 "role:himsandhers|senior staff machine learning systems engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-15"
+"last_seen": "2026-12-10"
 },
 "role:himsandhers|senior staff platform engineer": {
 "first_seen": "2026-12-01T16:56:42Z",
@@ -18841,6 +18861,10 @@
 },
 "role:iren|senior software engineer platform engineering": {
 "first_seen": "2026-11-21T08:00:55Z",
+"last_seen": "2026-12-10"
+},
+"role:iren|site reliability engineer i": {
+"first_seen": "2026-12-10T15:01:05Z",
 "last_seen": "2026-12-10"
 },
 "role:iren|staff software engineer platform engineering": {
@@ -19405,6 +19429,10 @@
 },
 "role:levistraussand|engineer 2 systems reliability engineering": {
 "first_seen": "2026-11-14T07:20:42Z",
+"last_seen": "2026-12-10"
+},
+"role:life360|senior site reliability engineer 2 infrastructure ai native": {
+"first_seen": "2026-12-10T15:01:05Z",
 "last_seen": "2026-12-10"
 },
 "role:life360|staff ai platform engineer": {
@@ -25437,6 +25465,10 @@
 },
 "role:thisway|distributed systems engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
+"last_seen": "2026-12-10"
+},
+"role:thumbtack|full stack engineer ai platform": {
+"first_seen": "2026-12-10T15:01:05Z",
 "last_seen": "2026-12-10"
 },
 "role:thumbtack|senior software engineer site reliability engineering": {
