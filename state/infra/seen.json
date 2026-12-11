@@ -3615,6 +3615,10 @@
 "first_seen": "2026-12-05T08:47:45Z",
 "last_seen": "2026-12-11"
 },
+"greenhouse:doordashusa:8473973": {
+"first_seen": "2026-12-11T16:01:57Z",
+"last_seen": "2026-12-11"
+},
 "greenhouse:dropbox:8280093": {
 "first_seen": "2026-10-17T05:15:14Z",
 "last_seen": "2026-12-11"
@@ -5179,6 +5183,10 @@
 "first_seen": "2026-12-11T07:03:55Z",
 "last_seen": "2026-12-11"
 },
+"hackernews:50849597:0": {
+"first_seen": "2026-12-11T16:01:57Z",
+"last_seen": "2026-12-11"
+},
 "himalayas:https://himalayas.app/companies/3cloud/jobs/senior-consultant-data-platforms-architecture-9160361106": {
 "first_seen": "2026-11-18T08:13:05Z",
 "last_seen": "2026-12-11"
@@ -5573,7 +5581,7 @@
 },
 "himalayas:https://himalayas.app/companies/altisales/jobs/revops-data-infrastructure-engineer-latam-remote": {
 "first_seen": "2026-11-14T07:20:42Z",
-"last_seen": "2026-12-10"
+"last_seen": "2026-12-11"
 },
 "himalayas:https://himalayas.app/companies/american-express-company/jobs/infrastructure-engineer-ii": {
 "first_seen": "2026-11-09T07:32:44Z",
@@ -5677,7 +5685,7 @@
 },
 "himalayas:https://himalayas.app/companies/arthrex/jobs/engineer-sr-i-product-security-ai-platform-engineer-remote-us-remote": {
 "first_seen": "2026-11-22T20:44:48Z",
-"last_seen": "2026-11-24"
+"last_seen": "2026-12-11"
 },
 "himalayas:https://himalayas.app/companies/ascending/jobs/site-reliability-engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -5981,7 +5989,7 @@
 },
 "himalayas:https://himalayas.app/companies/blueflag-llp/jobs/principal-software-engineer-cloud-and-ai-platforms": {
 "first_seen": "2026-12-05T08:47:45Z",
-"last_seen": "2026-12-10"
+"last_seen": "2026-12-11"
 },
 "himalayas:https://himalayas.app/companies/bluelight-consulting/jobs/devops-engineer-remote-latin-america": {
 "first_seen": "2026-12-04T01:46:48Z",
@@ -7433,7 +7441,7 @@
 },
 "himalayas:https://himalayas.app/companies/excyl-inc/jobs/sr-devops-engineer": {
 "first_seen": "2026-11-01T18:50:49Z",
-"last_seen": "2026-12-10"
+"last_seen": "2026-12-11"
 },
 "himalayas:https://himalayas.app/companies/exemplar-companies/jobs/ai-platform-developer-3150660890": {
 "first_seen": "2026-11-18T21:52:59Z",
@@ -11839,6 +11847,10 @@
 "first_seen": "2026-12-10T15:01:05Z",
 "last_seen": "2026-12-11"
 },
+"jobicy:168450": {
+"first_seen": "2026-12-11T16:01:57Z",
+"last_seen": "2026-12-11"
+},
 "lever:zoox:17553007-7510-462d-b51f-be00606f7265": {
 "first_seen": "2026-12-04T01:46:48Z",
 "last_seen": "2026-12-11"
@@ -13577,7 +13589,7 @@
 },
 "role:altisales|revops data infrastructure engineer": {
 "first_seen": "2026-11-14T07:20:42Z",
-"last_seen": "2026-12-10"
+"last_seen": "2026-12-11"
 },
 "role:amazonaws|applied scientist machine learning accelerator annapurna labs": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -14313,7 +14325,7 @@
 },
 "role:arthrex|engineer senior i product security ai platform engineer remote": {
 "first_seen": "2026-11-22T20:44:48Z",
-"last_seen": "2026-11-24"
+"last_seen": "2026-12-11"
 },
 "role:ascending|site reliability engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -14753,7 +14765,7 @@
 },
 "role:blueflagllp|principal software engineer cloud and ai platforms": {
 "first_seen": "2026-12-05T08:47:45Z",
-"last_seen": "2026-12-10"
+"last_seen": "2026-12-11"
 },
 "role:bluelightconsulting|devops engineer remote latin america": {
 "first_seen": "2026-12-04T01:46:48Z",
@@ -16851,6 +16863,10 @@
 "first_seen": "2026-11-25T23:07:06Z",
 "last_seen": "2026-12-11"
 },
+"role:doordash|principal engineer data platform": {
+"first_seen": "2026-12-11T16:01:57Z",
+"last_seen": "2026-12-11"
+},
 "role:doordash|senior machine learning scientist applied causal inference": {
 "first_seen": "2026-11-18T21:52:59Z",
 "last_seen": "2026-12-11"
@@ -17369,7 +17385,7 @@
 },
 "role:excyl|senior devops engineer": {
 "first_seen": "2026-11-01T18:50:49Z",
-"last_seen": "2026-12-10"
+"last_seen": "2026-12-11"
 },
 "role:exemplarcompanies|ai platform developer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -23245,6 +23261,10 @@
 },
 "role:rapinnotech|senior kubernetes engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
+"last_seen": "2026-12-11"
+},
+"role:ratehub|devops site reliability engineer": {
+"first_seen": "2026-12-11T16:01:57Z",
 "last_seen": "2026-12-11"
 },
 "role:ravenpack|senior machine learning engineer search and llm ops": {

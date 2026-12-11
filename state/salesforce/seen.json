@@ -1175,6 +1175,14 @@
 "first_seen": "2026-12-11T07:08:31Z",
 "last_seen": "2026-12-11"
 },
+"himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/141608-salesforce-data-cloud-developer": {
+"first_seen": "2026-12-11T16:06:56Z",
+"last_seen": "2026-12-11"
+},
+"himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/141609-salesforce-revenue-cloud-and-cpq-architect-zuora-billing": {
+"first_seen": "2026-12-11T16:06:56Z",
+"last_seen": "2026-12-11"
+},
 "himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/143508-senior-salesforce-ai-integration-engineer-architect-agentforce-ape": {
 "first_seen": "2026-12-06T21:54:25Z",
 "last_seen": "2026-12-11"
@@ -1494,6 +1502,10 @@
 "himalayas:https://himalayas.app/companies/recruitytalent/jobs/senior-salesforce-developer": {
 "first_seen": "2026-10-12T06:51:41Z",
 "last_seen": "2026-11-01"
+},
+"himalayas:https://himalayas.app/companies/regions-bank/jobs/salesforce-enterprise-architect": {
+"first_seen": "2026-12-11T16:06:56Z",
+"last_seen": "2026-12-11"
 },
 "himalayas:https://himalayas.app/companies/republic-services/jobs/sr-salesforce-developer": {
 "first_seen": "2026-11-14T19:11:13Z",
@@ -2821,7 +2833,7 @@
 },
 "role:cvshealth|salesforce ai and platform architect": {
 "first_seen": "2026-12-06T21:54:25Z",
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-11"
 },
 "role:cvshealth|salesforce marketing cloud architect behavior change marketing": {
 "first_seen": "2026-12-06T21:54:25Z",
@@ -3495,6 +3507,14 @@
 "first_seen": "2026-12-11T07:08:31Z",
 "last_seen": "2026-12-11"
 },
+"role:lifted|#141608 salesforce data cloud developer": {
+"first_seen": "2026-12-11T16:06:56Z",
+"last_seen": "2026-12-11"
+},
+"role:lifted|#141609 salesforce revenue cloud and cpq architect zuora billing": {
+"first_seen": "2026-12-11T16:06:56Z",
+"last_seen": "2026-12-11"
+},
 "role:lifted|#143508 senior salesforce ai integration engineer architect agentforce ape": {
 "first_seen": "2026-12-06T21:54:25Z",
 "last_seen": "2026-12-11"
@@ -3950,6 +3970,10 @@
 "role:recruitytalent|senior salesforce developer": {
 "first_seen": "2026-10-12T06:51:41Z",
 "last_seen": "2026-11-01"
+},
+"role:regionsbank|salesforce enterprise architect": {
+"first_seen": "2026-12-11T16:06:56Z",
+"last_seen": "2026-12-11"
 },
 "role:republicservices|senior salesforce developer": {
 "first_seen": "2026-11-14T19:11:13Z",
@@ -4701,7 +4725,7 @@
 },
 "workday:cvshealth:/job/CT---Hartford/Salesforce-AI---Platform-Architect_R1110514": {
 "first_seen": "2026-12-06T21:54:25Z",
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-11"
 },
 "workday:cvshealth:/job/Hartford-Farmington-Ave-Rogers/Salesforce-Sales-Administrator-Aetna-Commercial_R1092121": {
 "first_seen": "2026-11-16T23:23:15Z",
