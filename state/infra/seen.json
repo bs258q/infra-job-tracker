@@ -455,6 +455,10 @@
 "first_seen": "2026-12-10T05:00:50Z",
 "last_seen": "2026-12-12"
 },
+"amazon:10627458": {
+"first_seen": "2026-12-12T15:17:19Z",
+"last_seen": "2026-12-12"
+},
 "amazon:3119465": {
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-08"
@@ -6509,7 +6513,7 @@
 },
 "himalayas:https://himalayas.app/companies/callminer/jobs/devops-engineer": {
 "first_seen": "2026-11-06T07:35:29Z",
-"last_seen": "2026-11-26"
+"last_seen": "2026-12-12"
 },
 "himalayas:https://himalayas.app/companies/cambridge-computer-services-inc/jobs/hpc-ai-network-technologist": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -6609,6 +6613,10 @@
 },
 "himalayas:https://himalayas.app/companies/cdw/jobs/consulting-solutions-executive-hybrid-infrastructure": {
 "first_seen": "2026-10-11T23:44:47Z",
+"last_seen": "2026-12-12"
+},
+"himalayas:https://himalayas.app/companies/cedars-sinai-medical-center/jobs/ai-platform-engineer": {
+"first_seen": "2026-12-12T15:17:19Z",
 "last_seen": "2026-12-12"
 },
 "himalayas:https://himalayas.app/companies/censys/jobs/senior-distributed-systems-engineer-3280492935": {
@@ -6850,6 +6858,10 @@
 "himalayas:https://himalayas.app/companies/concentrix/jobs/senior-ai-ml-engineer-slm-optimization-inference": {
 "first_seen": "2026-11-02T07:11:27Z",
 "last_seen": "2026-12-01"
+},
+"himalayas:https://himalayas.app/companies/concept-solutions-llc/jobs/devsecops-engineer-cloud-platform-engineering": {
+"first_seen": "2026-12-12T15:17:19Z",
+"last_seen": "2026-12-12"
 },
 "himalayas:https://himalayas.app/companies/conduent/jobs/infrastructure-systems-engineer-iii-9428323185": {
 "first_seen": "2026-10-30T19:06:55Z",
@@ -7707,6 +7719,10 @@
 "first_seen": "2026-11-04T07:12:43Z",
 "last_seen": "2026-11-13"
 },
+"himalayas:https://himalayas.app/companies/general-dynamics-mission-systems/jobs/advanced-systems-engineer-ai-reliability-engineering": {
+"first_seen": "2026-12-12T15:17:19Z",
+"last_seen": "2026-12-12"
+},
 "himalayas:https://himalayas.app/companies/general-motors/jobs/staff-cloud-identity-platform-engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-10-29"
@@ -8227,6 +8243,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-03"
 },
+"himalayas:https://himalayas.app/companies/jda-tsg/jobs/customer-engineer-windows-server-hybrid-infrastructure": {
+"first_seen": "2026-12-12T15:17:19Z",
+"last_seen": "2026-12-12"
+},
 "himalayas:https://himalayas.app/companies/jeffreym-consulting/jobs/senior-data-center-engineer-ai-hcp-infrastructure": {
 "first_seen": "2026-11-16T07:37:50Z",
 "last_seen": "2026-12-12"
@@ -8691,6 +8711,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-12"
 },
+"himalayas:https://himalayas.app/companies/m9-solutions/jobs/kubernetes-platform-admin-engineer": {
+"first_seen": "2026-12-12T15:17:19Z",
+"last_seen": "2026-12-12"
+},
 "himalayas:https://himalayas.app/companies/m9-solutions/jobs/senior-advanced-it-network-site-reliability-engineer": {
 "first_seen": "2026-12-06T08:32:50Z",
 "last_seen": "2026-12-12"
@@ -8818,6 +8842,10 @@
 "himalayas:https://himalayas.app/companies/merative/jobs/senior-devops-engineer": {
 "first_seen": "2026-12-06T21:48:50Z",
 "last_seen": "2026-12-08"
+},
+"himalayas:https://himalayas.app/companies/mercury-insurance/jobs/principal-site-reliability-engineer-sre": {
+"first_seen": "2026-12-12T15:17:19Z",
+"last_seen": "2026-12-12"
 },
 "himalayas:https://himalayas.app/companies/mercury-insurance/jobs/principal-sre-engineer": {
 "first_seen": "2026-12-04T01:46:48Z",
@@ -10917,7 +10945,7 @@
 },
 "himalayas:https://himalayas.app/companies/upstart/jobs/software-engineer-site-reliability": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-12"
+"last_seen": "2026-12-12"
 },
 "himalayas:https://himalayas.app/companies/upwind-security/jobs/devops-engineer-us-east-coast-central": {
 "first_seen": "2026-11-05T07:39:54Z",
@@ -11074,6 +11102,10 @@
 "himalayas:https://himalayas.app/companies/virtasant/jobs/future-openings-sre-compute-linux-kubernetes-containers": {
 "first_seen": "2026-10-29T06:43:08Z",
 "last_seen": "2026-10-30"
+},
+"himalayas:https://himalayas.app/companies/virtasant/jobs/l3-sre": {
+"first_seen": "2026-12-12T15:17:19Z",
+"last_seen": "2026-12-12"
 },
 "himalayas:https://himalayas.app/companies/virtasant/jobs/senior-devops-platform-engineer-azure": {
 "first_seen": "2026-11-09T07:32:44Z",
@@ -11795,6 +11827,14 @@
 "first_seen": "2026-12-11T16:01:57Z",
 "last_seen": "2026-12-12"
 },
+"jobicy:168558": {
+"first_seen": "2026-12-12T15:17:19Z",
+"last_seen": "2026-12-12"
+},
+"jobicy:168574": {
+"first_seen": "2026-12-12T15:17:19Z",
+"last_seen": "2026-12-12"
+},
 "lever:zoox:17553007-7510-462d-b51f-be00606f7265": {
 "first_seen": "2026-12-04T01:46:48Z",
 "last_seen": "2026-12-12"
@@ -12225,7 +12265,7 @@
 },
 "oracle:eeho.fa.us2.oraclecloud.com:344030": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-12"
 },
 "oracle:eeho.fa.us2.oraclecloud.com:344032": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -12349,7 +12389,7 @@
 },
 "oracle:eeho.fa.us2.oraclecloud.com:346671": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-12"
 },
 "oracle:eeho.fa.us2.oraclecloud.com:346672": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -12533,7 +12573,7 @@
 },
 "oracle:eeho.fa.us2.oraclecloud.com:349209": {
 "first_seen": "2026-10-31T06:32:23Z",
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-12"
 },
 "oracle:eeho.fa.us2.oraclecloud.com:349236": {
 "first_seen": "2026-10-30T19:06:55Z",
@@ -13121,6 +13161,14 @@
 },
 "remoteok:1138839": {
 "first_seen": "2026-12-11T07:03:55Z",
+"last_seen": "2026-12-12"
+},
+"role:1password|developer device trust reliability": {
+"first_seen": "2026-12-12T15:17:19Z",
+"last_seen": "2026-12-12"
+},
+"role:1password|senior staff cloud platform engineer": {
+"first_seen": "2026-12-12T15:17:19Z",
 "last_seen": "2026-12-12"
 },
 "role:1x|senior devops engineer": {
@@ -13865,7 +13913,7 @@
 },
 "role:amazonaws|software development engineer ai machine learning aws neuron model inference": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-10"
+"last_seen": "2026-12-12"
 },
 "role:amazonaws|software development engineer ai machine learning networking disaggregated inference annapurna labs annapurna labs": {
 "first_seen": "2026-12-02T12:26:50Z",
@@ -15113,7 +15161,7 @@
 },
 "role:callminer|devops engineer": {
 "first_seen": "2026-11-06T07:35:29Z",
-"last_seen": "2026-11-26"
+"last_seen": "2026-12-12"
 },
 "role:cambridgecomputerservices|hpc ai network technologist": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -15249,6 +15297,10 @@
 },
 "role:cdw|consulting solutions executive hybrid infrastructure": {
 "first_seen": "2026-10-11T23:44:47Z",
+"last_seen": "2026-12-12"
+},
+"role:cedarssinaimedicalcenter|ai platform engineer": {
+"first_seen": "2026-12-12T15:17:19Z",
 "last_seen": "2026-12-12"
 },
 "role:censys|senior distributed systems engineer": {
@@ -16030,6 +16082,10 @@
 "role:concentrix|senior ai machine learning engineer slm optimization and inference": {
 "first_seen": "2026-11-02T07:11:27Z",
 "last_seen": "2026-12-01"
+},
+"role:conceptsolutions|devsecops engineer cloud and platform engineering": {
+"first_seen": "2026-12-12T15:17:19Z",
+"last_seen": "2026-12-12"
 },
 "role:conduent|infrastructure systems engineer 3": {
 "first_seen": "2026-10-30T19:06:55Z",
@@ -17935,6 +17991,10 @@
 "first_seen": "2026-11-04T07:12:43Z",
 "last_seen": "2026-11-13"
 },
+"role:generaldynamicsmissionsystems|advanced systems engineer ai reliability engineering": {
+"first_seen": "2026-12-12T15:17:19Z",
+"last_seen": "2026-12-12"
+},
 "role:generalist|research scientist post training": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-12"
@@ -18819,6 +18879,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-03"
 },
+"role:jdatsg|customer engineer windows server and hybrid infrastructure": {
+"first_seen": "2026-12-12T15:17:19Z",
+"last_seen": "2026-12-12"
+},
 "role:jeffreymconsulting|senior data center engineer ai hcp infrastructure": {
 "first_seen": "2026-11-16T07:37:50Z",
 "last_seen": "2026-12-12"
@@ -19607,6 +19671,10 @@
 "first_seen": "2026-11-16T07:37:50Z",
 "last_seen": "2026-12-12"
 },
+"role:m9solutions|kubernetes platform admin engineer": {
+"first_seen": "2026-12-12T15:17:19Z",
+"last_seen": "2026-12-12"
+},
 "role:m9solutions|senior advanced it network site reliability engineer": {
 "first_seen": "2026-12-06T08:32:50Z",
 "last_seen": "2026-12-12"
@@ -19821,6 +19889,10 @@
 },
 "role:mercuryinsurance|principal site reliability engineer engineer site reliability engineer": {
 "first_seen": "2026-12-11T07:03:55Z",
+"last_seen": "2026-12-12"
+},
+"role:mercuryinsurance|principal site reliability engineer site reliability engineer": {
+"first_seen": "2026-12-12T15:17:19Z",
 "last_seen": "2026-12-12"
 },
 "role:mercury|senior infrastructure engineer": {
@@ -25633,7 +25705,7 @@
 },
 "role:upstart|software engineer site reliability": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-12"
+"last_seen": "2026-12-12"
 },
 "role:upsun|senior site reliability engineer": {
 "first_seen": "2026-11-19T22:08:10Z",
@@ -25814,6 +25886,10 @@
 "role:virtasant|future openings site reliability engineer compute linux kubernetes containers": {
 "first_seen": "2026-10-29T06:43:08Z",
 "last_seen": "2026-10-30"
+},
+"role:virtasant|l3 site reliability engineer": {
+"first_seen": "2026-12-12T15:17:19Z",
+"last_seen": "2026-12-12"
 },
 "role:virtasant|senior devops platform engineer azure": {
 "first_seen": "2026-11-09T07:32:44Z",
@@ -26493,11 +26569,11 @@
 },
 "role:zillow|senior enterprise ai platform administrator": {
 "first_seen": "2026-11-16T07:37:50Z",
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-12"
 },
 "role:zillow|senior software development engineer platform engineering": {
 "first_seen": "2026-11-17T22:13:03Z",
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-12"
 },
 "role:zingtree|senior devops platform reliability engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -28697,10 +28773,10 @@
 },
 "workday:zillow:/job/Remote-USA/Senior-Enterprise-AI-Platform-Administrator_P751850-1": {
 "first_seen": "2026-11-16T07:37:50Z",
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-12"
 },
 "workday:zillow:/job/Remote-USA/Senior-Software-Development-Engineer--Backend_P751857-1": {
 "first_seen": "2026-11-17T22:13:03Z",
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-12"
 }
 }

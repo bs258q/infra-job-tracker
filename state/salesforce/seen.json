@@ -1107,6 +1107,10 @@
 "first_seen": "2026-10-24T17:20:37Z",
 "last_seen": "2026-12-12"
 },
+"himalayas:https://himalayas.app/companies/koniag-government-services/jobs/lead-salesforce-technical-architect": {
+"first_seen": "2026-12-12T15:22:24Z",
+"last_seen": "2026-12-12"
+},
 "himalayas:https://himalayas.app/companies/koniag-government-services/jobs/mid-level-mulesoft-integration-developer": {
 "first_seen": "2026-11-04T07:15:18Z",
 "last_seen": "2026-11-10"
@@ -1477,6 +1481,10 @@
 },
 "himalayas:https://himalayas.app/companies/properexpression/jobs/senior-revops-solutions-architect-hubspot-salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
+"last_seen": "2026-12-12"
+},
+"himalayas:https://himalayas.app/companies/purdue-university/jobs/salesforce-administrator-remote-in-us": {
+"first_seen": "2026-12-12T15:22:24Z",
 "last_seen": "2026-12-12"
 },
 "himalayas:https://himalayas.app/companies/purdue-university/jobs/salesforce-marketing-cloud-administrator-remote-in-us": {
@@ -3451,6 +3459,10 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-12"
 },
+"role:koniaggovernmentservices|lead salesforce technical architect": {
+"first_seen": "2026-12-12T15:22:24Z",
+"last_seen": "2026-12-12"
+},
 "role:koniaggovernmentservices|mid level mulesoft integration developer": {
 "first_seen": "2026-11-04T07:15:18Z",
 "last_seen": "2026-11-10"
@@ -3906,6 +3918,10 @@
 "role:prospectus|healthcare salesforce solutions architect health cloud life sciences req d": {
 "first_seen": "2026-10-19T19:50:07Z",
 "last_seen": "2026-11-17"
+},
+"role:purdueuniversity|salesforce administrator": {
+"first_seen": "2026-12-12T15:22:24Z",
+"last_seen": "2026-12-12"
 },
 "role:purdueuniversity|salesforce marketing cloud administrator": {
 "first_seen": "2026-10-28T19:29:36Z",
