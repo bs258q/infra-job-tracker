@@ -1711,6 +1711,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-07"
 },
+"ashby:liquid-ai:3914c96f-0fbe-4bae-92fa-5a98f9a927f1": {
+"first_seen": "2026-12-13T14:04:24Z",
+"last_seen": "2026-12-13"
+},
 "ashby:liquid-ai:a25b97f4-02ee-4453-a2e1-f8d5cfe2c4b4": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-13"
@@ -5743,6 +5747,10 @@
 "first_seen": "2026-10-17T16:56:14Z",
 "last_seen": "2026-11-01"
 },
+"himalayas:https://himalayas.app/companies/babel-audio/jobs/bengali-conversation-partner-ai-training": {
+"first_seen": "2026-12-13T14:04:24Z",
+"last_seen": "2026-12-13"
+},
 "himalayas:https://himalayas.app/companies/babel-audio/jobs/english-video-conversation-partner-for-ai-training": {
 "first_seen": "2026-12-04T21:59:45Z",
 "last_seen": "2026-12-13"
@@ -6459,6 +6467,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-13"
 },
+"himalayas:https://himalayas.app/companies/canonical/jobs/senior-site-reliability-engineer-public-cloud": {
+"first_seen": "2026-12-13T14:04:24Z",
+"last_seen": "2026-12-13"
+},
 "himalayas:https://himalayas.app/companies/canonical/jobs/senior-site-reliability-gitops-engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-13"
@@ -6542,6 +6554,10 @@
 "himalayas:https://himalayas.app/companies/censys/jobs/senior-site-reliability-engineer": {
 "first_seen": "2026-11-01T07:04:38Z",
 "last_seen": "2026-12-04"
+},
+"himalayas:https://himalayas.app/companies/censys/jobs/staff-finops-engineer-infrastructure-ai": {
+"first_seen": "2026-12-13T14:04:24Z",
+"last_seen": "2026-12-13"
 },
 "himalayas:https://himalayas.app/companies/centene-corporation/jobs/senior-infrastructure-security-engineer-5365142313": {
 "first_seen": "2026-10-29T06:43:08Z",
@@ -8915,6 +8931,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-11"
 },
+"himalayas:https://himalayas.app/companies/miratech/jobs/site-reliability-engineer-4380013016": {
+"first_seen": "2026-12-13T14:04:24Z",
+"last_seen": "2026-12-13"
+},
 "himalayas:https://himalayas.app/companies/mirion-technologies/jobs/sr-data-engineer-data-platform": {
 "first_seen": "2026-11-03T20:32:37Z",
 "last_seen": "2026-12-13"
@@ -10495,6 +10515,10 @@
 "first_seen": "2026-11-28T08:43:49Z",
 "last_seen": "2026-12-12"
 },
+"himalayas:https://himalayas.app/companies/talentpluto/jobs/senior-platform-engineer-106882681": {
+"first_seen": "2026-12-13T14:04:24Z",
+"last_seen": "2026-12-13"
+},
 "himalayas:https://himalayas.app/companies/talentpluto/jobs/senior-platform-engineer-openrelay": {
 "first_seen": "2026-10-12T22:02:31Z",
 "last_seen": "2026-11-20"
@@ -10973,6 +10997,10 @@
 },
 "himalayas:https://himalayas.app/companies/verantos/jobs/senior-platform-engineer": {
 "first_seen": "2026-10-17T05:15:14Z",
+"last_seen": "2026-12-13"
+},
+"himalayas:https://himalayas.app/companies/verizon-wireless/jobs/distinguided-architect-ai-infrastructure-solutions": {
+"first_seen": "2026-12-13T14:04:24Z",
 "last_seen": "2026-12-13"
 },
 "himalayas:https://himalayas.app/companies/verizon-wireless/jobs/distinguished-architect-ai-infrastructure-solutions": {
@@ -11585,7 +11613,7 @@
 },
 "jobicy:161526": {
 "first_seen": "2026-11-15T19:44:47Z",
-"last_seen": "2026-11-19"
+"last_seen": "2026-12-13"
 },
 "jobicy:161545": {
 "first_seen": "2026-11-15T19:44:47Z",
@@ -11593,7 +11621,7 @@
 },
 "jobicy:161625": {
 "first_seen": "2026-11-15T19:44:47Z",
-"last_seen": "2026-11-19"
+"last_seen": "2026-12-13"
 },
 "jobicy:161903": {
 "first_seen": "2026-11-15T19:44:47Z",
@@ -13185,15 +13213,15 @@
 },
 "role:adobe|principal architect distributed systems and agentic ai security governance": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-13"
 },
 "role:adobe|senior ai systems engineer c++ applied ai": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-13"
 },
 "role:adobe|senior backend engineer cloud platform": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-13"
 },
 "role:adobe|senior engineer backend and ai systems": {
 "first_seen": "2026-12-04T01:46:48Z",
@@ -14343,6 +14371,10 @@
 "first_seen": "2026-10-17T16:56:14Z",
 "last_seen": "2026-11-01"
 },
+"role:babelaudio|bengali conversation partner ai training": {
+"first_seen": "2026-12-13T14:04:24Z",
+"last_seen": "2026-12-13"
+},
 "role:babelaudio|english video conversation partner for ai training": {
 "first_seen": "2026-12-04T21:59:45Z",
 "last_seen": "2026-12-13"
@@ -15111,6 +15143,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-13"
 },
+"role:canonical|senior site reliability engineer public cloud": {
+"first_seen": "2026-12-13T14:04:24Z",
+"last_seen": "2026-12-13"
+},
 "role:canonical|senior site reliability gitops engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-13"
@@ -15214,6 +15250,10 @@
 "role:censys|senior site reliability engineer": {
 "first_seen": "2026-11-01T07:04:38Z",
 "last_seen": "2026-12-04"
+},
+"role:censys|staff finops engineer infrastructure and ai": {
+"first_seen": "2026-12-13T14:04:24Z",
+"last_seen": "2026-12-13"
 },
 "role:centene|senior infrastructure security engineer": {
 "first_seen": "2026-10-29T06:43:08Z",
@@ -19451,6 +19491,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-07"
 },
+"role:liquid|member of technical staff product engineer developer platform": {
+"first_seen": "2026-12-13T14:04:24Z",
+"last_seen": "2026-12-13"
+},
 "role:livekit|full time livekit is building the infrastructure layer for the voice driven era of computing our platform gives developers everything they need to build test deploy scale and observe agents in production hiring": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-01"
@@ -19934,6 +19978,10 @@
 "role:mirantis|senior software engineer ai infrastructure": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-11"
+},
+"role:miratech|site reliability engineer": {
+"first_seen": "2026-12-13T14:04:24Z",
+"last_seen": "2026-12-13"
 },
 "role:mirion|senior data engineer data platform": {
 "first_seen": "2026-11-03T20:32:37Z",
@@ -22361,7 +22409,7 @@
 },
 "role:particle41|lead devops engineer": {
 "first_seen": "2026-11-15T19:44:47Z",
-"last_seen": "2026-11-19"
+"last_seen": "2026-12-13"
 },
 "role:partnerize|site reliability engineer": {
 "first_seen": "2026-12-10T05:00:50Z",
@@ -24505,7 +24553,7 @@
 },
 "role:snap|software engineer machine learning infrastructure core inference level 3": {
 "first_seen": "2026-12-10T05:00:50Z",
-"last_seen": "2026-12-10"
+"last_seen": "2026-12-13"
 },
 "role:snap|software engineer machine learning infrastructure core inference level 4": {
 "first_seen": "2026-10-15T18:07:32Z",
@@ -24513,7 +24561,7 @@
 },
 "role:snap|software engineer machine learning infrastructure level 4 machine learning platform experience": {
 "first_seen": "2026-12-10T05:00:50Z",
-"last_seen": "2026-12-10"
+"last_seen": "2026-12-13"
 },
 "role:snap|software engineer machine learning infrastructure level 5": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -24525,7 +24573,11 @@
 },
 "role:snap|software engineer machine learning infrastructure machine learning platform level 5": {
 "first_seen": "2026-10-15T18:07:32Z",
-"last_seen": "2026-12-10"
+"last_seen": "2026-12-13"
+},
+"role:snap|staff software engineer core infrastructure": {
+"first_seen": "2026-12-13T14:04:24Z",
+"last_seen": "2026-12-13"
 },
 "role:snowflake|intermediate senior software engineer cortex llm training platform": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -24881,7 +24933,7 @@
 },
 "role:talentpluto|senior platform engineer": {
 "first_seen": "2026-11-28T08:43:49Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-13"
 },
 "role:talentpluto|senior platform engineer openrelay": {
 "first_seen": "2026-10-12T22:02:31Z",
@@ -25683,6 +25735,10 @@
 "first_seen": "2026-10-17T05:15:14Z",
 "last_seen": "2026-10-31"
 },
+"role:verizonwireless|distinguided architect ai infrastructure solutions": {
+"first_seen": "2026-12-13T14:04:24Z",
+"last_seen": "2026-12-13"
+},
 "role:verizonwireless|distinguished architect ai infrastructure solutions": {
 "first_seen": "2026-12-10T05:00:50Z",
 "last_seen": "2026-12-12"
@@ -26413,11 +26469,11 @@
 },
 "role:zillow|senior enterprise ai platform administrator": {
 "first_seen": "2026-11-16T07:37:50Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-13"
 },
 "role:zillow|senior software development engineer platform engineering": {
 "first_seen": "2026-11-17T22:13:03Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-13"
 },
 "role:zingtree|senior devops platform reliability engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -27173,15 +27229,15 @@
 },
 "workday:adobe:/job/San-Jose/Principal-AI-Systems-Engineer---C-----Applied-AI_R170076": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-13"
 },
 "workday:adobe:/job/San-Jose/Principal-Architect---Security--Privacy-and-Governance-in-Large-scale-Enterprise-Agentic-AI-Solutions_R171198": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-13"
 },
 "workday:adobe:/job/San-Jose/Senior-Backend-Engineer---Cloud-Platform_R168509": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-13"
 },
 "workday:adobe:/job/San-Jose/Senior-Engineer--Backend---AI-Systems_R173802-1": {
 "first_seen": "2026-12-04T01:46:48Z",
@@ -28473,7 +28529,11 @@
 },
 "workday:snapchat:/job/Bellevue-Washington/Software-Engineer--ML-Infrastructure--Core-Inference--Level-3_R0047660-2": {
 "first_seen": "2026-12-10T05:00:50Z",
-"last_seen": "2026-12-10"
+"last_seen": "2026-12-13"
+},
+"workday:snapchat:/job/Bellevue-Washington/Staff-Software-Engineer--Core-Infrastructure_R0047764-1": {
+"first_seen": "2026-12-13T14:04:24Z",
+"last_seen": "2026-12-13"
 },
 "workday:snapchat:/job/Los-Angeles-California/Machine-Learning-Engineer--Causal-Inference--Level-5_R0046616-2": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -28481,11 +28541,11 @@
 },
 "workday:snapchat:/job/Los-Angeles-California/Software-Engineer--ML-Infrastructure--Level-4--ML-Platform-Experience_R0047736-2": {
 "first_seen": "2026-12-10T05:00:50Z",
-"last_seen": "2026-12-10"
+"last_seen": "2026-12-13"
 },
 "workday:snapchat:/job/Los-Angeles-California/Software-Engineer--ML-Infrastructure--ML-Platform-Level-5_R0047200-1": {
 "first_seen": "2026-10-15T18:07:32Z",
-"last_seen": "2026-12-10"
+"last_seen": "2026-12-13"
 },
 "workday:snapchat:/job/Palo-Alto---395-Page-Mill-Rd/Software-Engineer--ML-infrastructure--Core-Inference--Level-4_R0047198": {
 "first_seen": "2026-10-20T18:29:04Z",
@@ -28581,10 +28641,10 @@
 },
 "workday:zillow:/job/Remote-USA/Senior-Enterprise-AI-Platform-Administrator_P751850-1": {
 "first_seen": "2026-11-16T07:37:50Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-13"
 },
 "workday:zillow:/job/Remote-USA/Senior-Software-Development-Engineer--Backend_P751857-1": {
 "first_seen": "2026-11-17T22:13:03Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-13"
 }
 }
