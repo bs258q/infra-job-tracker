@@ -5135,6 +5135,10 @@
 "first_seen": "2026-12-11T16:01:57Z",
 "last_seen": "2026-12-11"
 },
+"hackernews:50889573:0": {
+"first_seen": "2026-12-14T15:07:16Z",
+"last_seen": "2026-12-14"
+},
 "himalayas:https://himalayas.app/companies/3cloud/jobs/senior-consultant-data-platforms-architecture-9160361106": {
 "first_seen": "2026-11-18T08:13:05Z",
 "last_seen": "2026-12-14"
@@ -5609,7 +5613,7 @@
 },
 "himalayas:https://himalayas.app/companies/arista-networks/jobs/fedramp-site-reliability-engineer-fedsre-cloudvision": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-14"
 },
 "himalayas:https://himalayas.app/companies/armada/jobs/infrastructure-lead-dod-dow": {
 "first_seen": "2026-10-28T06:32:39Z",
@@ -7531,6 +7535,10 @@
 "first_seen": "2026-11-05T21:03:30Z",
 "last_seen": "2026-12-14"
 },
+"himalayas:https://himalayas.app/companies/general-dynamics-information-technology/jobs/senior-ms-power-platform-engineer-administrator": {
+"first_seen": "2026-12-14T15:07:16Z",
+"last_seen": "2026-12-14"
+},
 "himalayas:https://himalayas.app/companies/general-dynamics-information-technology/jobs/systems-engineer-principal-hpc-ai-system-administrator-multi-discipline-expert": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-27"
@@ -8857,7 +8865,7 @@
 },
 "himalayas:https://himalayas.app/companies/moring-ai/jobs/senior-ai-platform-engineer-tech-lead": {
 "first_seen": "2026-11-28T08:43:49Z",
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-14"
 },
 "himalayas:https://himalayas.app/companies/motional/jobs/machine-learning-systems-engineer-7359271630": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -10093,7 +10101,7 @@
 },
 "himalayas:https://himalayas.app/companies/sky-solutions-llc/jobs/sr-devops-engineer-multiple-roles-remote": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "himalayas:https://himalayas.app/companies/skyepoint-decisions/jobs/devsecops-platform-engineer": {
 "first_seen": "2026-11-29T21:44:59Z",
@@ -10405,7 +10413,7 @@
 },
 "himalayas:https://himalayas.app/companies/terabase-energy/jobs/compute-engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-14"
 },
 "himalayas:https://himalayas.app/companies/terac/jobs/aml-and-compliance-experts-ai-training-tasks": {
 "first_seen": "2026-11-20T21:51:00Z",
@@ -14001,7 +14009,7 @@
 },
 "role:aristanetworks|fedramp site reliability engineer fedsre cloudvision": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-14"
 },
 "role:armada|federal infrastructure lead dod dow": {
 "first_seen": "2026-12-02T22:25:05Z",
@@ -17595,6 +17603,10 @@
 "first_seen": "2026-11-05T21:03:30Z",
 "last_seen": "2026-12-14"
 },
+"role:generaldynamicsinformation|senior ms power platform engineer administrator": {
+"first_seen": "2026-12-14T15:07:16Z",
+"last_seen": "2026-12-14"
+},
 "role:generaldynamicsinformation|systems engineer principal hpc ai system administrator multi discipline expert": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-27"
@@ -18341,7 +18353,7 @@
 },
 "role:intel|ai platforms engineer": {
 "first_seen": "2026-12-12T07:02:47Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "role:intel|compiler engineer for ai dsls": {
 "first_seen": "2026-10-28T19:26:30Z",
@@ -18349,7 +18361,7 @@
 },
 "role:intel|compiler engineer for tile based ai dsls": {
 "first_seen": "2026-10-31T18:20:53Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "role:intel|distinguished engineer end to end gpu ai software architect": {
 "first_seen": "2026-11-06T20:23:22Z",
@@ -18357,23 +18369,23 @@
 },
 "role:intel|gpu compiler engineer": {
 "first_seen": "2026-11-17T08:50:08Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "role:intel|gpu design integration student worker": {
 "first_seen": "2026-12-12T07:02:47Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "role:intel|gpu logic design engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "role:intel|gpu validation engineer": {
 "first_seen": "2026-10-17T05:15:14Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "role:intel|hpc system architecture": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "role:intel|senior ai runtime architect neuromorphic computing": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -18393,7 +18405,7 @@
 },
 "role:intel|senior memory characterization and reliability engineer": {
 "first_seen": "2026-11-03T07:29:23Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "role:intermediaintelligentcommunications|senior devops engineer gcp": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -19801,7 +19813,7 @@
 },
 "role:moring|senior ai platform engineer tech lead": {
 "first_seen": "2026-11-28T08:43:49Z",
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-14"
 },
 "role:motional|machine learning systems engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -23051,6 +23063,10 @@
 "first_seen": "2026-12-04T01:46:48Z",
 "last_seen": "2026-12-10"
 },
+"role:revieve|senior infrastructure engineer": {
+"first_seen": "2026-12-14T15:07:16Z",
+"last_seen": "2026-12-14"
+},
 "role:revvity|principal devops engineer lead ai machine learning infrastructure": {
 "first_seen": "2026-10-23T05:39:16Z",
 "last_seen": "2026-12-14"
@@ -24137,7 +24153,7 @@
 },
 "role:skysolutions|senior devops engineer multiple roles": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "role:slate|senior software engineer devops": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -24701,7 +24717,7 @@
 },
 "role:terabaseenergy|compute engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-14"
 },
 "role:terac|aml and compliance experts ai training tasks": {
 "first_seen": "2026-11-18T21:52:59Z",
@@ -26969,23 +26985,23 @@
 },
 "workday:intel:/job/Costa-Rica-San-Jose/AI-Platforms-Engineer_JR0289991": {
 "first_seen": "2026-12-12T07:02:47Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "workday:intel:/job/Costa-Rica-San-Jose/GPU-Design-Integration-Student-Worker_JR0289487": {
 "first_seen": "2026-12-12T07:02:47Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "workday:intel:/job/US-California-Folsom/GPU-Logic-Design-Engineer_JR0288429": {
 "first_seen": "2026-10-30T06:43:54Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "workday:intel:/job/US-California-Folsom/GPU-Validation-Engineer_JR0288212": {
 "first_seen": "2026-10-17T05:15:14Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "workday:intel:/job/US-California-Folsom/Senior-Memory-Characterization---Reliability-Engineer_JR0288555": {
 "first_seen": "2026-11-03T07:29:23Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "workday:intel:/job/US-California-Santa-Clara/Compiler-Engineer-for-AI-DSLs_JR0288433": {
 "first_seen": "2026-10-28T19:26:30Z",
@@ -26993,7 +27009,7 @@
 },
 "workday:intel:/job/US-California-Santa-Clara/Compiler-Engineer-for-Tile-based-AI-DSLs_JR0288442": {
 "first_seen": "2026-10-31T18:20:53Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "workday:intel:/job/US-California-Santa-Clara/Distinguished-Engineer--End-to-End-GPU-AI-Software-Architect_JR0288832": {
 "first_seen": "2026-11-06T20:23:22Z",
@@ -27001,15 +27017,15 @@
 },
 "workday:intel:/job/US-California-Santa-Clara/GPU-Compiler-Engineer_JR0289161": {
 "first_seen": "2026-11-17T08:50:08Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "workday:intel:/job/US-California-Santa-Clara/GPU-Logic-Design-Engineer_JR0287451": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "workday:intel:/job/US-California-Santa-Clara/HPC-System-Architecture_JR0287450": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "workday:intel:/job/US-Oregon-Hillsboro/Senior-AI-Systems-Architect-Researcher_JR0288178": {
 "first_seen": "2026-10-22T05:40:45Z",

@@ -1107,6 +1107,10 @@
 "first_seen": "2026-10-19T05:37:49Z",
 "last_seen": "2026-12-14"
 },
+"himalayas:https://himalayas.app/companies/lifestance-health/jobs/sr-salesforce-administrator-and-business-analyst": {
+"first_seen": "2026-12-14T15:12:36Z",
+"last_seen": "2026-12-14"
+},
 "himalayas:https://himalayas.app/companies/lifeway-christian-resources/jobs/senior-marketing-platform-administrator-salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-10"
@@ -1477,6 +1481,10 @@
 },
 "himalayas:https://himalayas.app/companies/selah-digital-private-limited/jobs/salesforce-developer-onshore-us": {
 "first_seen": "2026-12-13T14:09:25Z",
+"last_seen": "2026-12-14"
+},
+"himalayas:https://himalayas.app/companies/servicetitan/jobs/lead-salesforce-developer": {
+"first_seen": "2026-12-14T15:12:36Z",
 "last_seen": "2026-12-14"
 },
 "himalayas:https://himalayas.app/companies/servicetitan/jobs/lead-salesforce-developer-6267699845": {
@@ -2561,7 +2569,7 @@
 },
 "role:citi|salesforce technical lead": {
 "first_seen": "2026-10-15T18:10:10Z",
-"last_seen": "2026-12-02"
+"last_seen": "2026-12-14"
 },
 "role:cloudmasonry|salesforce developer 2": {
 "first_seen": "2026-11-20T21:55:12Z",
@@ -2629,7 +2637,7 @@
 },
 "role:cognizant|salesforce ncino developer": {
 "first_seen": "2026-10-12T22:04:41Z",
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-14"
 },
 "role:cognizant|salesforce solution architect": {
 "first_seen": "2026-10-12T00:38:49Z",
@@ -3391,6 +3399,10 @@
 "first_seen": "2026-10-19T05:37:49Z",
 "last_seen": "2026-12-14"
 },
+"role:lifestancehealth|senior salesforce administrator and business analyst": {
+"first_seen": "2026-12-14T15:12:36Z",
+"last_seen": "2026-12-14"
+},
 "role:lifewaychristianresources|senior marketing platform administrator salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-10"
@@ -4061,7 +4073,7 @@
 },
 "role:servicetitan|lead salesforce developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "role:silotechgroup|salesforce marketing cloud administrator": {
 "first_seen": "2026-11-13T21:03:02Z",
@@ -4585,7 +4597,7 @@
 },
 "workday:citi:/job/Irving-Texas-United-States/Salesforce-Technical-Lead_261000164": {
 "first_seen": "2026-10-15T18:10:10Z",
-"last_seen": "2026-12-02"
+"last_seen": "2026-12-14"
 },
 "workday:cvshealth:/job/CT---Hartford/Salesforce-AI---Platform-Architect_R1110514": {
 "first_seen": "2026-12-06T21:54:25Z",
@@ -4805,7 +4817,7 @@
 },
 "xmlfeed:careers.cognizant.com:00070962901": {
 "first_seen": "2026-10-12T22:04:41Z",
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-14"
 },
 "xmlfeed:careers.cognizant.com:00070993731": {
 "first_seen": "2026-10-21T18:35:34Z",
