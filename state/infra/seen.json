@@ -2939,6 +2939,10 @@
 "first_seen": "2026-12-02T22:25:05Z",
 "last_seen": "2026-12-07"
 },
+"greenhouse:airbnb:8469738": {
+"first_seen": "2026-12-15T20:00:58Z",
+"last_seen": "2026-12-15"
+},
 "greenhouse:anthropic:4020350008": {
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-15"
@@ -5461,7 +5465,7 @@
 },
 "himalayas:https://himalayas.app/companies/alphahire/jobs/ev-charging-infrastructure-planner": {
 "first_seen": "2026-10-16T05:20:42Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "himalayas:https://himalayas.app/companies/alphasense/jobs/principal-engineer-data-platform": {
 "first_seen": "2026-10-31T06:32:23Z",
@@ -7017,7 +7021,7 @@
 },
 "himalayas:https://himalayas.app/companies/drivetrain/jobs/site-reliability-engineer-sre-2654076087": {
 "first_seen": "2026-10-16T05:20:42Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "himalayas:https://himalayas.app/companies/dropzone-ai/jobs/senior-devops-engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -7217,7 +7221,7 @@
 },
 "himalayas:https://himalayas.app/companies/excyl-inc/jobs/sr-devops-engineer": {
 "first_seen": "2026-11-01T18:50:49Z",
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-15"
 },
 "himalayas:https://himalayas.app/companies/exemplar-companies/jobs/ai-platform-developer-3150660890": {
 "first_seen": "2026-11-18T21:52:59Z",
@@ -7589,7 +7593,7 @@
 },
 "himalayas:https://himalayas.app/companies/growthloop/jobs/senior-platform-engineer": {
 "first_seen": "2026-10-16T05:20:42Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "himalayas:https://himalayas.app/companies/guidehouse/jobs/microsoft-copilot-ai-platform-engineer": {
 "first_seen": "2026-12-11T07:03:55Z",
@@ -8173,7 +8177,7 @@
 },
 "himalayas:https://himalayas.app/companies/koniag-government-services/jobs/senior-salesforce-platform-engineer": {
 "first_seen": "2026-11-04T07:12:43Z",
-"last_seen": "2026-11-18"
+"last_seen": "2026-12-15"
 },
 "himalayas:https://himalayas.app/companies/koniag-government-services/jobs/sr-web-mobile-developer-devops": {
 "first_seen": "2026-11-05T21:03:30Z",
@@ -8829,7 +8833,7 @@
 },
 "himalayas:https://himalayas.app/companies/mutual-of-omaha/jobs/aws-cdk-typescript-platform-engineer-remote-9188921489": {
 "first_seen": "2026-12-10T05:00:50Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-15"
 },
 "himalayas:https://himalayas.app/companies/mutual-of-omaha/jobs/sr-ci-cd-platform-engineer-ii-iii": {
 "first_seen": "2026-11-05T21:03:30Z",
@@ -10217,7 +10221,7 @@
 },
 "himalayas:https://himalayas.app/companies/symetra/jobs/medical-risk-process-improvement-training-consultant": {
 "first_seen": "2026-11-16T07:37:50Z",
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-15"
 },
 "himalayas:https://himalayas.app/companies/symetra/jobs/sr-infrastructure-engineer-i": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -10533,7 +10537,7 @@
 },
 "himalayas:https://himalayas.app/companies/tusker/jobs/security-platform-engineer-i": {
 "first_seen": "2026-10-16T17:53:54Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "himalayas:https://himalayas.app/companies/twinhealth/jobs/senior-mlops-engineer-6197376034": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -10961,7 +10965,7 @@
 },
 "himalayas:https://himalayas.app/companies/zayo-group/jobs/critical-infrastructure-architecture-standards-engineer-senior": {
 "first_seen": "2026-10-16T05:20:42Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "himalayas:https://himalayas.app/companies/zayo-group/jobs/senior-site-reliability-engineer-network-observability": {
 "first_seen": "2026-11-19T22:08:10Z",
@@ -10969,7 +10973,7 @@
 },
 "himalayas:https://himalayas.app/companies/zazz/jobs/senior-security-infrastructure-engineer-aws-terraform-devsecops": {
 "first_seen": "2026-10-16T05:20:42Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "himalayas:https://himalayas.app/companies/zealogics/jobs/devops-lead": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -12173,7 +12177,7 @@
 },
 "oracle:eeho.fa.us2.oraclecloud.com:349209": {
 "first_seen": "2026-10-31T06:32:23Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "oracle:eeho.fa.us2.oraclecloud.com:349236": {
 "first_seen": "2026-10-30T19:06:55Z",
@@ -12607,6 +12611,34 @@
 "first_seen": "2026-12-15T11:17:58Z",
 "last_seen": "2026-12-15"
 },
+"oracle:eeho.fa.us2.oraclecloud.com:353772": {
+"first_seen": "2026-12-15T20:00:58Z",
+"last_seen": "2026-12-15"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:354022": {
+"first_seen": "2026-12-15T20:00:58Z",
+"last_seen": "2026-12-15"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:354023": {
+"first_seen": "2026-12-15T20:00:58Z",
+"last_seen": "2026-12-15"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:354024": {
+"first_seen": "2026-12-15T20:00:58Z",
+"last_seen": "2026-12-15"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:354025": {
+"first_seen": "2026-12-15T20:00:58Z",
+"last_seen": "2026-12-15"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:354026": {
+"first_seen": "2026-12-15T20:00:58Z",
+"last_seen": "2026-12-15"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:354035": {
+"first_seen": "2026-12-15T20:00:58Z",
+"last_seen": "2026-12-15"
+},
 "oracle:jpmc.fa.oraclecloud.com:210700972": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-15"
@@ -12767,6 +12799,10 @@
 "first_seen": "2026-12-11T07:03:55Z",
 "last_seen": "2026-12-15"
 },
+"remoteok:1138937": {
+"first_seen": "2026-12-15T20:00:58Z",
+"last_seen": "2026-12-15"
+},
 "role:1password|developer device trust reliability": {
 "first_seen": "2026-12-12T15:17:19Z",
 "last_seen": "2026-12-15"
@@ -12885,19 +12921,19 @@
 },
 "role:adobe|principal architect distributed systems and agentic ai security governance": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-15"
 },
 "role:adobe|senior ai systems engineer c++ applied ai": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-15"
 },
 "role:adobe|senior backend engineer cloud platform": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-15"
 },
 "role:adobe|senior engineer backend and ai systems": {
 "first_seen": "2026-12-04T01:46:48Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-15"
 },
 "role:advisiondevelopment|devops platform engineer": {
 "first_seen": "2026-11-05T07:39:54Z",
@@ -12973,6 +13009,10 @@
 },
 "role:airbnb|senior staff machine learning engineer post training": {
 "first_seen": "2026-10-11T22:20:38Z",
+"last_seen": "2026-12-15"
+},
+"role:airbnb|staff client platform engineer tech foundations": {
+"first_seen": "2026-12-15T20:00:58Z",
 "last_seen": "2026-12-15"
 },
 "role:airbnb|staff machine learning engineer ai platform": {
@@ -13161,7 +13201,7 @@
 },
 "role:alphahire|ev charging infrastructure planner": {
 "first_seen": "2026-10-16T05:20:42Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "role:alphasense|principal engineer data platform": {
 "first_seen": "2026-10-31T06:32:23Z",
@@ -16525,7 +16565,7 @@
 },
 "role:drivetrain|site reliability engineer site reliability engineer": {
 "first_seen": "2026-10-16T05:20:42Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "role:dropbox|senior client platform engineer endpoint platform and automation": {
 "first_seen": "2026-11-12T21:29:02Z",
@@ -16905,7 +16945,7 @@
 },
 "role:excyl|senior devops engineer": {
 "first_seen": "2026-11-01T18:50:49Z",
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-15"
 },
 "role:exemplarcompanies|ai platform developer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -17685,7 +17725,7 @@
 },
 "role:growthloop|senior platform engineer": {
 "first_seen": "2026-10-16T05:20:42Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "role:guidehouse|microsoft copilot and ai platform engineer": {
 "first_seen": "2026-12-11T07:03:55Z",
@@ -18491,6 +18531,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-15"
 },
+"role:kagi|platform engineer": {
+"first_seen": "2026-12-15T20:00:58Z",
+"last_seen": "2026-12-15"
+},
 "role:kairospower|platform automation and infrastructure engineer": {
 "first_seen": "2026-12-03T16:29:48Z",
 "last_seen": "2026-12-15"
@@ -18625,7 +18669,7 @@
 },
 "role:koniaggovernmentservices|senior salesforce platform engineer": {
 "first_seen": "2026-11-04T07:12:43Z",
-"last_seen": "2026-11-18"
+"last_seen": "2026-12-15"
 },
 "role:koniaggovernmentservices|senior web and mobile developer and devops": {
 "first_seen": "2026-11-05T21:03:30Z",
@@ -18833,6 +18877,10 @@
 },
 "role:leland|site reliability and engineering coach": {
 "first_seen": "2026-10-11T23:44:47Z",
+"last_seen": "2026-12-15"
+},
+"role:lemonio|infrastructure security engineer": {
+"first_seen": "2026-12-15T20:00:58Z",
 "last_seen": "2026-12-15"
 },
 "role:lemonio|senior devops engineer": {
@@ -19677,7 +19725,7 @@
 },
 "role:mutualofomaha|aws cdk typescript platform engineer": {
 "first_seen": "2026-12-10T05:00:50Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-15"
 },
 "role:mutualofomaha|senior ci cd platform engineer 2 3": {
 "first_seen": "2026-11-05T21:03:30Z",
@@ -21583,6 +21631,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-15"
 },
+"role:oracle|principal forward deployed engineer ai data platform": {
+"first_seen": "2026-12-15T20:00:58Z",
+"last_seen": "2026-12-15"
+},
 "role:oracle|principal network developer network reliability": {
 "first_seen": "2026-11-20T07:57:00Z",
 "last_seen": "2026-12-15"
@@ -23409,7 +23461,7 @@
 },
 "role:salesforce|staff and senior staff software engineer data platform slack": {
 "first_seen": "2026-10-21T05:37:26Z",
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-15"
 },
 "role:salesforce|staff software engineer data infrastructure": {
 "first_seen": "2026-10-13T07:17:45Z",
@@ -24305,7 +24357,7 @@
 },
 "role:symetra|medical risk process improvement and training consultant": {
 "first_seen": "2026-11-16T07:37:50Z",
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-15"
 },
 "role:symetra|senior infrastructure engineer i": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -24901,7 +24953,7 @@
 },
 "role:tusker|security platform engineer i": {
 "first_seen": "2026-10-16T17:53:54Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "role:twilio|senior platform engineer": {
 "first_seen": "2026-12-11T07:03:55Z",
@@ -25765,7 +25817,7 @@
 },
 "role:zayogroup|critical infrastructure architecture and standards engineer senior": {
 "first_seen": "2026-10-16T05:20:42Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "role:zayogroup|senior site reliability engineer network observability": {
 "first_seen": "2026-11-19T22:08:10Z",
@@ -25773,7 +25825,7 @@
 },
 "role:zazz|senior security and infrastructure engineer aws terraform and devsecops": {
 "first_seen": "2026-10-16T05:20:42Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "role:zealogics|devops lead": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -25809,11 +25861,11 @@
 },
 "role:zillow|senior enterprise ai platform administrator": {
 "first_seen": "2026-11-16T07:37:50Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "role:zillow|senior software development engineer platform engineering": {
 "first_seen": "2026-11-17T22:13:03Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "role:zingtree|senior devops platform reliability engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -26565,19 +26617,19 @@
 },
 "workday:adobe:/job/San-Jose/Principal-AI-Systems-Engineer---C-----Applied-AI_R170076": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-15"
 },
 "workday:adobe:/job/San-Jose/Principal-Architect---Security--Privacy-and-Governance-in-Large-scale-Enterprise-Agentic-AI-Solutions_R171198": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-15"
 },
 "workday:adobe:/job/San-Jose/Senior-Backend-Engineer---Cloud-Platform_R168509": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-15"
 },
 "workday:adobe:/job/San-Jose/Senior-Engineer--Backend---AI-Systems_R173802-1": {
 "first_seen": "2026-12-04T01:46:48Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-15"
 },
 "workday:cisco:/job/Austin-Texas-US/Software-Engineer-Compiler-I--Full-Time----United-States_2031593": {
 "first_seen": "2026-11-13T20:58:23Z",
@@ -27769,7 +27821,7 @@
 },
 "workday:salesforce:/job/California---San-Francisco/Staff---Senior-Staff-Data-Platform-Engineer---Slack_JR365133-1": {
 "first_seen": "2026-10-21T05:37:26Z",
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-15"
 },
 "workday:salesforce:/job/California---San-Francisco/Staff-Software-Engineer--Data-Infrastructure_JR363305-1": {
 "first_seen": "2026-10-13T07:17:45Z",
@@ -27933,10 +27985,14 @@
 },
 "workday:zillow:/job/Remote-USA/Senior-Enterprise-AI-Platform-Administrator_P751850-1": {
 "first_seen": "2026-11-16T07:37:50Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "workday:zillow:/job/Remote-USA/Senior-Software-Development-Engineer--Backend_P751857-1": {
 "first_seen": "2026-11-17T22:13:03Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
+},
+"workingnomads:2100640": {
+"first_seen": "2026-12-15T20:00:58Z",
+"last_seen": "2026-12-15"
 }
 }
