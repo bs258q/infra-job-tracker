@@ -1283,6 +1283,10 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-16"
 },
+"himalayas:https://himalayas.app/companies/offprem-technology/jobs/salesforce-solution-architect-crm-manager": {
+"first_seen": "2026-12-16T22:15:40Z",
+"last_seen": "2026-12-16"
+},
 "himalayas:https://himalayas.app/companies/offprem-technology/jobs/salesforce-solution-architect-marketing-cloud-engagement-marketing-cloud-next": {
 "first_seen": "2026-10-31T06:34:33Z",
 "last_seen": "2026-12-09"
@@ -2545,7 +2549,7 @@
 },
 "role:citi|salesforce technical lead": {
 "first_seen": "2026-10-15T18:10:10Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 "role:cloudmasonry|salesforce developer 2": {
 "first_seen": "2026-11-20T21:55:12Z",
@@ -2629,7 +2633,7 @@
 },
 "role:cognizant|senior mulesoft developer": {
 "first_seen": "2026-11-04T20:46:03Z",
-"last_seen": "2026-12-15"
+"last_seen": "2026-12-16"
 },
 "role:cognizant|senior salesforce fsc developer": {
 "first_seen": "2026-11-03T07:33:20Z",
@@ -3643,6 +3647,10 @@
 "first_seen": "2026-10-26T19:54:53Z",
 "last_seen": "2026-11-17"
 },
+"role:offprem|salesforce solution architect crm manager": {
+"first_seen": "2026-12-16T22:15:40Z",
+"last_seen": "2026-12-16"
+},
 "role:offprem|salesforce solution architect marketing cloud engagement and marketing cloud next": {
 "first_seen": "2026-10-31T06:34:33Z",
 "last_seen": "2026-12-09"
@@ -4557,7 +4565,7 @@
 },
 "workday:citi:/job/Irving-Texas-United-States/Salesforce-Technical-Lead_261000164": {
 "first_seen": "2026-10-15T18:10:10Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 "workday:cvshealth:/job/CT---Hartford/Salesforce-AI---Platform-Architect_R1110514": {
 "first_seen": "2026-12-06T21:54:25Z",
@@ -4785,7 +4793,7 @@
 },
 "xmlfeed:careers.cognizant.com:00071223691": {
 "first_seen": "2026-11-04T20:46:03Z",
-"last_seen": "2026-12-15"
+"last_seen": "2026-12-16"
 },
 "xmlfeed:careers.cognizant.com:00071224111": {
 "first_seen": "2026-11-15T07:35:16Z",

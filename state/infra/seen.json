@@ -425,7 +425,7 @@
 },
 "amazon:10621439": {
 "first_seen": "2026-12-04T21:59:45Z",
-"last_seen": "2026-12-10"
+"last_seen": "2026-12-16"
 },
 "amazon:10624882": {
 "first_seen": "2026-12-11T07:03:55Z",
@@ -453,6 +453,10 @@
 },
 "amazon:10630527": {
 "first_seen": "2026-12-16T07:00:10Z",
+"last_seen": "2026-12-16"
+},
+"amazon:10630874": {
+"first_seen": "2026-12-16T22:10:00Z",
 "last_seen": "2026-12-16"
 },
 "amazon:3119465": {
@@ -793,7 +797,7 @@
 },
 "ashby:cerebras:cf45f13c-b6a9-4df2-b6c3-eefea14a024f": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-30"
+"last_seen": "2026-12-16"
 },
 "ashby:cerebras:d1754f03-8011-40ff-b85c-691abf23d59c": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -829,7 +833,7 @@
 },
 "ashby:cerebras:fe581188-2bc1-4fce-856d-2df0936a7f56": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-16"
 },
 "ashby:character:13006848-6a69-4467-9274-5d54e80b965d": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -4415,6 +4419,10 @@
 "first_seen": "2026-12-09T00:38:52Z",
 "last_seen": "2026-12-16"
 },
+"greenhouse:roblox:8445237": {
+"first_seen": "2026-12-16T22:10:00Z",
+"last_seen": "2026-12-16"
+},
 "greenhouse:roblox:8447898": {
 "first_seen": "2026-12-04T21:59:45Z",
 "last_seen": "2026-12-16"
@@ -4657,6 +4665,10 @@
 },
 "greenhouse:tenstorrent:5324520007": {
 "first_seen": "2026-12-12T07:02:47Z",
+"last_seen": "2026-12-16"
+},
+"greenhouse:tenstorrent:5329018007": {
+"first_seen": "2026-12-16T22:10:00Z",
 "last_seen": "2026-12-16"
 },
 "greenhouse:togetherai:4188119007": {
@@ -6951,6 +6963,10 @@
 "first_seen": "2026-10-30T19:06:55Z",
 "last_seen": "2026-12-11"
 },
+"himalayas:https://himalayas.app/companies/dell/jobs/principal-consultant-ai-infrastructure-services-6971343279": {
+"first_seen": "2026-12-16T22:10:00Z",
+"last_seen": "2026-12-16"
+},
 "himalayas:https://himalayas.app/companies/dell/jobs/principal-consultant-ai-infrastructure-services-8681443449": {
 "first_seen": "2026-11-02T22:42:24Z",
 "last_seen": "2026-12-05"
@@ -7965,7 +7981,7 @@
 },
 "himalayas:https://himalayas.app/companies/itmates/jobs/site-reliability-engineer-fintech": {
 "first_seen": "2026-11-01T18:50:49Z",
-"last_seen": "2026-12-15"
+"last_seen": "2026-12-16"
 },
 "himalayas:https://himalayas.app/companies/ivanti/jobs/senior-site-reliability-engineer-sat-wed-night-shift": {
 "first_seen": "2026-10-26T05:40:51Z",
@@ -8485,7 +8501,7 @@
 },
 "himalayas:https://himalayas.app/companies/makerble/jobs/devops-volunteer": {
 "first_seen": "2026-10-17T05:15:14Z",
-"last_seen": "2026-12-15"
+"last_seen": "2026-12-16"
 },
 "himalayas:https://himalayas.app/companies/manbau/jobs/41-infrastructure-automation-engineer-ansible-platform-modernization": {
 "first_seen": "2026-11-01T18:50:49Z",
@@ -10107,6 +10123,10 @@
 "first_seen": "2026-11-01T18:50:49Z",
 "last_seen": "2026-11-13"
 },
+"himalayas:https://himalayas.app/companies/sporty-group/jobs/database-reliability-engineer": {
+"first_seen": "2026-12-16T22:10:00Z",
+"last_seen": "2026-12-16"
+},
 "himalayas:https://himalayas.app/companies/ss-c-technologies/jobs/senior-data-platform-engineer": {
 "first_seen": "2026-11-24T23:32:58Z",
 "last_seen": "2026-12-01"
@@ -10633,6 +10653,10 @@
 },
 "himalayas:https://himalayas.app/companies/vailexa-technology-llc/jobs/cloud-infrastructure-aiops-engineer-ai-infrastructure-engineer": {
 "first_seen": "2026-11-06T07:35:29Z",
+"last_seen": "2026-12-16"
+},
+"himalayas:https://himalayas.app/companies/vailexa-technology-llc/jobs/netbrain-platform-engineer": {
+"first_seen": "2026-12-16T22:10:00Z",
 "last_seen": "2026-12-16"
 },
 "himalayas:https://himalayas.app/companies/vailexa-technology-llc/jobs/sr-hpc-deployment-and-cable-validation-engineer": {
@@ -11459,6 +11483,22 @@
 "first_seen": "2026-12-16T12:04:03Z",
 "last_seen": "2026-12-16"
 },
+"jobicy:169408": {
+"first_seen": "2026-12-16T22:10:00Z",
+"last_seen": "2026-12-16"
+},
+"jobicy:169431": {
+"first_seen": "2026-12-16T22:10:00Z",
+"last_seen": "2026-12-16"
+},
+"jobicy:169433": {
+"first_seen": "2026-12-16T22:10:00Z",
+"last_seen": "2026-12-16"
+},
+"jobicy:169462": {
+"first_seen": "2026-12-16T22:10:00Z",
+"last_seen": "2026-12-16"
+},
 "lever:zoox:17553007-7510-462d-b51f-be00606f7265": {
 "first_seen": "2026-12-04T01:46:48Z",
 "last_seen": "2026-12-16"
@@ -11749,7 +11789,7 @@
 },
 "oracle:eeho.fa.us2.oraclecloud.com:342816": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-11-25"
+"last_seen": "2026-12-16"
 },
 "oracle:eeho.fa.us2.oraclecloud.com:342820": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -12507,6 +12547,10 @@
 "first_seen": "2026-12-12T07:02:47Z",
 "last_seen": "2026-12-14"
 },
+"oracle:eeho.fa.us2.oraclecloud.com:352987": {
+"first_seen": "2026-12-16T22:10:00Z",
+"last_seen": "2026-12-16"
+},
 "oracle:eeho.fa.us2.oraclecloud.com:352989": {
 "first_seen": "2026-12-12T07:02:47Z",
 "last_seen": "2026-12-16"
@@ -12599,6 +12643,10 @@
 "first_seen": "2026-12-10T05:00:50Z",
 "last_seen": "2026-12-16"
 },
+"oracle:eeho.fa.us2.oraclecloud.com:353607": {
+"first_seen": "2026-12-16T22:10:00Z",
+"last_seen": "2026-12-16"
+},
 "oracle:eeho.fa.us2.oraclecloud.com:353619": {
 "first_seen": "2026-12-12T07:02:47Z",
 "last_seen": "2026-12-16"
@@ -12617,6 +12665,10 @@
 },
 "oracle:eeho.fa.us2.oraclecloud.com:353878": {
 "first_seen": "2026-12-16T07:00:10Z",
+"last_seen": "2026-12-16"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:353990": {
+"first_seen": "2026-12-16T22:10:00Z",
 "last_seen": "2026-12-16"
 },
 "oracle:eeho.fa.us2.oraclecloud.com:354022": {
@@ -12909,6 +12961,10 @@
 },
 "role:acera|remote market mentor training": {
 "first_seen": "2026-12-16T12:04:03Z",
+"last_seen": "2026-12-16"
+},
+"role:actian|platform engineering lead gn data intelligence platform": {
+"first_seen": "2026-12-16T22:10:00Z",
 "last_seen": "2026-12-16"
 },
 "role:actionkit|lead devops engineer": {
@@ -13275,6 +13331,10 @@
 "first_seen": "2026-10-20T05:36:42Z",
 "last_seen": "2026-11-18"
 },
+"role:amazonaws|hpc platform engineer center for quantum computing": {
+"first_seen": "2026-12-16T22:10:00Z",
+"last_seen": "2026-12-16"
+},
 "role:amazonaws|hpc platform engineer software center for quantum computing": {
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-16"
@@ -13569,7 +13629,7 @@
 },
 "role:amazonaws|software development engineer aws neuron graph compiler": {
 "first_seen": "2026-12-04T21:59:45Z",
-"last_seen": "2026-12-10"
+"last_seen": "2026-12-16"
 },
 "role:amazonaws|software development engineer data platform and analytics art19": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -15017,7 +15077,7 @@
 },
 "role:cerebras|machine learning algorithm mapping and performance engineer core machine learning": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-16"
 },
 "role:cerebras|machine learning runtime and kernel engineer core machine learning": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -15029,7 +15089,7 @@
 },
 "role:cerebras|senior inference machine learning api sdet": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-30"
+"last_seen": "2026-12-16"
 },
 "role:cerebras|senior member of technical staff senior reliability engineer": {
 "first_seen": "2026-12-02T12:26:50Z",
@@ -16333,7 +16393,7 @@
 },
 "role:dell|principal consultant ai infrastructure services": {
 "first_seen": "2026-10-30T19:06:55Z",
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-16"
 },
 "role:dell|systems engineer research infrastructure and lab platforms": {
 "first_seen": "2026-11-22T20:44:48Z",
@@ -17835,6 +17895,14 @@
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-16"
 },
+"role:headway|senior security engineer infrastructure": {
+"first_seen": "2026-12-16T22:10:00Z",
+"last_seen": "2026-12-16"
+},
+"role:headway|senior software engineer infrastructure": {
+"first_seen": "2026-12-16T22:10:00Z",
+"last_seen": "2026-12-16"
+},
 "role:healthcareservice|senior infrastructure engineer teradata": {
 "first_seen": "2026-11-13T20:58:23Z",
 "last_seen": "2026-12-15"
@@ -18321,7 +18389,7 @@
 },
 "role:itmates|site reliability engineer fintech": {
 "first_seen": "2026-11-01T18:50:49Z",
-"last_seen": "2026-12-15"
+"last_seen": "2026-12-16"
 },
 "role:ivanti|senior site reliability engineer sat wed night shift": {
 "first_seen": "2026-10-26T05:40:51Z",
@@ -19221,7 +19289,7 @@
 },
 "role:makerble|devops volunteer": {
 "first_seen": "2026-10-17T05:15:14Z",
-"last_seen": "2026-12-15"
+"last_seen": "2026-12-16"
 },
 "role:manbau|#41 infrastructure automation engineer ansible and platform modernization": {
 "first_seen": "2026-11-01T18:50:49Z",
@@ -23151,6 +23219,10 @@
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-16"
 },
+"role:roblox|senior software engineer data platform orchestration": {
+"first_seen": "2026-12-16T22:10:00Z",
+"last_seen": "2026-12-16"
+},
 "role:roblox|senior software engineer engine infrastructure": {
 "first_seen": "2026-11-12T08:01:44Z",
 "last_seen": "2026-12-16"
@@ -24179,6 +24251,10 @@
 "first_seen": "2026-11-01T18:50:49Z",
 "last_seen": "2026-11-13"
 },
+"role:sportygroup|database reliability engineer": {
+"first_seen": "2026-12-16T22:10:00Z",
+"last_seen": "2026-12-16"
+},
 "role:spotify|backend engineer data infrastructure": {
 "first_seen": "2026-12-03T16:29:48Z",
 "last_seen": "2026-12-10"
@@ -24573,6 +24649,10 @@
 },
 "role:tenstorrent|software engineer acceleration kernel development": {
 "first_seen": "2026-10-11T22:20:38Z",
+"last_seen": "2026-12-16"
+},
+"role:tenstorrent|staff infrastructure engineer it": {
+"first_seen": "2026-12-16T22:10:00Z",
 "last_seen": "2026-12-16"
 },
 "role:terabaseenergy|compute engineer": {
@@ -25023,6 +25103,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-01"
 },
+"role:unisoninfrastructure|caller scheduler": {
+"first_seen": "2026-12-16T22:10:00Z",
+"last_seen": "2026-12-16"
+},
 "role:unisys|data center and infrastructure solution leader": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-01"
@@ -25105,6 +25189,10 @@
 },
 "role:vailexa|cloud and infrastructure aiops engineer ai infrastructure engineer": {
 "first_seen": "2026-11-06T07:35:29Z",
+"last_seen": "2026-12-16"
+},
+"role:vailexa|netbrain platform engineer": {
+"first_seen": "2026-12-16T22:10:00Z",
 "last_seen": "2026-12-16"
 },
 "role:vailexa|senior hpc deployment and cable validation engineer": {
