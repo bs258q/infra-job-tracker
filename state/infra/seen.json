@@ -7771,6 +7771,10 @@
 "first_seen": "2026-11-02T07:11:27Z",
 "last_seen": "2026-12-16"
 },
+"himalayas:https://himalayas.app/companies/humana/jobs/lead-site-reliability-engineer-3508211209": {
+"first_seen": "2026-12-16T12:04:03Z",
+"last_seen": "2026-12-16"
+},
 "himalayas:https://himalayas.app/companies/humana/jobs/principal-of-compute-ai-engineering": {
 "first_seen": "2026-12-14T04:56:55Z",
 "last_seen": "2026-12-16"
@@ -11451,6 +11455,10 @@
 "first_seen": "2026-12-14T04:56:55Z",
 "last_seen": "2026-12-16"
 },
+"jobicy:169281": {
+"first_seen": "2026-12-16T12:04:03Z",
+"last_seen": "2026-12-16"
+},
 "lever:zoox:17553007-7510-462d-b51f-be00606f7265": {
 "first_seen": "2026-12-04T01:46:48Z",
 "last_seen": "2026-12-16"
@@ -12899,6 +12907,10 @@
 "first_seen": "2026-11-21T20:32:58Z",
 "last_seen": "2026-12-16"
 },
+"role:acera|remote market mentor training": {
+"first_seen": "2026-12-16T12:04:03Z",
+"last_seen": "2026-12-16"
+},
 "role:actionkit|lead devops engineer": {
 "first_seen": "2026-12-15T11:17:58Z",
 "last_seen": "2026-12-16"
@@ -12917,19 +12929,19 @@
 },
 "role:adobe|principal architect distributed systems and agentic ai security governance": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-15"
+"last_seen": "2026-12-16"
 },
 "role:adobe|senior ai systems engineer c++ applied ai": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-15"
+"last_seen": "2026-12-16"
 },
 "role:adobe|senior backend engineer cloud platform": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-15"
+"last_seen": "2026-12-16"
 },
 "role:adobe|senior engineer backend and ai systems": {
 "first_seen": "2026-12-04T01:46:48Z",
-"last_seen": "2026-12-15"
+"last_seen": "2026-12-16"
 },
 "role:advisiondevelopment|devops platform engineer": {
 "first_seen": "2026-11-05T07:39:54Z",
@@ -17995,6 +18007,10 @@
 "first_seen": "2026-11-02T07:11:27Z",
 "last_seen": "2026-12-16"
 },
+"role:humana|lead site reliability engineer": {
+"first_seen": "2026-12-16T12:04:03Z",
+"last_seen": "2026-12-16"
+},
 "role:humana|principal of compute and ai engineering": {
 "first_seen": "2026-12-14T04:56:55Z",
 "last_seen": "2026-12-16"
@@ -18193,7 +18209,7 @@
 },
 "role:intel|ai platforms engineer": {
 "first_seen": "2026-12-12T07:02:47Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 "role:intel|compiler engineer for ai dsls": {
 "first_seen": "2026-10-28T19:26:30Z",
@@ -18201,15 +18217,15 @@
 },
 "role:intel|compiler engineer for tile based ai dsls": {
 "first_seen": "2026-10-31T18:20:53Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 "role:intel|distinguished engineer end to end gpu ai software architect": {
 "first_seen": "2026-11-06T20:23:22Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-16"
 },
 "role:intel|gpu compiler engineer": {
 "first_seen": "2026-11-17T08:50:08Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 "role:intel|gpu design integration student worker": {
 "first_seen": "2026-12-12T07:02:47Z",
@@ -18217,7 +18233,7 @@
 },
 "role:intel|gpu logic design engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 "role:intel|gpu validation engineer": {
 "first_seen": "2026-10-17T05:15:14Z",
@@ -18225,19 +18241,19 @@
 },
 "role:intel|hpc system architecture": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 "role:intel|senior ai runtime architect neuromorphic computing": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-16"
 },
 "role:intel|senior ai systems architect researcher": {
 "first_seen": "2026-10-22T05:40:45Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-16"
 },
 "role:intel|senior gpu performance software engineer": {
 "first_seen": "2026-11-19T22:08:10Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-16"
 },
 "role:intel|senior infrastructure and devops systems engineer": {
 "first_seen": "2026-10-27T05:53:37Z",
@@ -18245,7 +18261,7 @@
 },
 "role:intel|senior memory characterization and reliability engineer": {
 "first_seen": "2026-11-03T07:29:23Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 "role:intermediaintelligentcommunications|senior devops engineer gcp": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -18513,6 +18529,10 @@
 },
 "role:kairospower|senior engineer platform security and reliability": {
 "first_seen": "2026-10-23T18:13:38Z",
+"last_seen": "2026-12-16"
+},
+"role:kairospower|senior engineer scientific software and developer platform modeling and simulation": {
+"first_seen": "2026-12-16T12:04:03Z",
 "last_seen": "2026-12-16"
 },
 "role:kanini|ai platform engineer": {
@@ -26239,6 +26259,10 @@
 "first_seen": "2026-12-05T08:47:45Z",
 "last_seen": "2026-12-14"
 },
+"weworkremotely:acera-remote-market-mentor-training?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs": {
+"first_seen": "2026-12-16T12:04:03Z",
+"last_seen": "2026-12-16"
+},
 "weworkremotely:appgate-cybersecurity-inc-cloud-devops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
 "first_seen": "2026-12-09T00:38:52Z",
 "last_seen": "2026-12-16"
@@ -26601,19 +26625,19 @@
 },
 "workday:adobe:/job/San-Jose/Principal-AI-Systems-Engineer---C-----Applied-AI_R170076": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-15"
+"last_seen": "2026-12-16"
 },
 "workday:adobe:/job/San-Jose/Principal-Architect---Security--Privacy-and-Governance-in-Large-scale-Enterprise-Agentic-AI-Solutions_R171198": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-15"
+"last_seen": "2026-12-16"
 },
 "workday:adobe:/job/San-Jose/Senior-Backend-Engineer---Cloud-Platform_R168509": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-15"
+"last_seen": "2026-12-16"
 },
 "workday:adobe:/job/San-Jose/Senior-Engineer--Backend---AI-Systems_R173802-1": {
 "first_seen": "2026-12-04T01:46:48Z",
-"last_seen": "2026-12-15"
+"last_seen": "2026-12-16"
 },
 "workday:cisco:/job/Austin-Texas-US/Software-Engineer-Compiler-I--Full-Time----United-States_2031593": {
 "first_seen": "2026-11-13T20:58:23Z",
@@ -26773,7 +26797,7 @@
 },
 "workday:intel:/job/Costa-Rica-San-Jose/AI-Platforms-Engineer_JR0289991": {
 "first_seen": "2026-12-12T07:02:47Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 "workday:intel:/job/Costa-Rica-San-Jose/GPU-Design-Integration-Student-Worker_JR0289487": {
 "first_seen": "2026-12-12T07:02:47Z",
@@ -26781,7 +26805,7 @@
 },
 "workday:intel:/job/US-California-Folsom/GPU-Logic-Design-Engineer_JR0288429": {
 "first_seen": "2026-10-30T06:43:54Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 "workday:intel:/job/US-California-Folsom/GPU-Validation-Engineer_JR0288212": {
 "first_seen": "2026-10-17T05:15:14Z",
@@ -26789,7 +26813,7 @@
 },
 "workday:intel:/job/US-California-Folsom/Senior-Memory-Characterization---Reliability-Engineer_JR0288555": {
 "first_seen": "2026-11-03T07:29:23Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 "workday:intel:/job/US-California-Santa-Clara/Compiler-Engineer-for-AI-DSLs_JR0288433": {
 "first_seen": "2026-10-28T19:26:30Z",
@@ -26797,31 +26821,31 @@
 },
 "workday:intel:/job/US-California-Santa-Clara/Compiler-Engineer-for-Tile-based-AI-DSLs_JR0288442": {
 "first_seen": "2026-10-31T18:20:53Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 "workday:intel:/job/US-California-Santa-Clara/Distinguished-Engineer--End-to-End-GPU-AI-Software-Architect_JR0288832": {
 "first_seen": "2026-11-06T20:23:22Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-16"
 },
 "workday:intel:/job/US-California-Santa-Clara/GPU-Compiler-Engineer_JR0289161": {
 "first_seen": "2026-11-17T08:50:08Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 "workday:intel:/job/US-California-Santa-Clara/GPU-Logic-Design-Engineer_JR0287451": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 "workday:intel:/job/US-California-Santa-Clara/HPC-System-Architecture_JR0287450": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 "workday:intel:/job/US-Oregon-Hillsboro/Senior-AI-Systems-Architect-Researcher_JR0288178": {
 "first_seen": "2026-10-22T05:40:45Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-16"
 },
 "workday:intel:/job/US-Oregon-Hillsboro/Senior-GPU-Performance-Software-Engineer_JR0286580": {
 "first_seen": "2026-11-19T22:08:10Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-16"
 },
 "workday:intel:/job/US-Oregon-Hillsboro/Senior-Infrastructure-and-DevOps-Systems-Engineer_JR0288427": {
 "first_seen": "2026-10-27T05:53:37Z",
@@ -26829,7 +26853,7 @@
 },
 "workday:intel:/job/US-Oregon-Hillsboro/Sr-AI-Runtime-Architect---Neuromorphic-Computing_JR0287615": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-16"
 },
 "workday:nvidia:/job/US-CA-Remote/Data-and-Platform-Engineer_JR2025619": {
 "first_seen": "2026-11-21T20:32:58Z",

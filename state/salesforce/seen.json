@@ -487,6 +487,10 @@
 "first_seen": "2026-12-16T07:05:01Z",
 "last_seen": "2026-12-16"
 },
+"himalayas:https://himalayas.app/companies/cherokeefederal/jobs/mulesoft-developer": {
+"first_seen": "2026-12-16T12:09:51Z",
+"last_seen": "2026-12-16"
+},
 "himalayas:https://himalayas.app/companies/cherokeefederal/jobs/salesforce-developer": {
 "first_seen": "2026-11-16T23:23:15Z",
 "last_seen": "2026-12-01"
@@ -778,6 +782,10 @@
 "himalayas:https://himalayas.app/companies/formativgroup/jobs/salesforce-certified-developer-public-sector-govt-cloud": {
 "first_seen": "2026-10-30T06:46:39Z",
 "last_seen": "2026-12-14"
+},
+"himalayas:https://himalayas.app/companies/formativgroup/jobs/senior-salesforce-certified-developer": {
+"first_seen": "2026-12-16T12:09:51Z",
+"last_seen": "2026-12-16"
 },
 "himalayas:https://himalayas.app/companies/formativgroup/jobs/senior-salesforce-certified-developer-government-cloud": {
 "first_seen": "2026-11-12T08:05:24Z",
@@ -2515,6 +2523,10 @@
 "first_seen": "2026-12-16T07:05:01Z",
 "last_seen": "2026-12-16"
 },
+"role:cherokeefederal|mulesoft developer": {
+"first_seen": "2026-12-16T12:09:51Z",
+"last_seen": "2026-12-16"
+},
 "role:cherokeefederal|salesforce architect": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-16"
@@ -2926,6 +2938,10 @@
 "role:formativgroup|salesforce certified developer public sector govt cloud": {
 "first_seen": "2026-10-30T06:46:39Z",
 "last_seen": "2026-12-14"
+},
+"role:formativgroup|senior salesforce certified developer": {
+"first_seen": "2026-12-16T12:09:51Z",
+"last_seen": "2026-12-16"
 },
 "role:formativgroup|senior salesforce certified developer government cloud": {
 "first_seen": "2026-11-12T08:05:24Z",
