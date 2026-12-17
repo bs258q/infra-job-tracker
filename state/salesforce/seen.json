@@ -439,6 +439,10 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-17"
 },
+"himalayas:https://himalayas.app/companies/cherokeefederal/jobs/junior-mulesoft-developer": {
+"first_seen": "2026-12-17T19:01:04Z",
+"last_seen": "2026-12-17"
+},
 "himalayas:https://himalayas.app/companies/cherokeefederal/jobs/mulesoft-architect": {
 "first_seen": "2026-12-16T07:05:01Z",
 "last_seen": "2026-12-17"
@@ -1187,6 +1191,10 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-17"
 },
+"himalayas:https://himalayas.app/companies/purdue-university/jobs/crm-marketing-cloud-architect-remote-in-us": {
+"first_seen": "2026-12-17T19:01:04Z",
+"last_seen": "2026-12-17"
+},
 "himalayas:https://himalayas.app/companies/purdue-university/jobs/salesforce-administrator-remote-in-us": {
 "first_seen": "2026-12-12T15:22:24Z",
 "last_seen": "2026-12-17"
@@ -1489,6 +1497,10 @@
 },
 "jobicy:168298": {
 "first_seen": "2026-12-10T15:04:27Z",
+"last_seen": "2026-12-17"
+},
+"jobicy:169515": {
+"first_seen": "2026-12-17T19:01:04Z",
 "last_seen": "2026-12-17"
 },
 "judge:1079130": {
@@ -2183,6 +2195,10 @@
 "first_seen": "2026-11-15T19:47:19Z",
 "last_seen": "2026-12-05"
 },
+"role:cherokeefederal|junior mulesoft developer": {
+"first_seen": "2026-12-17T19:01:04Z",
+"last_seen": "2026-12-17"
+},
 "role:cherokeefederal|mulesoft architect": {
 "first_seen": "2026-12-16T07:05:01Z",
 "last_seen": "2026-12-17"
@@ -2265,7 +2281,7 @@
 },
 "role:cognizant|salesforce fsc developer": {
 "first_seen": "2026-11-17T22:17:17Z",
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-17"
 },
 "role:cognizant|salesforce fsc lead": {
 "first_seen": "2026-11-17T22:17:17Z",
@@ -2349,7 +2365,7 @@
 },
 "role:cvshealth|salesforce ai and platform architect": {
 "first_seen": "2026-12-06T21:54:25Z",
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-17"
 },
 "role:cvshealth|salesforce marketing cloud architect behavior change marketing": {
 "first_seen": "2026-12-06T21:54:25Z",
@@ -3251,6 +3267,10 @@
 "first_seen": "2026-10-19T19:50:07Z",
 "last_seen": "2026-11-17"
 },
+"role:purdueuniversity|crm marketing cloud architect": {
+"first_seen": "2026-12-17T19:01:04Z",
+"last_seen": "2026-12-17"
+},
 "role:purdueuniversity|salesforce administrator": {
 "first_seen": "2026-12-12T15:22:24Z",
 "last_seen": "2026-12-17"
@@ -3691,6 +3711,10 @@
 "first_seen": "2026-10-18T05:23:54Z",
 "last_seen": "2026-11-12"
 },
+"role:unison|salesforce administrator": {
+"first_seen": "2026-12-17T19:01:04Z",
+"last_seen": "2026-12-17"
+},
 "role:v2strategicadvisors|salesforce media technical consultant": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-03"
@@ -3977,7 +4001,7 @@
 },
 "workday:cvshealth:/job/CT---Hartford/Salesforce-AI---Platform-Architect_R1110514": {
 "first_seen": "2026-12-06T21:54:25Z",
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-17"
 },
 "workday:cvshealth:/job/Hartford-Farmington-Ave-Rogers/Salesforce-Sales-Administrator-Aetna-Commercial_R1092121": {
 "first_seen": "2026-11-16T23:23:15Z",
@@ -4238,6 +4262,10 @@
 "xmlfeed:careers.cognizant.com:00071397061": {
 "first_seen": "2026-11-17T22:17:17Z",
 "last_seen": "2026-12-14"
+},
+"xmlfeed:careers.cognizant.com:00071409811": {
+"first_seen": "2026-12-17T19:01:04Z",
+"last_seen": "2026-12-17"
 },
 "xmlfeed:careers.cognizant.com:00071517351": {
 "first_seen": "2026-12-01T17:00:29Z",
