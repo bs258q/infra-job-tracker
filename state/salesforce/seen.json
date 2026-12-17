@@ -5,15 +5,15 @@
 },
 "greenhouse:brex:8857110002": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:brex:8877364002": {
 "first_seen": "2026-10-21T05:41:21Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:brex:8877370002": {
 "first_seen": "2026-10-21T05:41:21Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:coinbase:7652048": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -21,7 +21,7 @@
 },
 "greenhouse:coreweave:4725561006": {
 "first_seen": "2026-11-02T22:44:32Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:elastic:8138528": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -33,39 +33,39 @@
 },
 "greenhouse:instacart:8415368": {
 "first_seen": "2026-12-02T12:33:09Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:klaviyo:7806010003": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:mongodb:7948530": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:mongodb:7991447": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:neuraflash:5832662004": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:neuraflash:5979363004": {
 "first_seen": "2026-10-22T18:28:24Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:neuraflash:5994325004": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:neuraflash:6003043004": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:neuraflash:6011709004": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:neuraflash:6017830004": {
 "first_seen": "2026-12-12T07:08:10Z",
@@ -73,7 +73,7 @@
 },
 "greenhouse:neuraflash:6128966004": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:neuraflash:6190277004": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -81,7 +81,7 @@
 },
 "greenhouse:neuraflash:6214097004": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:neuraflash:6218537004": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -89,23 +89,23 @@
 },
 "greenhouse:neuraflash:6218544004": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:neuraflash:6222626004": {
 "first_seen": "2026-10-12T22:04:41Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:neuraflash:6222636004": {
 "first_seen": "2026-10-12T22:04:41Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:neuraflash:6224045004": {
 "first_seen": "2026-10-16T17:55:54Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:neuraflash:6225940004": {
 "first_seen": "2026-10-16T05:22:34Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:neuraflash:6228463004": {
 "first_seen": "2026-10-19T19:50:07Z",
@@ -113,7 +113,7 @@
 },
 "greenhouse:neuraflash:6231542004": {
 "first_seen": "2026-10-22T05:44:01Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "greenhouse:purestorage:8178805": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -125,11 +125,7 @@
 },
 "himalayas:https://himalayas.app/companies/321-the-agency/jobs/salesforce-crm-administrator-strategist-703997404": {
 "first_seen": "2026-10-24T17:20:37Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/3m-consultancy/jobs/salesforce-architect": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/4126-skechers-usa-france-s-a-s/jobs/sr-salesforce-platform-engineer": {
 "first_seen": "2026-10-30T06:46:39Z",
@@ -141,7 +137,7 @@
 },
 "himalayas:https://himalayas.app/companies/abn-innovations/jobs/salesforce-technical-architect": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/abnormal/jobs/senior-salesforce-administrator-gtm-systems": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -153,7 +149,7 @@
 },
 "himalayas:https://himalayas.app/companies/aida-recruitment/jobs/senior-salesforce-marketing-cloud-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/aledade/jobs/salesforce-engineer-ii": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -161,11 +157,11 @@
 },
 "himalayas:https://himalayas.app/companies/alithya/jobs/salesforce-senior-solutions-architect-field-service": {
 "first_seen": "2026-10-30T06:46:39Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/alithya/jobs/salesforce-technical-architect-9945492983": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/alithya/jobs/senior-salesforce-solution-architect-financial-services": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -173,7 +169,7 @@
 },
 "himalayas:https://himalayas.app/companies/all-star-healthcare-solutions/jobs/salesforce-administrator": {
 "first_seen": "2026-11-24T23:40:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/all-star-healthcare-solutions/jobs/salesforce-engineer": {
 "first_seen": "2026-11-24T10:47:15Z",
@@ -181,7 +177,7 @@
 },
 "himalayas:https://himalayas.app/companies/altus-digital/jobs/salesforce-marketing-cloud-sfmc-developer": {
 "first_seen": "2026-10-13T01:55:13Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/american-cancer-society/jobs/sr-salesforce-architect-remote": {
 "first_seen": "2026-11-17T22:17:17Z",
@@ -193,7 +189,7 @@
 },
 "himalayas:https://himalayas.app/companies/american-fidelity/jobs/senior-salesforce-admin-analyst": {
 "first_seen": "2026-11-18T08:17:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/amgen/jobs/senior-salesforce-technical-lead": {
 "first_seen": "2026-11-08T06:55:08Z",
@@ -213,47 +209,39 @@
 },
 "himalayas:https://himalayas.app/companies/aquiva-labs/jobs/salesforce-solution-architect-pre-sales": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/aquiva-labs/jobs/salesforce-technical-architect-pst-coverage-contract": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/arionkoder/jobs/salesforce-developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/asi-partners-inc/jobs/irs-it-modernization-salesforce-solutions-architect": {
 "first_seen": "2026-10-19T19:50:07Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/aspca/jobs/salesforce-technical-lead-7184819487": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/astound-digital/jobs/b2b-commerce-architect-salesforce": {
 "first_seen": "2026-11-01T07:07:24Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/astound-digital/jobs/salesforce-solution-architect": {
 "first_seen": "2026-10-31T18:23:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/athenahealth/jobs/salesforce-ai-engineer-agentforce": {
 "first_seen": "2026-11-24T10:47:15Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/ats-partners/jobs/salesforce-administrator-contract-public-sector-division": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/attain-partners/jobs/mulesoft-architect-developer": {
 "first_seen": "2026-10-14T05:43:06Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/availity/jobs/salesforce-developer-iii": {
 "first_seen": "2026-12-05T22:00:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/availity/jobs/salesforce-developer-iii-8765708329": {
 "first_seen": "2026-10-13T20:13:59Z",
@@ -261,15 +249,7 @@
 },
 "himalayas:https://himalayas.app/companies/bayapps-inc/jobs/quote-to-cash-architect-salesforce-cpq-zuora": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/beeu-infotech-limited/jobs/conga-cpq-developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/beeu-infotech-limited/jobs/enterprise-architect-salesforce": {
-"first_seen": "2026-10-12T22:04:41Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/berrydunn/jobs/junior-salesforce-administrator": {
 "first_seen": "2026-12-05T22:00:10Z",
@@ -281,11 +261,11 @@
 },
 "himalayas:https://himalayas.app/companies/better-impact/jobs/senior-full-stack-salesforce-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/bhg-financial/jobs/salesforce-developer": {
 "first_seen": "2026-12-05T22:00:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/bhg-financial/jobs/senior-salesforce-engineer": {
 "first_seen": "2026-10-22T18:28:24Z",
@@ -293,23 +273,7 @@
 },
 "himalayas:https://himalayas.app/companies/bickham-services-unlimited-llc/jobs/sr-salesforce-health-cloud-developer-1018643029": {
 "first_seen": "2026-10-25T17:34:23Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/biztek-people-inc/jobs/sr-salesforce-administrator": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/biztek-people-inc/jobs/sr-salesforce-administrator-7671962627": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/black-financial-consult/jobs/senior-developer-salesforce": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/black-financial-consult/jobs/solution-architect-salesforce": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/bloomerang/jobs/salesforce-administrator": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -317,7 +281,7 @@
 },
 "himalayas:https://himalayas.app/companies/blue-acorn-ici/jobs/business-architect-salesforce-marketing-cloud-specialization-remote-contract": {
 "first_seen": "2026-10-23T05:41:51Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/blue-cross-blue-shield-of-rhode-island/jobs/lead-salesforce-software-engineer": {
 "first_seen": "2026-11-05T21:07:10Z",
@@ -325,15 +289,15 @@
 },
 "himalayas:https://himalayas.app/companies/blue-cross-nc/jobs/salesforce-technical-consultant": {
 "first_seen": "2026-12-05T08:51:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/bolt-data/jobs/solution-architect-salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/bolt-data/jobs/technical-architect-salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/bounteous/jobs/salesforce-sales-service-cloud-administrator": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -417,19 +381,15 @@
 },
 "himalayas:https://himalayas.app/companies/cabin/jobs/salesforce-technical-architect": {
 "first_seen": "2026-10-13T01:55:13Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/cabin/jobs/senior-salesforce-engineer": {
 "first_seen": "2026-10-12T22:04:41Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/caci-international-inc/jobs/senior-salesforce-developer-technical-architect": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-11-29"
-},
-"himalayas:https://himalayas.app/companies/canonical/jobs/salesforce-engineering-manager-commercial-systems": {
-"first_seen": "2026-10-11T23:45:59Z",
-"last_seen": "2026-11-01"
 },
 "himalayas:https://himalayas.app/companies/capio-group/jobs/mulesoft-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -441,7 +401,7 @@
 },
 "himalayas:https://himalayas.app/companies/capio-group/jobs/salesforce-technical-lead": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/cardiff/jobs/it-salesforce-systems-administrator": {
 "first_seen": "2026-10-30T06:46:39Z",
@@ -449,15 +409,11 @@
 },
 "himalayas:https://himalayas.app/companies/cardinal-health/jobs/sr-engineer-salesforce-technical-lead": {
 "first_seen": "2026-11-02T22:44:32Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/catalyst-mobility/jobs/contract-salesforce-developer-admin": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-11-20"
-},
-"himalayas:https://himalayas.app/companies/centice-pty-ltd/jobs/backend-developer-with-salesforce": {
-"first_seen": "2026-10-18T17:11:59Z",
-"last_seen": "2026-11-01"
 },
 "himalayas:https://himalayas.app/companies/centric-consulting/jobs/salesforce-capability-lead": {
 "first_seen": "2026-11-05T07:46:34Z",
@@ -465,7 +421,7 @@
 },
 "himalayas:https://himalayas.app/companies/centroid-systems/jobs/junior-salesforce-administrator": {
 "first_seen": "2026-12-12T07:08:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/centurylink/jobs/principal-software-development-engineer-mulesoft-remote-us": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -477,19 +433,19 @@
 },
 "himalayas:https://himalayas.app/companies/cherokee-federal/jobs/salesforce-architect": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/cherokee-federal/jobs/salesforce-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/cherokeefederal/jobs/mulesoft-architect": {
 "first_seen": "2026-12-16T07:05:01Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/cherokeefederal/jobs/mulesoft-developer": {
 "first_seen": "2026-12-16T12:09:51Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/cherokeefederal/jobs/salesforce-developer": {
 "first_seen": "2026-11-16T23:23:15Z",
@@ -497,7 +453,7 @@
 },
 "himalayas:https://himalayas.app/companies/cherokeefederal/jobs/salesforce-developer-9925058519": {
 "first_seen": "2026-12-05T08:51:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/cherokeefederal/jobs/salesforce-solution-architect": {
 "first_seen": "2026-10-20T18:32:13Z",
@@ -519,41 +475,25 @@
 "first_seen": "2026-10-18T17:11:59Z",
 "last_seen": "2026-11-05"
 },
-"himalayas:https://himalayas.app/companies/coders-connect/jobs/senior-salesforce-developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/committedstaff/jobs/salesforce-developer": {
-"first_seen": "2026-10-17T05:17:34Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/connexr-solutions/jobs/salesforce-cg-cloud-developer": {
-"first_seen": "2026-10-23T05:41:51Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/connexr-solutions/jobs/salesforce-net-zero-cloud-developer": {
-"first_seen": "2026-10-23T05:41:51Z",
-"last_seen": "2026-11-01"
-},
 "himalayas:https://himalayas.app/companies/continuum/jobs/mulesoft-developer-4702899904": {
 "first_seen": "2026-10-25T17:34:23Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/coresphere-llc/jobs/salesforce-developer": {
 "first_seen": "2026-12-05T08:51:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/coresphere-llc/jobs/senior-salesforce-developer": {
 "first_seen": "2026-12-05T08:51:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/coresphere-llc/jobs/senior-salesforce-developer-integration-lead": {
 "first_seen": "2026-12-05T22:00:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/corvel/jobs/salesforce-admin-i": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/council-advisors/jobs/council-advisors-senior-salesforce-developer-administrator": {
 "first_seen": "2026-11-11T21:19:20Z",
@@ -565,27 +505,15 @@
 },
 "himalayas:https://himalayas.app/companies/crosscountry-consulting/jobs/salesforce-senior-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/crosscountry-consulting/jobs/salesforce-solution-architect": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-11-30"
 },
-"himalayas:https://himalayas.app/companies/cube84/jobs/salesforce-lead-developer": {
-"first_seen": "2026-10-12T06:51:41Z",
-"last_seen": "2026-11-01"
-},
 "himalayas:https://himalayas.app/companies/cube84/jobs/salesforce-senior-developer": {
 "first_seen": "2026-10-12T06:51:41Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/cube84/jobs/salesforce-technical-architect": {
-"first_seen": "2026-10-12T06:51:41Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/cube84/jobs/senior-salesforce-solution-architect": {
-"first_seen": "2026-10-12T22:04:41Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/custom-ink/jobs/salesforce-ai-service-solutions-lead": {
 "first_seen": "2026-11-06T20:27:13Z",
@@ -593,7 +521,7 @@
 },
 "himalayas:https://himalayas.app/companies/cybermedia-technologies-inc/jobs/senior-salesforce-developer": {
 "first_seen": "2026-12-05T22:00:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/dariohealth/jobs/software-developer-salesforce-support": {
 "first_seen": "2026-10-24T17:20:37Z",
@@ -605,19 +533,19 @@
 },
 "himalayas:https://himalayas.app/companies/datasys-consulting-software-inc/jobs/salesforce-servicemax-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/davita-kidney-care/jobs/salesforce-technical-lead": {
 "first_seen": "2026-11-29T21:49:13Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/dealer-tire/jobs/salesforce-administrator": {
 "first_seen": "2026-11-06T20:27:13Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/deegit-inc/jobs/salesforce-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/delan-associates/jobs/salesforce-architect-sales-service-cloud": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -629,75 +557,55 @@
 },
 "himalayas:https://himalayas.app/companies/demandpdx/jobs/salesforce-commerce-cloud-senior-engineer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/demandpdx/jobs/salesforce-commerce-cloud-technical-lead": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/dhaka-technologies-limited-company/jobs/sr-salesforce-architect-menlo-park-ca-dtlc_556_job": {
 "first_seen": "2026-12-12T07:08:10Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/dhan-ai/jobs/senior-salesforce-field-service-sfs-engineer": {
-"first_seen": "2026-10-16T17:55:54Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/dhan-ai/jobs/senior-salesforce-integration-messaging-engineer": {
-"first_seen": "2026-10-17T05:17:34Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/dx-foundation-llc/jobs/mulesoft-architect-contractor-usa": {
 "first_seen": "2026-12-09T00:43:35Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/dx-foundation-llc/jobs/salesforce-marketing-cloud-solutions-architect-contractor-usa": {
 "first_seen": "2026-12-10T05:06:03Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/dx-foundation-llc/jobs/salesforce-principal-architect-usa": {
 "first_seen": "2026-12-09T00:43:35Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/dx-foundation-llc/jobs/salesforce-solutions-architect-financial-services-cloud-usa": {
 "first_seen": "2026-12-09T00:43:35Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/dynamic-catholic/jobs/salesforce-developer": {
 "first_seen": "2026-10-14T05:43:06Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/ebara-elliott-energy/jobs/salesforce-administrator": {
 "first_seen": "2026-11-06T07:38:13Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/ebizcharge/jobs/senior-software-engineer-salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/ebq/jobs/salesforce-administrator": {
-"first_seen": "2026-10-25T05:37:43Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/echodyne/jobs/salesforce-administrator": {
 "first_seen": "2026-11-07T18:34:14Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/edgeq-technologies-private-limited/jobs/salesforce-developer": {
 "first_seen": "2026-11-01T07:07:24Z",
 "last_seen": "2026-11-25"
 },
-"himalayas:https://himalayas.app/companies/effvision/jobs/senior-salesforce-developer": {
-"first_seen": "2026-10-12T22:04:41Z",
-"last_seen": "2026-11-01"
-},
 "himalayas:https://himalayas.app/companies/elyon-international/jobs/salesforce-architect": {
 "first_seen": "2026-10-30T19:10:09Z",
 "last_seen": "2026-11-21"
-},
-"himalayas:https://himalayas.app/companies/elyon-international/jobs/salesforce-developer-1308242561": {
-"first_seen": "2026-10-31T06:34:33Z",
-"last_seen": "2026-11-01"
 },
 "himalayas:https://himalayas.app/companies/elyon-international/jobs/salesforce-solutions-architect-8852520056": {
 "first_seen": "2026-10-30T19:10:09Z",
@@ -709,15 +617,15 @@
 },
 "himalayas:https://himalayas.app/companies/ensisinfo-inc/jobs/salesforce-technical-lead-architect-omni-studio-multi-cloud-remote": {
 "first_seen": "2026-11-11T21:19:20Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/ep-wealth-advisors/jobs/agentforce-salesforce-administrator-remote-united-states": {
 "first_seen": "2026-10-23T18:16:48Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/ethos/jobs/salesforce-developer": {
 "first_seen": "2026-10-15T05:30:47Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/evercommerce/jobs/everhealth-sr-salesforce-administrator-architect-remote-us": {
 "first_seen": "2026-11-11T21:19:20Z",
@@ -729,27 +637,15 @@
 },
 "himalayas:https://himalayas.app/companies/everpeak/jobs/salesforce-hubspot-admin": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/exavalu/jobs/salesforce-solutions-lead": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/exavalu/jobs/sr-salesforce-developer": {
-"first_seen": "2026-10-18T17:11:59Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/exavalu/jobs/vlocity-platform-senior-developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/experity/jobs/salesforce-architect-full-time-remote": {
-"first_seen": "2026-10-31T06:34:33Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/fanatics/jobs/senior-salesforce-engineer": {
 "first_seen": "2026-10-14T18:28:14Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/firemon/jobs/salesforce-administrator": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -757,7 +653,7 @@
 },
 "himalayas:https://himalayas.app/companies/flosum/jobs/salesforce-engineering-manager-us": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/flourish-and-thrive-labs-llc/jobs/junior-salesforce-developer-public-health": {
 "first_seen": "2026-10-22T18:28:24Z",
@@ -773,7 +669,7 @@
 },
 "himalayas:https://himalayas.app/companies/ford/jobs/salesforce-application-architect": {
 "first_seen": "2026-11-08T06:55:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/formativgroup/jobs/salesforce-certified-administrator": {
 "first_seen": "2026-10-19T05:37:49Z",
@@ -785,7 +681,7 @@
 },
 "himalayas:https://himalayas.app/companies/formativgroup/jobs/senior-salesforce-certified-developer": {
 "first_seen": "2026-12-16T12:09:51Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/formativgroup/jobs/senior-salesforce-certified-developer-government-cloud": {
 "first_seen": "2026-11-12T08:05:24Z",
@@ -793,23 +689,19 @@
 },
 "himalayas:https://himalayas.app/companies/formfactor-inc/jobs/staff-business-systems-analyst-salesforce-developer": {
 "first_seen": "2026-11-09T23:25:39Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/fullbay/jobs/salesforce-developer": {
 "first_seen": "2026-10-25T05:37:43Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/fundingo/jobs/salesforce-technical-lead": {
 "first_seen": "2026-10-24T17:20:37Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/gaggle-net-inc/jobs/senior-salesforce-administrator": {
 "first_seen": "2026-11-27T22:43:11Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/gcstaffing-llc/jobs/salesforce-architect-developer": {
-"first_seen": "2026-10-20T05:40:41Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/general-dynamics-information-technology/jobs/salesforce-developer-cloud-developer": {
 "first_seen": "2026-10-27T05:56:22Z",
@@ -817,11 +709,11 @@
 },
 "himalayas:https://himalayas.app/companies/global-alliant/jobs/salesforce-developer-lead-w2": {
 "first_seen": "2026-11-08T06:55:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/goodpower-org/jobs/salesforce-administrator": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/grace-hill/jobs/salesforce-administrator": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -829,23 +721,19 @@
 },
 "himalayas:https://himalayas.app/companies/grazitti-interactive-inc/jobs/salesforce-cpq-developer-opening-in-grazitti-interactive-inc-us-2078960414": {
 "first_seen": "2026-10-25T05:37:43Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/growthline-partners-llc/jobs/salesforce-administrator": {
-"first_seen": "2026-10-18T17:11:59Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/halvik/jobs/salesforce-data-architect": {
 "first_seen": "2026-12-06T21:54:25Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/halvik/jobs/salesforce-technical-lead": {
 "first_seen": "2026-12-08T03:33:29Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/harbor-ai/jobs/salesforce-developer": {
 "first_seen": "2026-11-21T20:37:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/hike2/jobs/salesforce-omnistudio-solution-architect": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -857,15 +745,11 @@
 },
 "himalayas:https://himalayas.app/companies/hiretech-group/jobs/salesforce-configuration-engineer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/hiretech-group/jobs/salesforce-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/holman/jobs/manager-salesforce-engineering": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/holman/jobs/salesforce-architect": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -873,11 +757,11 @@
 },
 "himalayas:https://himalayas.app/companies/home-depot-u-s-a-inc/jobs/software-engineer-ii-salesforce-engineering": {
 "first_seen": "2026-11-22T07:51:14Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/home-depot-u-s-a-inc/jobs/staff-software-engineer-salesforce-engineering": {
 "first_seen": "2026-11-22T07:51:14Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/hometap/jobs/salesforce-administrator": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -885,23 +769,23 @@
 },
 "himalayas:https://himalayas.app/companies/i4dm/jobs/associate-salesforce-admin": {
 "first_seen": "2026-11-21T20:37:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/i4dm/jobs/associate-salesforce-developer": {
 "first_seen": "2026-11-21T20:37:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/icf/jobs/mulesoft-integration-engineer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/icf/jobs/salesforce-administrator": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/icf/jobs/salesforce-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/icf/jobs/salesforce-developer-dhs-2429219461": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -909,19 +793,19 @@
 },
 "himalayas:https://himalayas.app/companies/icf/jobs/salesforce-developer-remote": {
 "first_seen": "2026-10-15T05:30:47Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/icf/jobs/salesforce-developer-remote-usa-9712951295": {
 "first_seen": "2026-10-30T19:10:09Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/icf/jobs/salesforce-technical-consultant-and-project-manager-salesforce-digital-transfor": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/icf/jobs/senior-salesforce-developer-remote-us": {
 "first_seen": "2026-11-11T07:36:24Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/icf/jobs/senior-salesforce-practice-architect": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -931,37 +815,21 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-11-17"
 },
-"himalayas:https://himalayas.app/companies/inclusion-cloud/jobs/salesforce-administrator": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/inclusion-cloud/jobs/salesforce-cpq-architect": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
 "himalayas:https://himalayas.app/companies/inclusion-cloud/jobs/senior-salesforce-administrator-usa-remote-wor": {
 "first_seen": "2026-11-01T18:53:50Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/indiana-wesleyan-university/jobs/salesforce-administrator": {
 "first_seen": "2026-12-08T03:33:29Z",
 "last_seen": "2026-12-12"
 },
-"himalayas:https://himalayas.app/companies/intalentglobal/jobs/senior-salesforce-developers": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
 "himalayas:https://himalayas.app/companies/intellecruit/jobs/salesforce-architect": {
 "first_seen": "2026-10-25T05:37:43Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/iscale-solutions/jobs/salesforce-developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/itc-federal/jobs/salesforce-platform-engineering-and-innovation-specialist-fdic": {
 "first_seen": "2026-12-04T01:52:44Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/jda-software/jobs/enterprise-applications-platform-lead-salesforce": {
 "first_seen": "2026-11-26T09:14:18Z",
@@ -977,7 +845,7 @@
 },
 "himalayas:https://himalayas.app/companies/jerseystem/jobs/tech712-salesforce-developer-8998918261": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/johns-hopkins-university/jobs/salesforce-developer-iii-information-technology": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -985,39 +853,35 @@
 },
 "himalayas:https://himalayas.app/companies/jst/jobs/cloud-developer-apex-lwc": {
 "first_seen": "2026-12-07T09:23:22Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/jway-group-inc/jobs/mid-sr-salesforce-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/jway-group-inc/jobs/salesforce-commerce-cloud-backend-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/jway-group-inc/jobs/salesforce-commerce-cloud-frontend-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/jway-group-inc/jobs/salesforce-developer-order-management-8872858340": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/jway-group-inc/jobs/salesforce-developer-us-1781294680": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/jway-group-inc/jobs/salesforce-solution-architect-for-cpq-qtc": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/jway-group-inc/jobs/salesforce-technical-architect-2306880686": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/jway-group-inc/jobs/technical-lead-salesforce-b2b-commerce": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/kindercare-education-llc/jobs/salesforce-solution-architect-remote-opportunity": {
 "first_seen": "2026-10-29T06:46:01Z",
@@ -1025,11 +889,11 @@
 },
 "himalayas:https://himalayas.app/companies/kipp/jobs/salesforce-solution-architect": {
 "first_seen": "2026-10-24T17:20:37Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/koniag-government-services/jobs/lead-salesforce-technical-architect": {
 "first_seen": "2026-12-12T15:22:24Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/koniag-government-services/jobs/mid-level-mulesoft-integration-developer": {
 "first_seen": "2026-11-04T07:15:18Z",
@@ -1037,7 +901,7 @@
 },
 "himalayas:https://himalayas.app/companies/koniag-government-services/jobs/mulesoft-developer": {
 "first_seen": "2026-12-16T07:05:01Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/koniag-government-services/jobs/salesforce-developer": {
 "first_seen": "2026-11-08T06:55:08Z",
@@ -1045,7 +909,7 @@
 },
 "himalayas:https://himalayas.app/companies/koniag-government-services/jobs/salesforce-developer-3085662168": {
 "first_seen": "2026-12-12T07:08:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/koniag-government-services/jobs/senior-salesforce-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -1053,23 +917,15 @@
 },
 "himalayas:https://himalayas.app/companies/koniag-government-services/jobs/senior-salesforce-marketing-cloud-architect": {
 "first_seen": "2026-11-20T21:55:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/koniag-government-services/jobs/senior-salesforce-platform-engineer": {
 "first_seen": "2026-10-21T18:35:34Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/kvp-business-solutions/jobs/senior-salesforce-developer": {
-"first_seen": "2026-10-19T05:37:49Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/lawelawedefense/jobs/senior-salesforce-administrator": {
 "first_seen": "2026-11-18T08:17:12Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/leadex-systems/jobs/principal-mulesoft-architect-co-cto-838927486": {
-"first_seen": "2026-10-24T17:20:37Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/leidos/jobs/junior-salesforce-health-cloud-system-administrator": {
 "first_seen": "2026-11-09T07:36:10Z",
@@ -1097,11 +953,11 @@
 },
 "himalayas:https://himalayas.app/companies/liberum/jobs/salesforce-solution-architect": {
 "first_seen": "2026-12-16T07:05:01Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/lifestance-health/jobs/sr-salesforce-administrator-and-business-analyst": {
 "first_seen": "2026-12-14T15:12:36Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/lifeway-christian-resources/jobs/senior-marketing-platform-administrator-salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -1109,19 +965,19 @@
 },
 "himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/113-salesforce-revenue-cloud-developer-cpq-migration": {
 "first_seen": "2026-12-11T07:08:31Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/141608-salesforce-data-cloud-developer": {
 "first_seen": "2026-12-11T16:06:56Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/141609-salesforce-revenue-cloud-and-cpq-architect-zuora-billing": {
 "first_seen": "2026-12-11T16:06:56Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/143508-senior-salesforce-ai-integration-engineer-architect-agentforce-ape": {
 "first_seen": "2026-12-06T21:54:25Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/lightspeed-dms/jobs/salesforce-administrator": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -1133,7 +989,7 @@
 },
 "himalayas:https://himalayas.app/companies/list-engage/jobs/agentforce-solutions-architect-6387646695": {
 "first_seen": "2026-10-17T16:58:44Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/list-engage/jobs/sfmc-solution-architect-marketing-cloud-engagement": {
 "first_seen": "2026-10-16T17:55:54Z",
@@ -1141,7 +997,7 @@
 },
 "himalayas:https://himalayas.app/companies/m-s-consulting/jobs/marketing-cloud-next-technical-architect": {
 "first_seen": "2026-10-24T05:17:21Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/m-s-consulting/jobs/software-engineer-i-salesforce-integration-tier-2-security-clearance": {
 "first_seen": "2026-11-03T07:33:20Z",
@@ -1149,51 +1005,11 @@
 },
 "himalayas:https://himalayas.app/companies/m9-solutions/jobs/senior-salesforce-developer": {
 "first_seen": "2026-11-28T08:47:11Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/magpie-health-analytics/jobs/salesforce-developer": {
 "first_seen": "2026-12-04T01:52:44Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/marktine-technology-solutions-pvt-ltd/jobs/salesforce-apex-classic-developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/marktine-technology-solutions-pvt-ltd/jobs/salesforce-cloudcraze-developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/marktine-technology-solutions-pvt-ltd/jobs/salesforce-commerce-cloud-developer-demandware": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/marktine-technology-solutions-pvt-ltd/jobs/salesforce-developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/marktine-technology-solutions-pvt-ltd/jobs/salesforce-devops-architect": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/marktine-technology-solutions-pvt-ltd/jobs/salesforce-lightning-developer-3653614110": {
-"first_seen": "2026-10-17T05:17:34Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/marktine-technology-solutions-pvt-ltd/jobs/salesforce-lwc-developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/marktine-technology-solutions-pvt-ltd/jobs/salesforce-vlocity-developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/marktine-technology-solutions-pvt-ltd/jobs/salesforce-vlocity-developer-apex-visual-force": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/marktine-technology-solutions-pvt-ltd/jobs/senior-salesforce-vlocity-developer-visual-force-apex": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/medical-guardian/jobs/salesforce-marketing-cloud-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -1207,17 +1023,9 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-11-10"
 },
-"himalayas:https://himalayas.app/companies/mindpal/jobs/salesforce-developer-architect": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/mobigic-technologies-private-limited/jobs/salesforce-ncino-developer": {
-"first_seen": "2026-10-18T17:11:59Z",
-"last_seen": "2026-11-01"
-},
 "himalayas:https://himalayas.app/companies/momsmeals/jobs/manager-software-engineering-salesforce-engineering": {
 "first_seen": "2026-10-28T19:29:36Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/monogram-health-inc/jobs/senior-salesforce-developer": {
 "first_seen": "2026-11-05T21:07:10Z",
@@ -1225,11 +1033,11 @@
 },
 "himalayas:https://himalayas.app/companies/mozilla/jobs/staff-application-engineer-salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/mro-corp/jobs/associate-salesforce-administrator": {
 "first_seen": "2026-12-14T05:02:09Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/mycomputercareer/jobs/salesforce-administrator-remote": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -1237,27 +1045,27 @@
 },
 "himalayas:https://himalayas.app/companies/mycomputercareer/jobs/salesforce-administrator-remote-4722247863": {
 "first_seen": "2026-11-13T07:41:19Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/nagarro/jobs/associate-principal-engineer-crm-salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/national-association-of-independent-schools/jobs/salesforce-developer": {
 "first_seen": "2026-10-23T18:16:48Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/netimpact-strategies/jobs/technical-architect-appian-salesforce-platforms": {
 "first_seen": "2026-10-23T05:41:51Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/news-revenue-hub/jobs/salesforce-developer-part-time-100-remote-contract": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/nextrow-digital/jobs/salesforce-administrator": {
 "first_seen": "2026-10-14T18:28:14Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/niksoft-systems-corp/jobs/salesforce-developer": {
 "first_seen": "2026-12-07T09:23:22Z",
@@ -1265,7 +1073,7 @@
 },
 "himalayas:https://himalayas.app/companies/niksoft-systems-corp/jobs/salesforce-developer-3062296927": {
 "first_seen": "2026-12-12T07:08:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/nscg-llc/jobs/mulesoft-integration-architect": {
 "first_seen": "2026-10-31T18:23:10Z",
@@ -1281,11 +1089,11 @@
 },
 "himalayas:https://himalayas.app/companies/nttdata/jobs/principal-ai-salesforce-architect-remote-in-us-remote-tx-us": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/offprem-technology/jobs/salesforce-solution-architect-crm-manager": {
 "first_seen": "2026-12-16T22:15:40Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/offprem-technology/jobs/salesforce-solution-architect-marketing-cloud-engagement-marketing-cloud-next": {
 "first_seen": "2026-10-31T06:34:33Z",
@@ -1297,35 +1105,27 @@
 },
 "himalayas:https://himalayas.app/companies/omnidian/jobs/senior-salesforce-developer-field-service": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/orion-global-solutions/jobs/salesforce-sr-solution-architect": {
 "first_seen": "2026-11-05T21:07:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/osf-digital/jobs/solution-architect-salesforce-core-agentforce-usa": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/overture-rede/jobs/b2b-commerce-cloud-architect": {
-"first_seen": "2026-10-15T05:30:47Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/overture-rede/jobs/mulesoft-architect": {
-"first_seen": "2026-10-14T05:43:06Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/parking-management-company/jobs/salesforce-administrator": {
 "first_seen": "2026-11-15T07:35:16Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/patch-my-pc/jobs/sr-salesforce-admin-cpq-quote-to-cash": {
 "first_seen": "2026-12-05T22:00:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/penn-state-university/jobs/salesforce-solution-architect": {
 "first_seen": "2026-11-06T20:27:13Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/peraton/jobs/salesforce-architect-tech-development-lead": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -1337,11 +1137,11 @@
 },
 "himalayas:https://himalayas.app/companies/peraton/jobs/senior-salesforce-developer-7995234007": {
 "first_seen": "2026-11-26T23:04:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/pierce-washington/jobs/salesforce-solution-architect-7125779782": {
 "first_seen": "2026-10-26T05:43:37Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/pingwind/jobs/senior-salesforce-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -1359,37 +1159,17 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-09"
 },
-"himalayas:https://himalayas.app/companies/powerdata-group-consulting/jobs/4-x-senior-salesforce-developers": {
-"first_seen": "2026-10-30T06:46:39Z",
-"last_seen": "2026-11-01"
-},
 "himalayas:https://himalayas.app/companies/powerhouse-institute-inc/jobs/mulesoft-developer-salesforce": {
 "first_seen": "2026-12-03T16:36:06Z",
 "last_seen": "2026-12-15"
 },
-"himalayas:https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/lead-dell-boomi-developer-with-sfdc-expert-8-10years-exp-remote": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/mulesoft-lead": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/salesforce-developer-admin-exp-brillio-remote-5-to-8-years": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/salesforce-solution-architect-commerce-cloud-b2c-demandware": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
 "himalayas:https://himalayas.app/companies/prison-fellowship/jobs/sr-salesforce-developer": {
 "first_seen": "2026-11-08T06:55:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/prison-fellowship/jobs/sr-salesforce-developer-data-cloud": {
 "first_seen": "2026-11-18T08:17:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/pro-spectus/jobs/healthcare-salesforce-solutions-architect-health-cloud-life-sciences-req-d": {
 "first_seen": "2026-10-19T19:50:07Z",
@@ -1397,7 +1177,7 @@
 },
 "himalayas:https://himalayas.app/companies/proarch/jobs/salesforce-administrator": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/productiv-team/jobs/fonteva-salesforce-solution-lead": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -1405,11 +1185,11 @@
 },
 "himalayas:https://himalayas.app/companies/properexpression/jobs/senior-revops-solutions-architect-hubspot-salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/purdue-university/jobs/salesforce-administrator-remote-in-us": {
 "first_seen": "2026-12-12T15:22:24Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/purdue-university/jobs/salesforce-marketing-cloud-administrator-remote-in-us": {
 "first_seen": "2026-10-28T19:29:36Z",
@@ -1421,27 +1201,19 @@
 },
 "himalayas:https://himalayas.app/companies/ra/jobs/salesforce-developer-remote": {
 "first_seen": "2026-10-28T19:29:36Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/rapinno-tech/jobs/salesforce-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/rapinno-tech/jobs/salesforce-developer-iii-6513717939": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/rapinno-tech/jobs/sr-salesforce-developer-2537976278": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/recruitytalent/jobs/senior-salesforce-developer": {
-"first_seen": "2026-10-12T06:51:41Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/regions-bank/jobs/salesforce-enterprise-architect": {
 "first_seen": "2026-12-11T16:06:56Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/republic-services/jobs/sr-salesforce-developer": {
 "first_seen": "2026-11-14T19:11:13Z",
@@ -1449,11 +1221,11 @@
 },
 "himalayas:https://himalayas.app/companies/rxcloud/jobs/salesforce-developer-1099": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/rxcloud/jobs/salesforce-ui-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/s-universe/jobs/salesforce-admin-consultant": {
 "first_seen": "2026-11-09T07:36:10Z",
@@ -1465,7 +1237,7 @@
 },
 "himalayas:https://himalayas.app/companies/salesloft/jobs/salesforce-business-systems-administrator": {
 "first_seen": "2026-10-18T05:23:54Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/salesloft/jobs/senior-salesforce-business-systems-administrator": {
 "first_seen": "2026-10-17T16:58:44Z",
@@ -1473,11 +1245,11 @@
 },
 "himalayas:https://himalayas.app/companies/saltbox-mgmt/jobs/salesforce-b2b-commerce-technical-architect": {
 "first_seen": "2026-11-28T21:47:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/selah-digital-private-limited/jobs/salesforce-developer-onshore-us": {
 "first_seen": "2026-12-13T14:09:25Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/servicetitan/jobs/lead-salesforce-developer": {
 "first_seen": "2026-12-14T15:12:36Z",
@@ -1493,39 +1265,19 @@
 },
 "himalayas:https://himalayas.app/companies/simple-software-solutions-group/jobs/ai-mulesoft-developer-with-hands-on-integration-expertise-with-salesforce-engine": {
 "first_seen": "2026-11-26T23:04:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/singlestone/jobs/salesforce-architect": {
 "first_seen": "2026-12-02T12:33:09Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/slate-auto/jobs/salesforce-development-engineer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/sodali-co/jobs/senior-associate-senior-salesforce-developer": {
 "first_seen": "2026-11-14T07:24:14Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/softgic/jobs/senior-salesforce-administrator-junior-developer-1705": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/solu/jobs/salesforce-developer-core-admin": {
-"first_seen": "2026-10-18T17:11:59Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/solu/jobs/salesforce-order-management-system-developer": {
-"first_seen": "2026-10-19T05:37:49Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/solu/jobs/sr-salesforce-developer-b2c": {
-"first_seen": "2026-10-18T17:11:59Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/solu/jobs/ssr-salesforce-developer-b2c": {
-"first_seen": "2026-10-18T17:11:59Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/southern-new-hampshire-university/jobs/salesforce-administrator": {
 "first_seen": "2026-11-26T23:04:10Z",
@@ -1537,11 +1289,7 @@
 },
 "himalayas:https://himalayas.app/companies/steampunk/jobs/mid-level-salesforce-application-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/steampunk/jobs/mulesoft-integration-architect": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/steampunk/jobs/salesforce-technical-lead-sr-developer": {
 "first_seen": "2026-10-12T06:51:41Z",
@@ -1549,23 +1297,19 @@
 },
 "himalayas:https://himalayas.app/companies/steampunk/jobs/senior-mulesoft-developer": {
 "first_seen": "2026-11-05T07:46:34Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/steampunk/jobs/senior-salesforce-application-developer": {
 "first_seen": "2026-11-20T21:55:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/steampunk/jobs/senior-salesforce-marketing-cloud-developer": {
 "first_seen": "2026-11-02T07:16:35Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/talentcross/jobs/salesforce-developer-and-administrator": {
-"first_seen": "2026-10-13T01:55:13Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/tcp-software/jobs/senior-salesforce-administrator": {
 "first_seen": "2026-11-01T07:07:24Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/technatomy/jobs/salesforce-architect": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -1575,41 +1319,21 @@
 "first_seen": "2026-10-17T16:58:44Z",
 "last_seen": "2026-11-02"
 },
-"himalayas:https://himalayas.app/companies/the-realreal/jobs/staff-salesforce-engineer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
 "himalayas:https://himalayas.app/companies/the-ward-law-group/jobs/senior-salesforce-developer": {
 "first_seen": "2026-11-01T18:53:50Z",
 "last_seen": "2026-12-04"
 },
 "himalayas:https://himalayas.app/companies/tierpoint/jobs/salesforce-platform-lead": {
 "first_seen": "2026-11-08T18:47:50Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/trader-interactive/jobs/salesforce-administrator": {
 "first_seen": "2026-10-28T19:29:36Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/trbitix/jobs/salesforce-b2b-commerce-architect": {
-"first_seen": "2026-10-14T05:43:06Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/trbitix/jobs/salesforce-b2b-commerce-front-end-developer": {
-"first_seen": "2026-10-14T05:43:06Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/trbitix/jobs/salesforce-developer": {
-"first_seen": "2026-10-14T05:43:06Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/trbitix/jobs/salesforce-zuora-cpq-developer": {
-"first_seen": "2026-10-13T20:13:59Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/trilogy-federal/jobs/salesforce-developer": {
 "first_seen": "2026-12-05T22:00:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/trilogy-federal/jobs/senior-salesforce-developer": {
 "first_seen": "2026-10-23T18:16:48Z",
@@ -1625,23 +1349,23 @@
 },
 "himalayas:https://himalayas.app/companies/tripoint-solutions-llc/jobs/salesforce-application-developer-1872440376": {
 "first_seen": "2026-11-20T21:55:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/tripoint-solutions-llc/jobs/salesforce-data-architect": {
 "first_seen": "2026-11-20T21:55:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/tripoint-solutions-llc/jobs/salesforce-database-developer": {
 "first_seen": "2026-11-21T08:04:18Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/tripoint-solutions-llc/jobs/salesforce-education-cloud-software-developer-ii": {
 "first_seen": "2026-11-20T21:55:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/tripoint-solutions-llc/jobs/salesforce-education-cloud-solutions-architect": {
 "first_seen": "2026-11-20T21:55:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/tripoint-solutions-llc/jobs/salesforce-experience-cloud-web-developer": {
 "first_seen": "2026-11-20T21:55:12Z",
@@ -1649,19 +1373,19 @@
 },
 "himalayas:https://himalayas.app/companies/tripoint-solutions-llc/jobs/salesforce-security-technical-architect": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/tripoint-solutions-llc/jobs/salesforce-software-developer-i": {
 "first_seen": "2026-11-21T08:04:18Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/tripoint-solutions-llc/jobs/salesforce-software-developer-ii": {
 "first_seen": "2026-11-21T08:04:18Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/tripoint-solutions-llc/jobs/senior-salesforce-software-developer": {
 "first_seen": "2026-11-21T08:04:18Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/true-zero-technologies/jobs/salesforce-admin-developer-r-00228": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -1675,25 +1399,9 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-03"
 },
-"himalayas:https://himalayas.app/companies/valce-talent-solutions/jobs/salesforce-admin": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
 "himalayas:https://himalayas.app/companies/veeam-software/jobs/software-development-engineer-iii-mulesoft": {
 "first_seen": "2026-10-25T05:37:43Z",
-"last_seen": "2026-12-16"
-},
-"himalayas:https://himalayas.app/companies/velaio/jobs/salesforce-administrator-bilingual-spanish-english": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/velaio/jobs/salesforce-developer-bilingual-spanish-english": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"himalayas:https://himalayas.app/companies/velaio/jobs/salesforce-developer-lead-tech-lead-bilingual-spanish-english": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/versapay/jobs/salesforce-developer": {
 "first_seen": "2026-10-15T18:10:10Z",
@@ -1717,19 +1425,19 @@
 },
 "himalayas:https://himalayas.app/companies/vibrant-emotional-health/jobs/salesforce-architect": {
 "first_seen": "2026-11-26T23:04:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/vibrant-emotional-health/jobs/senior-administrator-salesforce": {
 "first_seen": "2026-12-08T03:33:29Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/vistex/jobs/salesforce-architect": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/vivsoft-technologies/jobs/salesforce-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/voltus/jobs/senior-salesforce-administrator": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -1741,27 +1449,23 @@
 },
 "himalayas:https://himalayas.app/companies/whiteboard-risk-insurance-solutions/jobs/salesforce-ai-automation-lead": {
 "first_seen": "2026-10-12T00:38:49Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/wildlife-conservation-network/jobs/senior-salesforce-administrator": {
 "first_seen": "2026-11-26T23:04:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/wintrust-financial-corporation/jobs/senior-salesforce-engineer": {
 "first_seen": "2026-11-11T07:36:24Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/worldwide-clinical-trials/jobs/senior-salesforce-architect": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-11-09"
 },
-"himalayas:https://himalayas.app/companies/xnr-solutions/jobs/salesforce-experience-architect-ai-and-agentforce-solution-architect": {
-"first_seen": "2026-10-20T18:32:13Z",
-"last_seen": "2026-11-01"
-},
 "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/salesforce-hubspot-administrator-revenue-systems-saas-remote-contract": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "himalayas:https://himalayas.app/companies/yo-ai-labs/jobs/salesforce-developer-remote": {
 "first_seen": "2026-11-07T18:34:14Z",
@@ -1773,7 +1477,7 @@
 },
 "himalayas:https://himalayas.app/companies/zaelab/jobs/digital-consulting-architect-cpq": {
 "first_seen": "2026-11-01T18:53:50Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "jobicy:158553": {
 "first_seen": "2026-12-03T16:36:06Z",
@@ -1785,11 +1489,11 @@
 },
 "jobicy:168298": {
 "first_seen": "2026-12-10T15:04:27Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "judge:1079130": {
 "first_seen": "2026-10-12T00:38:49Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "judge:1147049": {
 "first_seen": "2026-10-12T00:38:49Z",
@@ -1829,19 +1533,19 @@
 },
 "judge:1162110": {
 "first_seen": "2026-11-11T21:19:20Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "judge:1163092": {
 "first_seen": "2026-11-17T22:17:17Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "judge:1163167": {
 "first_seen": "2026-11-18T21:57:13Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "judge:1166276": {
 "first_seen": "2026-12-09T00:43:35Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "judge:1166277": {
 "first_seen": "2026-12-09T00:43:35Z",
@@ -1849,11 +1553,7 @@
 },
 "motion:885704": {
 "first_seen": "2026-10-12T00:38:49Z",
-"last_seen": "2026-12-16"
-},
-"motion:886383": {
-"first_seen": "2026-10-12T00:38:49Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "motion:891729": {
 "first_seen": "2026-10-12T00:38:49Z",
@@ -1861,7 +1561,7 @@
 },
 "motion:895628": {
 "first_seen": "2026-12-01T04:42:16Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "oracle:jpmc.fa.oraclecloud.com:210784095": {
 "first_seen": "2026-10-11T23:45:59Z",
@@ -1913,15 +1613,15 @@
 },
 "phenom:careers.teksystems.com:JP-006427848": {
 "first_seen": "2026-11-17T22:17:17Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "phenom:careers.teksystems.com:JP-006436631": {
 "first_seen": "2026-11-21T08:04:18Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "phenom:careers.teksystems.com:JP-006448912": {
 "first_seen": "2026-12-01T04:42:16Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "phenom:careers.teksystems.com:JP-006450258": {
 "first_seen": "2026-12-01T04:42:16Z",
@@ -1933,11 +1633,11 @@
 },
 "phenom:careers.teksystems.com:JP-006468951": {
 "first_seen": "2026-12-09T00:43:35Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "phenom:careers.teksystems.com:JP-006469482": {
 "first_seen": "2026-12-09T00:43:35Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "randstad:6ad927abeccfd922c9ba03a6": {
 "first_seen": "2026-10-22T05:44:01Z",
@@ -1981,11 +1681,11 @@
 },
 "roberthalf:00320-0013530480-usen": {
 "first_seen": "2026-10-22T18:28:24Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "roberthalf:00320-0013545191-usen": {
 "first_seen": "2026-11-18T21:57:13Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "roberthalf:00350-9504423503-usen": {
 "first_seen": "2026-11-05T21:07:10Z",
@@ -1997,7 +1697,7 @@
 },
 "roberthalf:00400-9504439858-usen": {
 "first_seen": "2026-12-12T07:08:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "roberthalf:00500-0013532093-usen": {
 "first_seen": "2026-10-28T06:35:32Z",
@@ -2041,7 +1741,7 @@
 },
 "roberthalf:04692-0013515557-usen": {
 "first_seen": "2026-10-12T00:38:49Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "roberthalf:04820-0013529887-usen": {
 "first_seen": "2026-10-22T05:44:01Z",
@@ -2049,11 +1749,7 @@
 },
 "role:321agency|salesforce crm administrator and strategist": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"role:3mconsultancy|salesforce architect": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:4126skechersusafrancesas|senior salesforce platform engineer": {
 "first_seen": "2026-10-30T06:46:39Z",
@@ -2065,7 +1761,7 @@
 },
 "role:abninnovations|salesforce technical architect": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:abnormalsecurity|senior salesforce administrator gtm systems": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -2185,7 +1881,7 @@
 },
 "role:aidarecruitment|senior salesforce marketing cloud developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:aledade|salesforce engineer 2": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -2193,11 +1889,11 @@
 },
 "role:alithya|salesforce senior solutions architect field service": {
 "first_seen": "2026-10-30T06:46:39Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:alithya|salesforce technical architect": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:alithya|senior salesforce solution architect financial services": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -2205,7 +1901,7 @@
 },
 "role:allstarhealthcaresolutions|salesforce administrator": {
 "first_seen": "2026-11-24T23:40:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:allstarhealthcaresolutions|salesforce engineer": {
 "first_seen": "2026-11-24T10:47:15Z",
@@ -2213,7 +1909,7 @@
 },
 "role:altusdigital|salesforce marketing cloud sfmc developer": {
 "first_seen": "2026-10-13T01:55:13Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:americancancersociety|senior salesforce architect": {
 "first_seen": "2026-11-17T22:17:17Z",
@@ -2225,7 +1921,7 @@
 },
 "role:americanfidelity|senior salesforce admin analyst": {
 "first_seen": "2026-11-18T08:17:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:amgen|senior salesforce technical lead": {
 "first_seen": "2026-11-08T06:55:08Z",
@@ -2249,59 +1945,43 @@
 },
 "role:aquiva|salesforce solution architect pre sales": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:aquiva|salesforce technical architect pst coverage": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"role:arionkoder|salesforce developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:asipartners|irs it modernization salesforce solutions architect": {
 "first_seen": "2026-10-19T19:50:07Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:aspca|salesforce technical lead": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:astounddigital|b2b commerce architect salesforce": {
 "first_seen": "2026-11-01T07:07:24Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:astounddigital|salesforce solution architect": {
 "first_seen": "2026-10-31T18:23:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:athenahealth|salesforce ai engineer agentforce": {
 "first_seen": "2026-11-24T10:47:15Z",
-"last_seen": "2026-12-16"
-},
-"role:atspartners|salesforce administrator public sector division": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:attainpartners|mulesoft architect and developer": {
 "first_seen": "2026-10-14T05:43:06Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:availity|salesforce developer 3": {
 "first_seen": "2026-10-13T20:13:59Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:bayapps|quote to cash architect salesforce cpq and zuora": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"role:beeuinfotech|conga cpq developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:beeuinfotech|enterprise architect salesforce": {
-"first_seen": "2026-10-12T22:04:41Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:berrydunn|junior salesforce administrator": {
 "first_seen": "2026-12-05T22:00:10Z",
@@ -2313,11 +1993,11 @@
 },
 "role:betterimpact|senior full stack salesforce developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:bhgfinancial|salesforce developer": {
 "first_seen": "2026-12-05T22:00:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:bhgfinancial|senior salesforce engineer": {
 "first_seen": "2026-10-22T18:28:24Z",
@@ -2325,19 +2005,7 @@
 },
 "role:bickhamservicesunlimited|senior salesforce health cloud developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"role:biztekpeople|senior salesforce administrator": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:blackfinancialconsult|senior developer salesforce": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:blackfinancialconsult|solution architect salesforce": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:bloomerang|salesforce administrator": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -2345,7 +2013,7 @@
 },
 "role:blueacornici|business architect salesforce marketing cloud specialization remote": {
 "first_seen": "2026-10-23T05:41:51Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:bluecrossandblueshieldofrhodeisland|lead salesforce software engineer": {
 "first_seen": "2026-11-05T21:07:10Z",
@@ -2353,15 +2021,15 @@
 },
 "role:bluecrossnc|salesforce technical consultant": {
 "first_seen": "2026-12-05T08:51:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:boltdata|solution architect salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:boltdata|technical architect salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:boozallen|salesforce platform engineer mid": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -2377,7 +2045,7 @@
 },
 "role:brex|engineering manager salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:brightvision|lead salesforce architect": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -2457,19 +2125,15 @@
 },
 "role:cabin|salesforce technical architect": {
 "first_seen": "2026-10-13T01:55:13Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:cabin|senior salesforce engineer": {
 "first_seen": "2026-10-12T22:04:41Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:caciinternational|senior salesforce developer technical architect": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-11-29"
-},
-"role:canonical|salesforce engineering manager commercial systems": {
-"first_seen": "2026-10-11T23:45:59Z",
-"last_seen": "2026-11-01"
 },
 "role:capiogroup|mulesoft developer": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -2481,15 +2145,15 @@
 },
 "role:capiogroup|salesforce technical lead": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:capitalone|salesforce engineer 4 partner experience technology global payment network": {
 "first_seen": "2026-12-12T07:08:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:capitalone|salesforce integration engineer 4": {
 "first_seen": "2026-11-10T20:51:14Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:cardiff|it and salesforce systems administrator": {
 "first_seen": "2026-10-30T06:46:39Z",
@@ -2497,15 +2161,11 @@
 },
 "role:cardinalhealth|senior engineer salesforce technical lead": {
 "first_seen": "2026-11-02T22:44:32Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:catalystmobility|contract salesforce developer admin": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-11-20"
-},
-"role:centice|backend developer with salesforce": {
-"first_seen": "2026-10-18T17:11:59Z",
-"last_seen": "2026-11-01"
 },
 "role:centricconsulting|salesforce capability lead": {
 "first_seen": "2026-11-05T07:46:34Z",
@@ -2513,7 +2173,7 @@
 },
 "role:centroidsystems|junior salesforce administrator": {
 "first_seen": "2026-12-12T07:08:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:centurylink|principal software development engineer mulesoft": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -2525,19 +2185,19 @@
 },
 "role:cherokeefederal|mulesoft architect": {
 "first_seen": "2026-12-16T07:05:01Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:cherokeefederal|mulesoft developer": {
 "first_seen": "2026-12-16T12:09:51Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:cherokeefederal|salesforce architect": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:cherokeefederal|salesforce developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:cherokeefederal|salesforce solution architect": {
 "first_seen": "2026-10-20T18:32:13Z",
@@ -2563,10 +2223,6 @@
 "first_seen": "2026-10-18T17:11:59Z",
 "last_seen": "2026-11-05"
 },
-"role:codersconnect|senior salesforce developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
 "role:cognizant|adobe experience cloud technical consulting solution architect": {
 "first_seen": "2026-10-12T00:38:49Z",
 "last_seen": "2026-11-25"
@@ -2581,11 +2237,11 @@
 },
 "role:cognizant|salesforce admin": {
 "first_seen": "2026-12-15T11:22:43Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:cognizant|salesforce administrator with devops experience": {
 "first_seen": "2026-11-17T08:54:14Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:cognizant|salesforce agentforce developer": {
 "first_seen": "2026-11-10T20:51:14Z",
@@ -2593,7 +2249,7 @@
 },
 "role:cognizant|salesforce data and ai architect": {
 "first_seen": "2026-12-01T17:00:29Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:cognizant|salesforce developer": {
 "first_seen": "2026-11-09T23:25:39Z",
@@ -2605,7 +2261,7 @@
 },
 "role:cognizant|salesforce fsc architect": {
 "first_seen": "2026-10-21T18:35:34Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:cognizant|salesforce fsc developer": {
 "first_seen": "2026-11-17T22:17:17Z",
@@ -2621,7 +2277,7 @@
 },
 "role:cognizant|salesforce ncino developer": {
 "first_seen": "2026-10-12T22:04:41Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:cognizant|salesforce solution architect": {
 "first_seen": "2026-10-12T00:38:49Z",
@@ -2633,7 +2289,7 @@
 },
 "role:cognizant|senior mulesoft developer": {
 "first_seen": "2026-11-04T20:46:03Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:cognizant|senior salesforce fsc developer": {
 "first_seen": "2026-11-03T07:33:20Z",
@@ -2643,41 +2299,29 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-11-02"
 },
-"role:committedstaff|salesforce developer": {
-"first_seen": "2026-10-17T05:17:34Z",
-"last_seen": "2026-11-01"
-},
-"role:connexrsolutions|salesforce cg cloud developer": {
-"first_seen": "2026-10-23T05:41:51Z",
-"last_seen": "2026-11-01"
-},
-"role:connexrsolutions|salesforce net zero cloud developer": {
-"first_seen": "2026-10-23T05:41:51Z",
-"last_seen": "2026-11-01"
-},
 "role:continuum|mulesoft developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:coresphere|salesforce developer": {
 "first_seen": "2026-12-05T08:51:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:coresphere|senior salesforce developer": {
 "first_seen": "2026-12-05T08:51:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:coresphere|senior salesforce developer integration lead": {
 "first_seen": "2026-12-05T22:00:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:coreweave|salesforce administrator": {
 "first_seen": "2026-11-02T22:44:32Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:corvel|salesforce admin i": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:counciladvisors|council advisors senior salesforce developer administrator": {
 "first_seen": "2026-11-11T21:19:20Z",
@@ -2689,27 +2333,15 @@
 },
 "role:crosscountryconsulting|salesforce senior developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:crosscountryconsulting|salesforce solution architect": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-11-30"
 },
-"role:cube84|salesforce lead developer": {
-"first_seen": "2026-10-12T06:51:41Z",
-"last_seen": "2026-11-01"
-},
 "role:cube84|salesforce senior developer": {
 "first_seen": "2026-10-12T06:51:41Z",
-"last_seen": "2026-12-16"
-},
-"role:cube84|salesforce technical architect": {
-"first_seen": "2026-10-12T06:51:41Z",
-"last_seen": "2026-11-01"
-},
-"role:cube84|senior salesforce solution architect": {
-"first_seen": "2026-10-12T22:04:41Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:customink|salesforce ai and service solutions lead": {
 "first_seen": "2026-11-06T20:27:13Z",
@@ -2741,7 +2373,7 @@
 },
 "role:cybermedia|senior salesforce developer": {
 "first_seen": "2026-12-05T22:00:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:dariohealth|software developer salesforce support": {
 "first_seen": "2026-10-24T17:20:37Z",
@@ -2753,19 +2385,19 @@
 },
 "role:datasysconsultingandsoftware|salesforce servicemax developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:davitakidneycare|salesforce technical lead": {
 "first_seen": "2026-11-29T21:49:13Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:dealertire|salesforce administrator": {
 "first_seen": "2026-11-06T20:27:13Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:deegit|salesforce developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:delanassociates|salesforce architect sales and service cloud": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -2777,67 +2409,51 @@
 },
 "role:demandpdx|salesforce commerce cloud senior engineer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:demandpdx|salesforce commerce cloud technical lead": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:dhaka|senior salesforce architect menlo park ca dtlc 556 job": {
 "first_seen": "2026-12-12T07:08:10Z",
-"last_seen": "2026-12-16"
-},
-"role:dhan|senior salesforce field service sfs engineer": {
-"first_seen": "2026-10-16T17:55:54Z",
-"last_seen": "2026-11-01"
-},
-"role:dhan|senior salesforce integration and messaging engineer": {
-"first_seen": "2026-10-17T05:17:34Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:dxfoundation|mulesoft architect": {
 "first_seen": "2026-12-09T00:43:35Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:dxfoundation|salesforce marketing cloud solutions architect": {
 "first_seen": "2026-12-10T05:06:03Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:dxfoundation|salesforce principal architect": {
 "first_seen": "2026-12-09T00:43:35Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:dxfoundation|salesforce solutions architect financial services cloud": {
 "first_seen": "2026-12-09T00:43:35Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:dynamiccatholic|salesforce developer": {
 "first_seen": "2026-10-14T05:43:06Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:ebaraelliottenergy|salesforce administrator": {
 "first_seen": "2026-11-06T07:38:13Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:ebizcharge|senior software engineer salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"role:ebq|salesforce administrator": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:echodyne|salesforce administrator": {
 "first_seen": "2026-11-07T18:34:14Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:edgeqprivate|salesforce developer": {
 "first_seen": "2026-11-01T07:07:24Z",
 "last_seen": "2026-11-25"
-},
-"role:effvision|senior salesforce developer": {
-"first_seen": "2026-10-12T22:04:41Z",
-"last_seen": "2026-11-01"
 },
 "role:elastic|senior salesforce devops engineer": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -2851,10 +2467,6 @@
 "first_seen": "2026-10-30T19:10:09Z",
 "last_seen": "2026-11-21"
 },
-"role:elyoninternational|salesforce developer": {
-"first_seen": "2026-10-17T16:58:44Z",
-"last_seen": "2026-11-01"
-},
 "role:elyoninternational|salesforce solutions architect": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-11-21"
@@ -2865,15 +2477,15 @@
 },
 "role:ensisinfo|salesforce technical lead architect omni studio multi cloud remote": {
 "first_seen": "2026-11-11T21:19:20Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:epwealthadvisors|agentforce salesforce administrator": {
 "first_seen": "2026-10-23T18:16:48Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:ethos|salesforce developer": {
 "first_seen": "2026-10-15T05:30:47Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:evercommerce|everhealth senior salesforce administrator architect": {
 "first_seen": "2026-11-11T21:19:20Z",
@@ -2885,31 +2497,19 @@
 },
 "role:everpeak|salesforce hubspot admin": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:exavalu|salesforce solutions lead": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"role:exavalu|senior salesforce developer": {
-"first_seen": "2026-10-18T17:11:59Z",
-"last_seen": "2026-11-01"
-},
-"role:exavalu|vlocity platform senior developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:experian|salesforce data cloud and marketing cloud next developer": {
 "first_seen": "2026-10-29T19:31:54Z",
-"last_seen": "2026-12-16"
-},
-"role:experity|salesforce architect": {
-"first_seen": "2026-10-31T06:34:33Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:fanatics|senior salesforce engineer": {
 "first_seen": "2026-10-14T18:28:14Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:firemon|salesforce administrator": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -2917,7 +2517,7 @@
 },
 "role:flosum|salesforce engineering manager": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:flourishandthrive|junior salesforce developer public health": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -2933,7 +2533,7 @@
 },
 "role:ford|salesforce application architect": {
 "first_seen": "2026-11-08T06:55:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:formativgroup|salesforce certified administrator": {
 "first_seen": "2026-10-19T05:37:49Z",
@@ -2945,7 +2545,7 @@
 },
 "role:formativgroup|senior salesforce certified developer": {
 "first_seen": "2026-12-16T12:09:51Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:formativgroup|senior salesforce certified developer government cloud": {
 "first_seen": "2026-11-12T08:05:24Z",
@@ -2953,23 +2553,19 @@
 },
 "role:formfactor|staff business systems analyst salesforce developer": {
 "first_seen": "2026-11-09T23:25:39Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:fullbay|salesforce developer": {
 "first_seen": "2026-10-25T05:37:43Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:fundingo|salesforce technical lead": {
 "first_seen": "2026-10-24T17:20:37Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:gagglenet|senior salesforce administrator": {
 "first_seen": "2026-11-27T22:43:11Z",
-"last_seen": "2026-12-16"
-},
-"role:gcstaffing|salesforce architect developer": {
-"first_seen": "2026-10-20T05:40:41Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:generaldynamicsinformation|salesforce developer cloud developer": {
 "first_seen": "2026-10-27T05:56:22Z",
@@ -2977,11 +2573,11 @@
 },
 "role:globalalliant|salesforce developer lead": {
 "first_seen": "2026-11-08T06:55:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:goodpower|salesforce administrator": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:gracehill|salesforce administrator": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -2989,11 +2585,7 @@
 },
 "role:grazittiinteractive|salesforce cpq developer opening in grazitti interactive inc": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"role:growthlinepartners|salesforce administrator": {
-"first_seen": "2026-10-18T17:11:59Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:guidehouse|ai and data cloud architect": {
 "first_seen": "2026-10-11T23:45:59Z",
@@ -3013,15 +2605,15 @@
 },
 "role:halvik|salesforce data architect": {
 "first_seen": "2026-12-06T21:54:25Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:halvik|salesforce technical lead": {
 "first_seen": "2026-12-08T03:33:29Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:harbor|salesforce developer": {
 "first_seen": "2026-11-21T20:37:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:hike2|salesforce omnistudio solution architect": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -3033,15 +2625,11 @@
 },
 "role:hiretechgroup|salesforce configuration engineer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:hiretechgroup|salesforce developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"role:holman|manager salesforce engineering": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:holman|salesforce architect": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -3049,11 +2637,11 @@
 },
 "role:homedepotusa|software engineer 2 salesforce engineering": {
 "first_seen": "2026-11-22T07:51:14Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:homedepotusa|staff software engineer salesforce engineering": {
 "first_seen": "2026-11-22T07:51:14Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:hometap|salesforce administrator": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -3065,7 +2653,7 @@
 },
 "role:humana|software engineer salesforce": {
 "first_seen": "2026-11-25T23:11:14Z",
-"last_seen": "2026-12-06"
+"last_seen": "2026-12-17"
 },
 "role:humana|software engineer salesforce sales health cloud": {
 "first_seen": "2026-11-09T23:25:39Z",
@@ -3073,23 +2661,23 @@
 },
 "role:i4dm|associate salesforce admin": {
 "first_seen": "2026-11-21T20:37:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:i4dm|associate salesforce developer": {
 "first_seen": "2026-11-21T20:37:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:icf|mulesoft integration engineer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:icf|salesforce administrator": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:icf|salesforce developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:icf|salesforce developer dhs": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -3097,15 +2685,15 @@
 },
 "role:icf|salesforce developer remote": {
 "first_seen": "2026-10-15T05:30:47Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:icf|salesforce technical consultant and project manager salesforce digital transfor": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:icf|senior salesforce developer": {
 "first_seen": "2026-11-11T07:36:24Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:icf|senior salesforce practice architect": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -3115,17 +2703,9 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-11-17"
 },
-"role:inclusioncloud|salesforce administrator": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:inclusioncloud|salesforce cpq architect": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
 "role:inclusioncloud|senior salesforce administrator": {
 "first_seen": "2026-11-01T18:53:50Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:indianawesleyanuniversity|salesforce administrator": {
 "first_seen": "2026-12-08T03:33:29Z",
@@ -3133,23 +2713,15 @@
 },
 "role:instacart|senior salesforce developer": {
 "first_seen": "2026-12-02T12:33:09Z",
-"last_seen": "2026-12-16"
-},
-"role:intalentasia|senior salesforce developers": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:intellecruit|salesforce architect": {
 "first_seen": "2026-10-25T05:37:43Z",
-"last_seen": "2026-12-16"
-},
-"role:iscalesolutions|salesforce developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:itcfederal|salesforce platform engineering and innovation specialist fdic": {
 "first_seen": "2026-12-04T01:52:44Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:jdasoftware|enterprise applications platform lead salesforce": {
 "first_seen": "2026-11-26T09:14:18Z",
@@ -3165,7 +2737,7 @@
 },
 "role:jerseystem|tech712 salesforce developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:johnshopkinsuniversity|salesforce developer 3 information technology": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -3213,11 +2785,11 @@
 },
 "role:jst|cloud developer apex lwc": {
 "first_seen": "2026-12-07T09:23:22Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:judgegroup|lead salesforce developer": {
 "first_seen": "2026-11-18T21:57:13Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:judgegroup|salesforce administrator": {
 "first_seen": "2026-10-12T00:38:49Z",
@@ -3229,7 +2801,7 @@
 },
 "role:judgegroup|salesforce developer": {
 "first_seen": "2026-10-12T00:38:49Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:judgegroup|salesforce developer 3": {
 "first_seen": "2026-10-23T18:16:48Z",
@@ -3241,11 +2813,11 @@
 },
 "role:judgegroup|salesforce developer local to alpharetta": {
 "first_seen": "2026-10-12T00:38:49Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:judgegroup|salesforce engineer": {
 "first_seen": "2026-12-09T00:43:35Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:judgegroup|salesforce marketing cloud architect": {
 "first_seen": "2026-10-12T00:38:49Z",
@@ -3269,35 +2841,31 @@
 },
 "role:jwaygroup|mid senior salesforce developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:jwaygroup|salesforce commerce cloud backend developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:jwaygroup|salesforce commerce cloud frontend developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:jwaygroup|salesforce developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"role:jwaygroup|salesforce developer order management": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:jwaygroup|salesforce solution architect for cpq qtc": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:jwaygroup|salesforce technical architect": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:jwaygroup|technical lead salesforce b2b commerce": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:kindercareeducation|salesforce solution architect remote opportunity": {
 "first_seen": "2026-10-29T06:46:01Z",
@@ -3305,15 +2873,15 @@
 },
 "role:kipp|salesforce solution architect": {
 "first_seen": "2026-10-24T17:20:37Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:klaviyo|senior gtm partner systems engineer salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:koniaggovernmentservices|lead salesforce technical architect": {
 "first_seen": "2026-12-12T15:22:24Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:koniaggovernmentservices|mid level mulesoft integration developer": {
 "first_seen": "2026-11-04T07:15:18Z",
@@ -3321,11 +2889,11 @@
 },
 "role:koniaggovernmentservices|mulesoft developer": {
 "first_seen": "2026-12-16T07:05:01Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:koniaggovernmentservices|salesforce developer": {
 "first_seen": "2026-11-08T06:55:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:koniaggovernmentservices|senior salesforce developer": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -3333,23 +2901,15 @@
 },
 "role:koniaggovernmentservices|senior salesforce marketing cloud architect": {
 "first_seen": "2026-11-20T21:55:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:koniaggovernmentservices|senior salesforce platform engineer": {
 "first_seen": "2026-10-21T18:35:34Z",
-"last_seen": "2026-12-16"
-},
-"role:kvpbusinesssolutions|senior salesforce developer": {
-"first_seen": "2026-10-19T05:37:49Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:lawelawedefense|senior salesforce administrator": {
 "first_seen": "2026-11-18T08:17:12Z",
-"last_seen": "2026-12-16"
-},
-"role:leadexsystems|principal mulesoft architect co cto": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:leidos|junior salesforce health cloud system administrator": {
 "first_seen": "2026-11-09T07:36:10Z",
@@ -3377,11 +2937,11 @@
 },
 "role:liberum|salesforce solution architect": {
 "first_seen": "2026-12-16T07:05:01Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:lifestancehealth|senior salesforce administrator and business analyst": {
 "first_seen": "2026-12-14T15:12:36Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:lifewaychristianresources|senior marketing platform administrator salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -3389,19 +2949,19 @@
 },
 "role:lifted|#113 salesforce revenue cloud developer cpq migration": {
 "first_seen": "2026-12-11T07:08:31Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:lifted|#141608 salesforce data cloud developer": {
 "first_seen": "2026-12-11T16:06:56Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:lifted|#141609 salesforce revenue cloud and cpq architect zuora billing": {
 "first_seen": "2026-12-11T16:06:56Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:lifted|#143508 senior salesforce ai integration engineer architect agentforce ape": {
 "first_seen": "2026-12-06T21:54:25Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:lightspeeddms|salesforce administrator": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -3413,7 +2973,7 @@
 },
 "role:listengage|agentforce solutions architect": {
 "first_seen": "2026-10-17T16:58:44Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:listengage|sfmc solution architect marketing cloud engagement": {
 "first_seen": "2026-10-16T17:55:54Z",
@@ -3421,59 +2981,19 @@
 },
 "role:m9solutions|senior salesforce developer": {
 "first_seen": "2026-11-28T08:47:11Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:magpiehealthanalytics|salesforce developer": {
 "first_seen": "2026-12-04T01:52:44Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:mandsconsulting|marketing cloud next technical architect": {
 "first_seen": "2026-10-24T05:17:21Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:mandsconsulting|software engineer i salesforce integration tier 2 security clearance": {
 "first_seen": "2026-11-03T07:33:20Z",
 "last_seen": "2026-11-19"
-},
-"role:marktinesolutionspvt|salesforce apex classic developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:marktinesolutionspvt|salesforce cloudcraze developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:marktinesolutionspvt|salesforce commerce cloud developer demandware": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:marktinesolutionspvt|salesforce developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:marktinesolutionspvt|salesforce devops architect": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:marktinesolutionspvt|salesforce lightning developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:marktinesolutionspvt|salesforce lwc developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:marktinesolutionspvt|salesforce vlocity developer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:marktinesolutionspvt|salesforce vlocity developer apex visual force": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:marktinesolutionspvt|senior salesforce vlocity developer visual force apex": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
 },
 "role:medicalguardian|salesforce marketing cloud developer": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -3487,25 +3007,17 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-11-10"
 },
-"role:mindpal|salesforce developer architect": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:mobigicprivate|salesforce ncino developer": {
-"first_seen": "2026-10-18T17:11:59Z",
-"last_seen": "2026-11-01"
-},
 "role:momsmeals|manager software engineering salesforce engineering": {
 "first_seen": "2026-10-28T19:29:36Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:mongodb|salesforce engineer 3 fedramp": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:mongodb|senior salesforce engineer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:monogramhealth|senior salesforce developer": {
 "first_seen": "2026-11-05T21:07:10Z",
@@ -3513,7 +3025,7 @@
 },
 "role:motionrecruitment|salesforce technical delivery solution delivery lead": {
 "first_seen": "2026-12-01T04:42:16Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:motionrecruitment|senior salesforce analyst developer": {
 "first_seen": "2026-10-12T00:38:49Z",
@@ -3525,35 +3037,35 @@
 },
 "role:motionrecruitment|senior salesforce developer illinois": {
 "first_seen": "2026-10-12T00:38:49Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:mozilla|staff application engineer salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:mro|associate salesforce administrator": {
 "first_seen": "2026-12-14T05:02:09Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:mycomputercareer|salesforce administrator remote": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:nagarro|associate principal engineer crm salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:nationalassociationofindependentschools|salesforce developer": {
 "first_seen": "2026-10-23T18:16:48Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:netimpactstrategies|technical architect appian and salesforce platforms": {
 "first_seen": "2026-10-23T05:41:51Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:neuraflash|forward deployed engineer ai and agentforce": {
 "first_seen": "2026-10-16T05:22:34Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:neuraflash|functional lead ai and agentforce delivery": {
 "first_seen": "2026-10-19T19:50:07Z",
@@ -3565,31 +3077,31 @@
 },
 "role:neuraflash|marketing cloud next solution architect": {
 "first_seen": "2026-10-16T17:55:54Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:neuraflash|salesforce agentforce architect technical architect": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:neuraflash|salesforce data architect revenue solutions": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:neuraflash|salesforce experience architect ai and agentforce solution architect": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:neuraflash|salesforce solution architect experience cloud": {
 "first_seen": "2026-10-22T18:28:24Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:neuraflash|salesforce solution architect field service": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:neuraflash|salesforce solution architect revenue cloud": {
 "first_seen": "2026-10-12T22:04:41Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:neuraflash|salesforce solution architect service cloud voice": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -3597,15 +3109,15 @@
 },
 "role:neuraflash|salesforce technical architect": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:neuraflash|salesforce technical architect data and ai": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:neuraflash|senior developer ai and agentforce": {
 "first_seen": "2026-10-22T05:44:01Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:neuraflash|senior developer mulesoft": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -3613,19 +3125,19 @@
 },
 "role:neuraflash|solution architect salesforce voice": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:newsrevenuehub|salesforce developer part time 100 remote contract": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:nextrowdigital|salesforce administrator": {
 "first_seen": "2026-10-14T18:28:14Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:niksoftsystems|salesforce developer": {
 "first_seen": "2026-12-07T09:23:22Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:northsouthconsultinggroup|mulesoft integration architect": {
 "first_seen": "2026-10-31T18:23:10Z",
@@ -3641,7 +3153,7 @@
 },
 "role:nttdata|principal ai and salesforce architect": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:nvidia|senior salesforce ai developer": {
 "first_seen": "2026-10-26T19:54:53Z",
@@ -3649,7 +3161,7 @@
 },
 "role:offprem|salesforce solution architect crm manager": {
 "first_seen": "2026-12-16T22:15:40Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:offprem|salesforce solution architect marketing cloud engagement and marketing cloud next": {
 "first_seen": "2026-10-31T06:34:33Z",
@@ -3661,35 +3173,27 @@
 },
 "role:omnidian|senior salesforce developer field service": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:orionglobalsolutions|salesforce senior solution architect": {
 "first_seen": "2026-11-05T21:07:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:osfdigital|solution architect": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"role:overturerede|b2b commerce cloud architect": {
-"first_seen": "2026-10-15T05:30:47Z",
-"last_seen": "2026-11-01"
-},
-"role:overturerede|mulesoft architect": {
-"first_seen": "2026-10-14T05:43:06Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:parkingmanagement|salesforce administrator": {
 "first_seen": "2026-11-15T07:35:16Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:patchmypc|senior salesforce admin cpq quote to cash": {
 "first_seen": "2026-12-05T22:00:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:pennstateuniversity|salesforce solution architect": {
 "first_seen": "2026-11-06T20:27:13Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:peraton|salesforce architect and tech development lead": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -3697,11 +3201,11 @@
 },
 "role:peraton|senior salesforce developer": {
 "first_seen": "2026-11-21T20:37:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:piercewashington|salesforce solution architect": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:pingwind|senior salesforce developer": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -3719,41 +3223,21 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-09"
 },
-"role:powerdatagroupconsulting|4 x senior salesforce developers": {
-"first_seen": "2026-10-30T06:46:39Z",
-"last_seen": "2026-11-01"
-},
 "role:powerhouseinstitute|mulesoft developer salesforce": {
 "first_seen": "2026-12-03T16:36:06Z",
 "last_seen": "2026-12-15"
 },
-"role:pradeepitconsultingservicespvt|lead dell boomi developer with sfdc expert 8 10years exp remote": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:pradeepitconsultingservicespvt|mulesoft lead": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:pradeepitconsultingservicespvt|salesforce developer + admin exp brillio remote 5 to 8 years": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:pradeepitconsultingservicespvt|salesforce solution architect commerce cloud b2c demandware": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
 "role:prisonfellowship|senior salesforce developer": {
 "first_seen": "2026-11-08T06:55:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:prisonfellowship|senior salesforce developer data cloud": {
 "first_seen": "2026-11-18T08:17:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:proarch|salesforce administrator": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:productivteam|fonteva salesforce solution lead": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -3761,7 +3245,7 @@
 },
 "role:properexpression|senior revops solutions architect hubspot + salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:prospectus|healthcare salesforce solutions architect health cloud life sciences req d": {
 "first_seen": "2026-10-19T19:50:07Z",
@@ -3769,7 +3253,7 @@
 },
 "role:purdueuniversity|salesforce administrator": {
 "first_seen": "2026-12-12T15:22:24Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:purdueuniversity|salesforce marketing cloud administrator": {
 "first_seen": "2026-10-28T19:29:36Z",
@@ -3821,31 +3305,19 @@
 },
 "role:rapinnotech|salesforce developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"role:rapinnotech|salesforce developer 3": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:rapinnotech|senior salesforce developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:ra|salesforce developer remote": {
 "first_seen": "2026-10-28T19:29:36Z",
-"last_seen": "2026-12-16"
-},
-"role:realreal|staff salesforce engineer": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:recruitytalent|senior salesforce developer": {
-"first_seen": "2026-10-12T06:51:41Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:regionsbank|salesforce enterprise architect": {
 "first_seen": "2026-12-11T16:06:56Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:republicservices|senior salesforce developer": {
 "first_seen": "2026-11-14T19:11:13Z",
@@ -3861,7 +3333,7 @@
 },
 "role:roberthalf|salesforce admin": {
 "first_seen": "2026-11-18T21:57:13Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:roberthalf|salesforce administrator": {
 "first_seen": "2026-10-28T06:35:32Z",
@@ -3877,7 +3349,7 @@
 },
 "role:roberthalf|salesforce developer": {
 "first_seen": "2026-12-12T07:08:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:roberthalf|salesforce engineering manager": {
 "first_seen": "2026-11-03T20:36:17Z",
@@ -3885,11 +3357,11 @@
 },
 "role:roberthalf|salesforce technical architect software engineer 4": {
 "first_seen": "2026-10-12T00:38:49Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:roberthalf|senior salesforce administrator": {
 "first_seen": "2026-10-16T17:55:54Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:roberthalf|senior salesforce developer": {
 "first_seen": "2026-11-05T21:07:10Z",
@@ -3901,11 +3373,11 @@
 },
 "role:rxcloud|salesforce developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:rxcloud|salesforce ui developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:safeguardglobal|salesforce service cloud administrator": {
 "first_seen": "2026-11-01T18:53:50Z",
@@ -3913,15 +3385,15 @@
 },
 "role:salesforce|consumption lead data foundation mulesoft + informatica": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:salesforce|forward deployed engineer fde agentforce orchestration": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:salesforce|lead data engineer salesforce health insights": {
 "first_seen": "2026-12-11T07:08:31Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:salesforce|lead software engineer ai workflow generation agentforce operations": {
 "first_seen": "2026-11-10T08:04:14Z",
@@ -3929,11 +3401,11 @@
 },
 "role:salesforce|mulesoft compliance engineer": {
 "first_seen": "2026-11-17T22:17:17Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:salesforce|mulesoft integration senior architect missionforce": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:salesforce|mulesoft technical architect public sector": {
 "first_seen": "2026-10-11T23:45:59Z",
@@ -3941,7 +3413,7 @@
 },
 "role:salesforce|partner technical architect agentforce": {
 "first_seen": "2026-10-11T23:45:59Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:salesforce|portfolio development senior manager salesforce ventures": {
 "first_seen": "2026-12-01T04:42:16Z",
@@ -3949,7 +3421,7 @@
 },
 "role:salesforce|principal backend software engineer agentforce operations": {
 "first_seen": "2026-12-08T03:33:29Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:salesforce|principal software engineer site reliability agentforce ops": {
 "first_seen": "2026-10-30T06:46:39Z",
@@ -3957,7 +3429,7 @@
 },
 "role:salesforce|salesforce implementation architect": {
 "first_seen": "2026-11-05T21:07:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:salesforce|senior ai engineer agentforce operations": {
 "first_seen": "2026-10-11T23:45:59Z",
@@ -3965,15 +3437,15 @@
 },
 "role:salesforce|senior data engineer salesforce data health insights": {
 "first_seen": "2026-12-11T07:08:31Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:salesforce|senior enterprise architect agentforce for operations": {
 "first_seen": "2026-10-23T05:41:51Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:salesforce|senior lead software engineer site reliability agentforce operations": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:salesforce|senior software engineer human agent interfaces agentforce": {
 "first_seen": "2026-11-09T23:25:39Z",
@@ -3993,7 +3465,7 @@
 },
 "role:salesforce|software engineering architect mulesoft platforms": {
 "first_seen": "2026-10-28T06:35:32Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:salesforce|software engineering member of technical staff identity access management mulesoft": {
 "first_seen": "2026-12-15T11:22:43Z",
@@ -4013,19 +3485,19 @@
 },
 "role:salesforce|success architect data cloud u s citizen": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:salesforce|success architect mulesoft u s citizen": {
 "first_seen": "2026-10-11T23:45:59Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:salesforce|systems engineer marketing cloud engagement": {
 "first_seen": "2026-11-05T21:07:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:salesloft|salesforce business systems administrator": {
 "first_seen": "2026-10-18T05:23:54Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:salesloft|senior salesforce business systems administrator": {
 "first_seen": "2026-10-17T16:58:44Z",
@@ -4033,11 +3505,11 @@
 },
 "role:saltboxmgmt|salesforce b2b commerce technical architect": {
 "first_seen": "2026-11-28T21:47:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:selahdigitalprivate|salesforce developer onshore": {
 "first_seen": "2026-12-13T14:09:25Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:servicenow|demo engineer cpq": {
 "first_seen": "2026-11-20T21:55:12Z",
@@ -4057,39 +3529,19 @@
 },
 "role:simplesoftwaresolutionsgroup|ai mulesoft developer with hands on integration expertise with salesforce engine": {
 "first_seen": "2026-11-26T23:04:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:singlestone|salesforce architect": {
 "first_seen": "2026-12-02T12:33:09Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:slate|salesforce development engineer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:sodaliand|senior associate senior salesforce developer": {
 "first_seen": "2026-11-14T07:24:14Z",
-"last_seen": "2026-12-16"
-},
-"role:softgic|senior salesforce administrator junior developer 1705": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:solu|salesforce developer core + admin": {
-"first_seen": "2026-10-18T17:11:59Z",
-"last_seen": "2026-11-01"
-},
-"role:solu|salesforce order management system developer": {
-"first_seen": "2026-10-19T05:37:49Z",
-"last_seen": "2026-11-01"
-},
-"role:solu|senior salesforce developer b2c": {
-"first_seen": "2026-10-18T17:11:59Z",
-"last_seen": "2026-11-01"
-},
-"role:solu|ssr salesforce developer b2c": {
-"first_seen": "2026-10-18T17:11:59Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:southernnewhampshireuniversity|salesforce administrator": {
 "first_seen": "2026-11-26T23:04:10Z",
@@ -4101,11 +3553,7 @@
 },
 "role:steampunk|mid level salesforce application developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
-},
-"role:steampunk|mulesoft integration architect": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:steampunk|salesforce technical lead senior developer": {
 "first_seen": "2026-10-12T06:51:41Z",
@@ -4113,15 +3561,15 @@
 },
 "role:steampunk|senior mulesoft developer": {
 "first_seen": "2026-11-05T07:46:34Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:steampunk|senior salesforce application developer": {
 "first_seen": "2026-11-20T21:55:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:steampunk|senior salesforce marketing cloud developer": {
 "first_seen": "2026-11-02T07:16:35Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:storyblok|salesforce lead": {
 "first_seen": "2026-10-23T18:16:48Z",
@@ -4131,13 +3579,9 @@
 "first_seen": "2026-11-09T07:36:10Z",
 "last_seen": "2026-11-11"
 },
-"role:talentcross|salesforce developer and administrator": {
-"first_seen": "2026-10-13T01:55:13Z",
-"last_seen": "2026-11-01"
-},
 "role:tcpsoftware|senior salesforce administrator": {
 "first_seen": "2026-11-01T07:07:24Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:technatomy|salesforce architect": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -4161,19 +3605,19 @@
 },
 "role:teksystems|salesforce field services engineer": {
 "first_seen": "2026-11-17T22:17:17Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:teksystems|salesforce technical architect": {
 "first_seen": "2026-12-09T00:43:35Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:teksystems|senior salesforce developer": {
 "first_seen": "2026-10-12T00:38:49Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:tierpoint|salesforce platform lead": {
 "first_seen": "2026-11-08T18:47:50Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:toptal|salesforce developer for org ownership and ongoing platform development": {
 "first_seen": "2026-10-20T18:32:13Z",
@@ -4185,27 +3629,11 @@
 },
 "role:traderinteractive|salesforce administrator": {
 "first_seen": "2026-10-28T19:29:36Z",
-"last_seen": "2026-12-16"
-},
-"role:trbitix|salesforce b2b commerce architect": {
-"first_seen": "2026-10-14T05:43:06Z",
-"last_seen": "2026-11-01"
-},
-"role:trbitix|salesforce b2b commerce front end developer": {
-"first_seen": "2026-10-14T05:43:06Z",
-"last_seen": "2026-11-01"
-},
-"role:trbitix|salesforce developer": {
-"first_seen": "2026-10-14T05:43:06Z",
-"last_seen": "2026-11-01"
-},
-"role:trbitix|salesforce zuora cpq developer": {
-"first_seen": "2026-10-13T20:13:59Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:trilogyfederal|salesforce developer": {
 "first_seen": "2026-12-05T22:00:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:trilogyfederal|senior salesforce developer": {
 "first_seen": "2026-10-23T18:16:48Z",
@@ -4217,23 +3645,23 @@
 },
 "role:tripointsolutions|salesforce application developer": {
 "first_seen": "2026-11-07T18:34:14Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:tripointsolutions|salesforce data architect": {
 "first_seen": "2026-11-20T21:55:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:tripointsolutions|salesforce database developer": {
 "first_seen": "2026-11-21T08:04:18Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:tripointsolutions|salesforce education cloud software developer 2": {
 "first_seen": "2026-11-20T21:55:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:tripointsolutions|salesforce education cloud solutions architect": {
 "first_seen": "2026-11-20T21:55:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:tripointsolutions|salesforce experience cloud web developer": {
 "first_seen": "2026-11-20T21:55:12Z",
@@ -4241,19 +3669,19 @@
 },
 "role:tripointsolutions|salesforce security and technical architect": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:tripointsolutions|salesforce software developer 2": {
 "first_seen": "2026-11-21T08:04:18Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:tripointsolutions|salesforce software developer i": {
 "first_seen": "2026-11-21T08:04:18Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:tripointsolutions|senior salesforce software developer": {
 "first_seen": "2026-11-21T08:04:18Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:truezero|salesforce admin developer r 00228": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -4267,25 +3695,9 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-03"
 },
-"role:valcetalentsolutions|salesforce admin": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
 "role:veeamsoftware|software development engineer 3 mulesoft": {
 "first_seen": "2026-10-25T05:37:43Z",
-"last_seen": "2026-12-16"
-},
-"role:velaio|salesforce administrator bilingual spanish english": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:velaio|salesforce developer bilingual spanish english": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
-},
-"role:velaio|salesforce developer lead tech lead bilingual spanish english": {
-"first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-11-01"
+"last_seen": "2026-12-17"
 },
 "role:versapay|salesforce developer": {
 "first_seen": "2026-10-15T18:10:10Z",
@@ -4305,19 +3717,19 @@
 },
 "role:vibrantemotionalhealth|salesforce architect": {
 "first_seen": "2026-11-26T23:04:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:vibrantemotionalhealth|senior administrator salesforce": {
 "first_seen": "2026-12-08T03:33:29Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:vistex|salesforce architect": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:vivsoft|salesforce developer": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:voltus|senior salesforce administrator": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -4333,15 +3745,15 @@
 },
 "role:whiteboardriskandinsurancesolutions|salesforce and ai automation lead": {
 "first_seen": "2026-10-12T00:38:49Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:wildlifeconservationnetwork|senior salesforce administrator": {
 "first_seen": "2026-11-26T23:04:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:wintrustfinancial|senior salesforce engineer": {
 "first_seen": "2026-11-11T07:36:24Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:workday|principal forward deployed engineer data cloud": {
 "first_seen": "2026-12-13T14:09:25Z",
@@ -4371,13 +3783,9 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-11-09"
 },
-"role:xnrsolutions|salesforce experience architect ai and agentforce solution architect": {
-"first_seen": "2026-10-20T18:32:13Z",
-"last_seen": "2026-11-01"
-},
 "role:xperteez|salesforce hubspot administrator revenue systems saas": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:yogaalliance|salesforce developer": {
 "first_seen": "2026-11-05T21:07:10Z",
@@ -4389,7 +3797,7 @@
 },
 "role:zaelab|digital consulting architect cpq": {
 "first_seen": "2026-11-01T18:53:50Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "role:zscaler|software development engineer salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -4397,7 +3805,7 @@
 },
 "smartrecruiters:experian:744000158592724": {
 "first_seen": "2026-10-29T19:31:54Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "smartrecruiters:servicenow:744000162755410": {
 "first_seen": "2026-11-20T21:55:12Z",
@@ -4557,11 +3965,11 @@
 },
 "workday:capitalone:/job/Richmond-VA/Integration-Engineer-4_R1004224-1": {
 "first_seen": "2026-11-10T20:51:14Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "workday:capitalone:/job/Riverwoods-IL/Salesforce-Engineer-4--Partner-Experience-Technology--Global-Payment-Network-_R1007197-1": {
 "first_seen": "2026-12-12T07:08:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "workday:citi:/job/Irving-Texas-United-States/Salesforce-Technical-Lead_261000164": {
 "first_seen": "2026-10-15T18:10:10Z",
@@ -4617,7 +4025,7 @@
 },
 "workday:humana:/job/Louisville-KY/Software-Engineer--Salesforce_R-438497-1": {
 "first_seen": "2026-11-25T23:11:14Z",
-"last_seen": "2026-12-06"
+"last_seen": "2026-12-17"
 },
 "workday:nvidia:/job/US-CA-Santa-Clara/Senior-Salesforce-AI-Developer_JR2028706": {
 "first_seen": "2026-10-26T19:54:53Z",
@@ -4629,11 +4037,11 @@
 },
 "workday:salesforce:/job/California---San-Francisco/Consumption-Lead--Mulesoft_JR282637": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "workday:salesforce:/job/California---San-Francisco/Lead-Data-Engineer---Salesforce-Health-Insights_JR368706": {
 "first_seen": "2026-12-11T07:08:31Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "workday:salesforce:/job/California---San-Francisco/Lead-Software-Engineer--AI-Workflow-Generation--Agentforce-Operations-_JR366764": {
 "first_seen": "2026-11-10T08:04:14Z",
@@ -4645,11 +4053,11 @@
 },
 "workday:salesforce:/job/California---San-Francisco/Principal-Backend-Software-Engineer--Agentforce-Operations_JR370457": {
 "first_seen": "2026-12-08T03:33:29Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "workday:salesforce:/job/California---San-Francisco/Salesforce-Implementation-Architect_JR364948-1": {
 "first_seen": "2026-11-05T21:07:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "workday:salesforce:/job/California---San-Francisco/Senior-AI-Engineer--Agentforce-Operations_JR360144": {
 "first_seen": "2026-10-11T23:45:59Z",
@@ -4657,11 +4065,11 @@
 },
 "workday:salesforce:/job/California---San-Francisco/Senior-Data-Engineer--Salesforce-Data-Health-Insights_JR370149": {
 "first_seen": "2026-12-11T07:08:31Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "workday:salesforce:/job/California---San-Francisco/Senior-Lead-Principal-Software-Engineer--Agentforce-for-Supply-Chain_JR340462": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "workday:salesforce:/job/California---San-Francisco/Senior-Software-Engineer--Human-Agent-Interfaces--Agentforce-_JR367261": {
 "first_seen": "2026-11-09T23:25:39Z",
@@ -4677,11 +4085,11 @@
 },
 "workday:salesforce:/job/California---San-Francisco/Software-Engineering-Architect--Mulesoft-Platforms_JR365127": {
 "first_seen": "2026-10-28T06:35:32Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "workday:salesforce:/job/California---San-Francisco/Systems-Engineer--Marketing-Cloud-Engagement_JR370562-1": {
 "first_seen": "2026-12-08T03:33:29Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "workday:salesforce:/job/Georgia---Atlanta-Metro---Remote/Senior-Solution-Architect---Agentforce-Contact-Center_JR361888": {
 "first_seen": "2026-10-11T23:45:59Z",
@@ -4689,7 +4097,7 @@
 },
 "workday:salesforce:/job/Georgia---Atlanta/Forward-Deployed-Engineer--FDE----Agentforce-Orchestration_JR357427": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "workday:salesforce:/job/Georgia---Remote/Senior-Solution-Architect---Agentforce-Contact-Center_JR361888": {
 "first_seen": "2026-11-10T20:51:14Z",
@@ -4705,11 +4113,11 @@
 },
 "workday:salesforce:/job/Illinois---Chicago/Partner-Technical-Architect---Agentforce_JR343933": {
 "first_seen": "2026-10-11T23:45:59Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "workday:salesforce:/job/Illinois---Chicago/Sr-Enterprise-Architect---Agentforce-for-Operations_JR365437": {
 "first_seen": "2026-10-23T05:41:51Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "workday:salesforce:/job/Illinois---Chicago/Systems-Engineer--Marketing-Cloud-Engagement_JR362608": {
 "first_seen": "2026-11-05T21:07:10Z",
@@ -4717,11 +4125,11 @@
 },
 "workday:salesforce:/job/Indiana---Indianapolis/MuleSoft-Success-Architect_JR329338": {
 "first_seen": "2026-10-11T23:45:59Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "workday:salesforce:/job/New-York---New-York/Data360-Success-Architect_JR356148": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "workday:salesforce:/job/Virginia---Mclean/MuleSoft-Technical-Architect---Public-Sector_JR362274": {
 "first_seen": "2026-10-11T23:45:59Z",
@@ -4729,11 +4137,11 @@
 },
 "workday:salesforce:/job/Virginia---Washington-DC-Metro---Remote/Mulesoft-Integration-Senior-Architect--Missionforce_JR362490": {
 "first_seen": "2026-10-11T22:45:08Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "workday:salesforce:/job/Washington---Bellevue/MuleSoft-Compliance-Engineer_JR368538-1": {
 "first_seen": "2026-11-17T22:17:17Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "workday:salesforce:/job/Washington---Bellevue/Software-Engineering---MTS--Identity-Access-Management--Mulesoft-_JR371481-1": {
 "first_seen": "2026-12-15T11:22:43Z",
@@ -4761,7 +4169,7 @@
 },
 "xmlfeed:careers.cognizant.com:00070726291": {
 "first_seen": "2026-12-15T11:22:43Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "xmlfeed:careers.cognizant.com:00070800451": {
 "first_seen": "2026-10-12T00:38:49Z",
@@ -4781,11 +4189,11 @@
 },
 "xmlfeed:careers.cognizant.com:00070962901": {
 "first_seen": "2026-10-12T22:04:41Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "xmlfeed:careers.cognizant.com:00070993731": {
 "first_seen": "2026-10-21T18:35:34Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "xmlfeed:careers.cognizant.com:00071069461": {
 "first_seen": "2026-11-03T07:33:20Z",
@@ -4793,7 +4201,7 @@
 },
 "xmlfeed:careers.cognizant.com:00071223691": {
 "first_seen": "2026-11-04T20:46:03Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "xmlfeed:careers.cognizant.com:00071224111": {
 "first_seen": "2026-11-15T07:35:16Z",
@@ -4821,7 +4229,7 @@
 },
 "xmlfeed:careers.cognizant.com:00071371701": {
 "first_seen": "2026-11-17T08:54:14Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "xmlfeed:careers.cognizant.com:00071396841": {
 "first_seen": "2026-11-17T22:17:17Z",
@@ -4837,6 +4245,6 @@
 },
 "xmlfeed:careers.cognizant.com:00071518741": {
 "first_seen": "2026-12-01T17:00:29Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 }
 }
