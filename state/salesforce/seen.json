@@ -111,6 +111,14 @@
 "first_seen": "2026-10-22T05:44:01Z",
 "last_seen": "2026-12-18"
 },
+"greenhouse:neuraflash:6301351004": {
+"first_seen": "2026-12-18T18:49:09Z",
+"last_seen": "2026-12-18"
+},
+"greenhouse:neuraflash:6301368004": {
+"first_seen": "2026-12-18T18:49:09Z",
+"last_seen": "2026-12-18"
+},
 "greenhouse:purestorage:8178805": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-09"
@@ -655,6 +663,10 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-09"
 },
+"himalayas:https://himalayas.app/companies/first-due/jobs/senior-manager-salesforce-administration": {
+"first_seen": "2026-12-18T18:49:09Z",
+"last_seen": "2026-12-18"
+},
 "himalayas:https://himalayas.app/companies/flosum/jobs/salesforce-engineering-manager-us": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-18"
@@ -1057,6 +1069,10 @@
 },
 "himalayas:https://himalayas.app/companies/national-association-of-independent-schools/jobs/salesforce-developer": {
 "first_seen": "2026-10-23T18:16:48Z",
+"last_seen": "2026-12-18"
+},
+"himalayas:https://himalayas.app/companies/nava/jobs/salesforce-admin": {
+"first_seen": "2026-12-18T18:49:09Z",
 "last_seen": "2026-12-18"
 },
 "himalayas:https://himalayas.app/companies/netimpact-strategies/jobs/technical-architect-appian-salesforce-platforms": {
@@ -2519,6 +2535,10 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-09"
 },
+"role:firstdue|senior manager salesforce administration": {
+"first_seen": "2026-12-18T18:49:09Z",
+"last_seen": "2026-12-18"
+},
 "role:flosum|salesforce engineering manager": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-18"
@@ -3061,6 +3081,10 @@
 },
 "role:nationalassociationofindependentschools|salesforce developer": {
 "first_seen": "2026-10-23T18:16:48Z",
+"last_seen": "2026-12-18"
+},
+"role:nava|salesforce admin": {
+"first_seen": "2026-12-18T18:49:09Z",
 "last_seen": "2026-12-18"
 },
 "role:netimpactstrategies|technical architect appian and salesforce platforms": {
