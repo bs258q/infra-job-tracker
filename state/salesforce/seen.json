@@ -383,6 +383,10 @@
 "first_seen": "2026-11-02T22:44:32Z",
 "last_seen": "2026-12-19"
 },
+"himalayas:https://himalayas.app/companies/carlisle-companies-incorporated/jobs/lead-salesforce-developer-cwt": {
+"first_seen": "2026-12-19T18:16:59Z",
+"last_seen": "2026-12-19"
+},
 "himalayas:https://himalayas.app/companies/catalyst-mobility/jobs/contract-salesforce-developer-admin": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-11-20"
@@ -1557,7 +1561,7 @@
 },
 "oracle:jpmc.fa.oraclecloud.com:210784269": {
 "first_seen": "2026-10-11T23:45:59Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-19"
 },
 "oracle:jpmc.fa.oraclecloud.com:210803861": {
 "first_seen": "2026-11-14T07:24:14Z",
@@ -1565,23 +1569,23 @@
 },
 "oracle:jpmc.fa.oraclecloud.com:210803879": {
 "first_seen": "2026-10-30T19:10:09Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-19"
 },
 "oracle:jpmc.fa.oraclecloud.com:210806005": {
 "first_seen": "2026-11-20T07:58:41Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-19"
 },
 "oracle:jpmc.fa.oraclecloud.com:210808080": {
 "first_seen": "2026-12-12T07:08:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-19"
 },
 "oracle:jpmc.fa.oraclecloud.com:210810857": {
 "first_seen": "2026-11-20T21:55:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-19"
 },
 "oracle:jpmc.fa.oraclecloud.com:210814995": {
 "first_seen": "2026-12-10T05:06:03Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-19"
 },
 "phenom:careers.teksystems.com:JP-006362860": {
 "first_seen": "2026-10-20T05:40:41Z",
@@ -2113,6 +2117,10 @@
 },
 "role:cardinalhealth|senior engineer salesforce technical lead": {
 "first_seen": "2026-11-02T22:44:32Z",
+"last_seen": "2026-12-19"
+},
+"role:carlislecompaniesincorporated|lead salesforce developer cwt": {
+"first_seen": "2026-12-19T18:16:59Z",
 "last_seen": "2026-12-19"
 },
 "role:catalystmobility|contract salesforce developer admin": {
@@ -2697,11 +2705,11 @@
 },
 "role:jpmorganchase|salesforce administrator chase media solutions": {
 "first_seen": "2026-11-20T21:55:12Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-19"
 },
 "role:jpmorganchase|salesforce crm software engineer 3": {
 "first_seen": "2026-10-11T23:45:59Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-19"
 },
 "role:jpmorganchase|salesforce crma tableau senior lead software engineer": {
 "first_seen": "2026-10-11T23:45:59Z",
@@ -2709,15 +2717,15 @@
 },
 "role:jpmorganchase|salesforce marketing cloud email build lead": {
 "first_seen": "2026-12-10T05:06:03Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-19"
 },
 "role:jpmorganchase|salesforce software engineer 2": {
 "first_seen": "2026-12-12T07:08:10Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-19"
 },
 "role:jpmorganchase|software engineer 3 salesforce": {
 "first_seen": "2026-11-20T07:58:41Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-19"
 },
 "role:jpmorganchase|software engineer 3 salesforce business banking": {
 "first_seen": "2026-10-30T19:10:09Z",
@@ -2725,7 +2733,7 @@
 },
 "role:jpmorganchase|software engineer 3 salesforce developer sfdc business banking": {
 "first_seen": "2026-10-30T19:10:09Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-19"
 },
 "role:jst|cloud developer apex lwc": {
 "first_seen": "2026-12-07T09:23:22Z",
