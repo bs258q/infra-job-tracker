@@ -6013,7 +6013,7 @@
 },
 "himalayas:https://himalayas.app/companies/caci-international-inc/jobs/senior-systems-administrator-cloud-infrastructure": {
 "first_seen": "2026-12-13T05:35:58Z",
-"last_seen": "2026-12-15"
+"last_seen": "2026-12-20"
 },
 "himalayas:https://himalayas.app/companies/caci-international-inc/jobs/training-systems-administrator": {
 "first_seen": "2026-11-25T23:07:06Z",
@@ -7002,6 +7002,10 @@
 "himalayas:https://himalayas.app/companies/ford/jobs/software-engineer-distributed-systems-networking": {
 "first_seen": "2026-11-05T21:03:30Z",
 "last_seen": "2026-11-16"
+},
+"himalayas:https://himalayas.app/companies/ford/jobs/software-engineer-distributed-systems-networking-3684512545": {
+"first_seen": "2026-12-20T18:15:42Z",
+"last_seen": "2026-12-20"
 },
 "himalayas:https://himalayas.app/companies/foundation-finance-company-careers/jobs/senior-site-reliability-engineer": {
 "first_seen": "2026-11-14T19:07:00Z",
@@ -8583,6 +8587,10 @@
 "first_seen": "2026-11-08T06:53:11Z",
 "last_seen": "2026-11-20"
 },
+"himalayas:https://himalayas.app/companies/owens-corning/jobs/sr-infrastructure-engineer-distributed-hosting-toledo-oh-us-43659-0001": {
+"first_seen": "2026-12-20T18:15:42Z",
+"last_seen": "2026-12-20"
+},
 "himalayas:https://himalayas.app/companies/pado-ai-orchestration-inc/jobs/gpu-ai-infrastructure-reserved-deal-desk-broker": {
 "first_seen": "2026-10-18T17:09:47Z",
 "last_seen": "2026-12-19"
@@ -8909,6 +8917,10 @@
 },
 "himalayas:https://himalayas.app/companies/prointegrate/jobs/member-of-technical-staff-model-training-infra-platform": {
 "first_seen": "2026-12-20T05:52:41Z",
+"last_seen": "2026-12-20"
+},
+"himalayas:https://himalayas.app/companies/prointegrate/jobs/member-of-technical-staff-model-training-post-training-research": {
+"first_seen": "2026-12-20T18:15:42Z",
 "last_seen": "2026-12-20"
 },
 "himalayas:https://himalayas.app/companies/project-management-institute-inc/jobs/infrastructure-engineer-iii": {
@@ -9891,6 +9903,10 @@
 "first_seen": "2026-11-05T07:39:54Z",
 "last_seen": "2026-11-08"
 },
+"himalayas:https://himalayas.app/companies/upstart/jobs/infrastructure-security-engineer": {
+"first_seen": "2026-12-20T18:15:42Z",
+"last_seen": "2026-12-20"
+},
 "himalayas:https://himalayas.app/companies/upstart/jobs/senior-infrastructure-engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-20"
@@ -9933,6 +9949,10 @@
 },
 "himalayas:https://himalayas.app/companies/vailexa-technology-llc/jobs/netbrain-platform-engineer": {
 "first_seen": "2026-12-16T22:10:00Z",
+"last_seen": "2026-12-20"
+},
+"himalayas:https://himalayas.app/companies/vailexa-technology-llc/jobs/platform-engineer-cloud-emphasis": {
+"first_seen": "2026-12-20T18:15:42Z",
 "last_seen": "2026-12-20"
 },
 "himalayas:https://himalayas.app/companies/vailexa-technology-llc/jobs/sr-hpc-deployment-and-cable-validation-engineer": {
@@ -10745,6 +10765,10 @@
 },
 "jobicy:169628": {
 "first_seen": "2026-12-17T18:56:41Z",
+"last_seen": "2026-12-20"
+},
+"jobicy:170118": {
+"first_seen": "2026-12-20T18:15:42Z",
 "last_seen": "2026-12-20"
 },
 "lever:zoox:17553007-7510-462d-b51f-be00606f7265": {
@@ -13825,7 +13849,7 @@
 },
 "role:caciinternational|senior systems administrator cloud infrastructure": {
 "first_seen": "2026-12-13T05:35:58Z",
-"last_seen": "2026-12-15"
+"last_seen": "2026-12-20"
 },
 "role:caciinternational|training systems administrator": {
 "first_seen": "2026-11-25T23:07:06Z",
@@ -15809,7 +15833,7 @@
 },
 "role:equinix|staff software engineer ai infrastructure": {
 "first_seen": "2026-10-29T19:29:47Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-20"
 },
 "role:erpsuites|data center infrastructure architect": {
 "first_seen": "2026-10-13T20:11:39Z",
@@ -16321,7 +16345,7 @@
 },
 "role:ford|software engineer distributed systems and networking": {
 "first_seen": "2026-11-05T21:03:30Z",
-"last_seen": "2026-11-16"
+"last_seen": "2026-12-20"
 },
 "role:foundationfinancecareers|senior site reliability engineer": {
 "first_seen": "2026-11-14T19:07:00Z",
@@ -16953,6 +16977,10 @@
 },
 "role:honor|staff platform engineer infrastructure + devops": {
 "first_seen": "2026-11-12T08:01:44Z",
+"last_seen": "2026-12-20"
+},
+"role:hopper|forward deployed engineer ai trust and reliability": {
+"first_seen": "2026-12-20T18:15:42Z",
 "last_seen": "2026-12-20"
 },
 "role:hpe|c++ compiler developer": {
@@ -20651,6 +20679,10 @@
 "first_seen": "2026-12-04T01:46:48Z",
 "last_seen": "2026-12-20"
 },
+"role:owenscorning|senior infrastructure engineer distributed hosting": {
+"first_seen": "2026-12-20T18:15:42Z",
+"last_seen": "2026-12-20"
+},
 "role:padoorchestration|gpu and ai infrastructure reserved deal desk broker": {
 "first_seen": "2026-10-18T17:09:47Z",
 "last_seen": "2026-12-19"
@@ -21197,6 +21229,10 @@
 },
 "role:prointegrate|member of technical staff model training infrastructure and platform": {
 "first_seen": "2026-12-20T05:52:41Z",
+"last_seen": "2026-12-20"
+},
+"role:prointegrate|member of technical staff model training post training research": {
+"first_seen": "2026-12-20T18:15:42Z",
 "last_seen": "2026-12-20"
 },
 "role:projectmanagementinstitute|infrastructure engineer 3": {
@@ -23659,6 +23695,10 @@
 "first_seen": "2026-10-20T18:29:04Z",
 "last_seen": "2026-11-18"
 },
+"role:upstart|infrastructure security engineer": {
+"first_seen": "2026-12-20T18:15:42Z",
+"last_seen": "2026-12-20"
+},
 "role:upstart|senior data platform engineer": {
 "first_seen": "2026-12-01T16:56:42Z",
 "last_seen": "2026-12-20"
@@ -23713,6 +23753,10 @@
 },
 "role:vailexa|netbrain platform engineer": {
 "first_seen": "2026-12-16T22:10:00Z",
+"last_seen": "2026-12-20"
+},
+"role:vailexa|platform engineer cloud emphasis": {
+"first_seen": "2026-12-20T18:15:42Z",
 "last_seen": "2026-12-20"
 },
 "role:vailexa|senior hpc deployment and cable validation engineer": {
@@ -25233,7 +25277,7 @@
 },
 "workday:equinix:/job/Redwood-City/Staff-Software-Engineer--AI-Infrastructure_JR-164105": {
 "first_seen": "2026-10-29T19:29:47Z",
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-20"
 },
 "workday:expedia:/job/Washington---Seattle-Campus/Senior-Software-Development-Engineer---ML-Platform_R-110741-1": {
 "first_seen": "2026-10-19T19:46:42Z",

@@ -863,6 +863,10 @@
 "first_seen": "2026-10-21T18:35:34Z",
 "last_seen": "2026-12-20"
 },
+"himalayas:https://himalayas.app/companies/lawelawedefense/jobs/salesforce-administrator": {
+"first_seen": "2026-12-20T18:20:41Z",
+"last_seen": "2026-12-20"
+},
 "himalayas:https://himalayas.app/companies/lawelawedefense/jobs/senior-salesforce-administrator": {
 "first_seen": "2026-11-18T08:17:12Z",
 "last_seen": "2026-12-20"
@@ -1277,6 +1281,10 @@
 },
 "himalayas:https://himalayas.app/companies/trilogy-federal/jobs/salesforce-developer": {
 "first_seen": "2026-12-05T22:00:10Z",
+"last_seen": "2026-12-20"
+},
+"himalayas:https://himalayas.app/companies/trilogy-federal/jobs/salesforce-developer-1099-contractor": {
+"first_seen": "2026-12-20T18:20:41Z",
 "last_seen": "2026-12-20"
 },
 "himalayas:https://himalayas.app/companies/trilogy-federal/jobs/senior-salesforce-developer": {
@@ -2777,6 +2785,10 @@
 },
 "role:koniaggovernmentservices|senior salesforce platform engineer": {
 "first_seen": "2026-10-21T18:35:34Z",
+"last_seen": "2026-12-20"
+},
+"role:lawelawedefense|salesforce administrator": {
+"first_seen": "2026-12-20T18:20:41Z",
 "last_seen": "2026-12-20"
 },
 "role:lawelawedefense|senior salesforce administrator": {
