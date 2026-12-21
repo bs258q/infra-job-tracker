@@ -439,6 +439,10 @@
 "first_seen": "2026-12-18T06:07:00Z",
 "last_seen": "2026-12-21"
 },
+"amazon:10632927": {
+"first_seen": "2026-12-21T22:02:05Z",
+"last_seen": "2026-12-21"
+},
 "amazon:10633456": {
 "first_seen": "2026-12-18T18:44:48Z",
 "last_seen": "2026-12-21"
@@ -549,6 +553,10 @@
 },
 "ashby:baseten:3911c239-deab-42e3-b435-eb983ffa11b4": {
 "first_seen": "2026-12-04T21:59:45Z",
+"last_seen": "2026-12-21"
+},
+"ashby:baseten:3a416e0e-0ff8-428a-bbac-9b35bdd4c0d2": {
+"first_seen": "2026-12-21T22:02:05Z",
 "last_seen": "2026-12-21"
 },
 "ashby:baseten:3e925ab1-2089-4a79-989e-50479b546eda": {
@@ -3567,6 +3575,10 @@
 "first_seen": "2026-12-02T12:26:50Z",
 "last_seen": "2026-12-02"
 },
+"greenhouse:elastic:8486320": {
+"first_seen": "2026-12-21T22:02:05Z",
+"last_seen": "2026-12-21"
+},
 "greenhouse:figma:5551686004": {
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-21"
@@ -4819,6 +4831,10 @@
 "first_seen": "2026-12-10T05:00:50Z",
 "last_seen": "2026-12-21"
 },
+"greenhouse:waymo:8501906": {
+"first_seen": "2026-12-21T22:02:05Z",
+"last_seen": "2026-12-21"
+},
 "greenhouse:wizinc:4711762006": {
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-21"
@@ -5589,7 +5605,7 @@
 },
 "himalayas:https://himalayas.app/companies/backblaze/jobs/senior-software-engineer-data-infrastructure": {
 "first_seen": "2026-10-22T05:40:45Z",
-"last_seen": "2026-12-20"
+"last_seen": "2026-12-21"
 },
 "himalayas:https://himalayas.app/companies/backblaze/jobs/sr-observability-systems-engineer": {
 "first_seen": "2026-10-17T16:56:14Z",
@@ -6241,7 +6257,7 @@
 },
 "himalayas:https://himalayas.app/companies/clinician-nexus/jobs/data-platform-engineer-4964229670": {
 "first_seen": "2026-11-07T18:32:28Z",
-"last_seen": "2026-12-20"
+"last_seen": "2026-12-21"
 },
 "himalayas:https://himalayas.app/companies/clover-health/jobs/senior-site-reliability-engineer-3743088350": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -6493,7 +6509,7 @@
 },
 "himalayas:https://himalayas.app/companies/decisionpoint-corporation/jobs/it-technical-training-lead-senior": {
 "first_seen": "2026-10-22T05:40:45Z",
-"last_seen": "2026-12-20"
+"last_seen": "2026-12-21"
 },
 "himalayas:https://himalayas.app/companies/defconai/jobs/defcon-senior-data-platform-engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -6657,7 +6673,7 @@
 },
 "himalayas:https://himalayas.app/companies/egen-ai/jobs/ml-platform-engineer-distributed-training": {
 "first_seen": "2026-10-22T05:40:45Z",
-"last_seen": "2026-12-20"
+"last_seen": "2026-12-21"
 },
 "himalayas:https://himalayas.app/companies/ehealth-inc/jobs/sr-staff-platform-engineer-7917235949": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -6909,7 +6925,7 @@
 },
 "himalayas:https://himalayas.app/companies/flourish-and-thrive-labs-llc/jobs/platform-engineer": {
 "first_seen": "2026-10-22T05:40:45Z",
-"last_seen": "2026-12-20"
+"last_seen": "2026-12-21"
 },
 "himalayas:https://himalayas.app/companies/fluxx/jobs/senior-infrastructure-engineer": {
 "first_seen": "2026-10-25T17:31:08Z",
@@ -7599,6 +7615,10 @@
 "first_seen": "2026-10-14T05:41:11Z",
 "last_seen": "2026-12-11"
 },
+"himalayas:https://himalayas.app/companies/jpmorgan-chase-co/jobs/remote-access-lead-infrastructure-engineer-3278575340": {
+"first_seen": "2026-12-21T22:02:05Z",
+"last_seen": "2026-12-21"
+},
 "himalayas:https://himalayas.app/companies/jpmorgan-chase-co/jobs/senior-lead-software-engineer-cloud-platform": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-21"
@@ -7965,7 +7985,7 @@
 },
 "himalayas:https://himalayas.app/companies/mantech/jobs/additive-manufacturing-fleet-liaison": {
 "first_seen": "2026-12-18T18:44:48Z",
-"last_seen": "2026-12-20"
+"last_seen": "2026-12-21"
 },
 "himalayas:https://himalayas.app/companies/mantech/jobs/network-infrastructure-engineer": {
 "first_seen": "2026-12-13T05:35:58Z",
@@ -8189,6 +8209,10 @@
 },
 "himalayas:https://himalayas.app/companies/miratech/jobs/site-reliability-engineer-4380013016": {
 "first_seen": "2026-12-13T14:04:24Z",
+"last_seen": "2026-12-21"
+},
+"himalayas:https://himalayas.app/companies/miratech/jobs/site-reliability-engineer-aws-observability": {
+"first_seen": "2026-12-21T22:02:05Z",
 "last_seen": "2026-12-21"
 },
 "himalayas:https://himalayas.app/companies/mirion-technologies/jobs/sr-data-engineer-data-platform": {
@@ -9245,7 +9269,7 @@
 },
 "himalayas:https://himalayas.app/companies/sedgwick/jobs/ai-platform-administrator": {
 "first_seen": "2026-10-22T05:40:45Z",
-"last_seen": "2026-12-20"
+"last_seen": "2026-12-21"
 },
 "himalayas:https://himalayas.app/companies/seeq/jobs/senior-frontend-infrastructure-engineer-7736775245": {
 "first_seen": "2026-10-24T17:18:23Z",
@@ -9953,7 +9977,7 @@
 },
 "himalayas:https://himalayas.app/companies/vets2pm/jobs/dod-skillbridge-rapidascent-cybersecurity-job-readiness-training": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-20"
+"last_seen": "2026-12-21"
 },
 "himalayas:https://himalayas.app/companies/vets2pm/jobs/rapidascent-cybersecurity-job-readiness-training": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -10673,6 +10697,10 @@
 },
 "jobicy:170118": {
 "first_seen": "2026-12-20T18:15:42Z",
+"last_seen": "2026-12-21"
+},
+"jobicy:170222": {
+"first_seen": "2026-12-21T22:02:05Z",
 "last_seen": "2026-12-21"
 },
 "lever:zoox:17553007-7510-462d-b51f-be00606f7265": {
@@ -11855,6 +11883,10 @@
 "first_seen": "2026-12-15T20:00:58Z",
 "last_seen": "2026-12-21"
 },
+"oracle:eeho.fa.us2.oraclecloud.com:354317": {
+"first_seen": "2026-12-21T22:02:05Z",
+"last_seen": "2026-12-21"
+},
 "oracle:eeho.fa.us2.oraclecloud.com:354525": {
 "first_seen": "2026-12-17T18:56:41Z",
 "last_seen": "2026-12-21"
@@ -12205,6 +12237,10 @@
 },
 "role:agileengine|devops engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
+"last_seen": "2026-12-21"
+},
+"role:agiloft|staff devops engineer": {
+"first_seen": "2026-12-21T22:02:05Z",
 "last_seen": "2026-12-21"
 },
 "role:ahead|senior technical consultant enterprise platform engineering": {
@@ -12670,6 +12706,10 @@
 "role:amazonaws|senior sdm neuron graph compiler aws neuron annapurna labs": {
 "first_seen": "2026-11-19T22:08:10Z",
 "last_seen": "2026-11-20"
+},
+"role:amazonaws|senior software dev engineer redshift distributed systems": {
+"first_seen": "2026-12-21T22:02:05Z",
+"last_seen": "2026-12-21"
 },
 "role:amazonaws|senior software development engineer agi amazon knowledge graph akg runtime": {
 "first_seen": "2026-12-16T07:00:10Z",
@@ -13265,7 +13305,7 @@
 },
 "role:backblaze|senior software engineer data infrastructure": {
 "first_seen": "2026-10-22T05:40:45Z",
-"last_seen": "2026-12-20"
+"last_seen": "2026-12-21"
 },
 "role:bakertilly|senior systems engineer ai platforms": {
 "first_seen": "2026-11-04T07:12:43Z",
@@ -13325,6 +13365,10 @@
 },
 "role:baseten|post training research engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
+"last_seen": "2026-12-21"
+},
+"role:baseten|security engineer infrastructure security": {
+"first_seen": "2026-12-21T22:02:05Z",
 "last_seen": "2026-12-21"
 },
 "role:baseten|site reliability cloud platform engineer agent infrastructure": {
@@ -14377,7 +14421,7 @@
 },
 "role:cliniciannexus|data platform engineer": {
 "first_seen": "2026-11-07T18:32:28Z",
-"last_seen": "2026-12-20"
+"last_seen": "2026-12-21"
 },
 "role:cloverhealth|senior site reliability engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -15157,7 +15201,7 @@
 },
 "role:decisionpoint|it technical training lead senior": {
 "first_seen": "2026-10-22T05:40:45Z",
-"last_seen": "2026-12-20"
+"last_seen": "2026-12-21"
 },
 "role:deepgram|machine learning ops infrastructure engineer": {
 "first_seen": "2026-10-29T19:29:47Z",
@@ -15497,7 +15541,7 @@
 },
 "role:egen|machine learning platform engineer distributed training": {
 "first_seen": "2026-10-22T05:40:45Z",
-"last_seen": "2026-12-20"
+"last_seen": "2026-12-21"
 },
 "role:ehealth|senior staff platform engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -15517,6 +15561,10 @@
 },
 "role:elastic|principal software engineer search infrastructure elasticsearch": {
 "first_seen": "2026-10-11T22:20:38Z",
+"last_seen": "2026-12-21"
+},
+"role:elastic|senior ai platform engineer revtech engineering": {
+"first_seen": "2026-12-21T22:02:05Z",
 "last_seen": "2026-12-21"
 },
 "role:elastic|senior developer experience devex engineer ai tooling platform engineering productivity": {
@@ -16077,7 +16125,7 @@
 },
 "role:flourishandthrive|platform engineer": {
 "first_seen": "2026-10-22T05:40:45Z",
-"last_seen": "2026-12-20"
+"last_seen": "2026-12-21"
 },
 "role:fluidstack|compute engineer deployment": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -17213,7 +17261,7 @@
 },
 "role:jpmorganchaseand|remote access lead infrastructure engineer": {
 "first_seen": "2026-10-14T05:41:11Z",
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-21"
 },
 "role:jpmorganchaseand|senior lead software engineer cloud platform": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -17965,7 +18013,7 @@
 },
 "role:mantech|additive manufacturing fleet liaison": {
 "first_seen": "2026-12-18T18:44:48Z",
-"last_seen": "2026-12-20"
+"last_seen": "2026-12-21"
 },
 "role:mantech|devops engineer": {
 "first_seen": "2026-12-01T04:37:50Z",
@@ -18241,6 +18289,10 @@
 },
 "role:miratech|site reliability engineer": {
 "first_seen": "2026-12-13T14:04:24Z",
+"last_seen": "2026-12-21"
+},
+"role:miratech|site reliability engineer aws and observability": {
+"first_seen": "2026-12-21T22:02:05Z",
 "last_seen": "2026-12-21"
 },
 "role:mirion|senior data engineer data platform": {
@@ -21085,7 +21137,7 @@
 },
 "role:prove|site reliability engineer senior site reliability engineer": {
 "first_seen": "2026-11-19T22:08:10Z",
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-21"
 },
 "role:prowork|senior site reliability engineer": {
 "first_seen": "2026-12-01T16:56:42Z",
@@ -21393,7 +21445,7 @@
 },
 "role:redhat|site reliability engineer": {
 "first_seen": "2026-10-31T06:32:23Z",
-"last_seen": "2026-12-10"
+"last_seen": "2026-12-21"
 },
 "role:redhat|telco infrastructure architect cloud automation": {
 "first_seen": "2026-11-24T10:43:10Z",
@@ -22053,7 +22105,7 @@
 },
 "role:salesforce|staff software engineer data infrastructure": {
 "first_seen": "2026-10-13T07:17:45Z",
-"last_seen": "2026-11-30"
+"last_seen": "2026-12-21"
 },
 "role:salesforce|value acceleration engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -22241,7 +22293,7 @@
 },
 "role:sedgwick|ai platform administrator": {
 "first_seen": "2026-10-22T05:40:45Z",
-"last_seen": "2026-12-20"
+"last_seen": "2026-12-21"
 },
 "role:seeq|senior frontend infrastructure engineer": {
 "first_seen": "2026-10-24T17:18:23Z",
@@ -23649,7 +23701,7 @@
 },
 "role:vets2pm|dod skillbridge rapidascent cybersecurity job readiness training": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-20"
+"last_seen": "2026-12-21"
 },
 "role:vets2pm|rapidascent cybersecurity job readiness training": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -23861,6 +23913,10 @@
 },
 "role:waymo|staff tech lead machine learning data infrastructure and inference platform": {
 "first_seen": "2026-10-11T22:20:38Z",
+"last_seen": "2026-12-21"
+},
+"role:waymo|staff tech lead machine learning inference scalability": {
+"first_seen": "2026-12-21T22:02:05Z",
 "last_seen": "2026-12-21"
 },
 "role:waymo|staff tech lead perception pre training and distillation": {
@@ -24563,6 +24619,10 @@
 "first_seen": "2026-12-16T12:04:03Z",
 "last_seen": "2026-12-21"
 },
+"weworkremotely:agiloft-staff-devops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs": {
+"first_seen": "2026-12-21T22:02:05Z",
+"last_seen": "2026-12-21"
+},
 "weworkremotely:appgate-cybersecurity-inc-cloud-devops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
 "first_seen": "2026-12-09T00:38:52Z",
 "last_seen": "2026-12-21"
@@ -24806,6 +24866,10 @@
 "weworkremotely:proxify-ab-senior-devops-engineer-azure-10": {
 "first_seen": "2026-11-24T10:43:10Z",
 "last_seen": "2026-11-24"
+},
+"weworkremotely:red-hat-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+"first_seen": "2026-12-21T22:02:05Z",
+"last_seen": "2026-12-21"
 },
 "weworkremotely:remote-talent-cloud-remote-ai-training-20-hr-united-states-2": {
 "first_seen": "2026-11-03T20:32:37Z",
