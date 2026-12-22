@@ -281,7 +281,7 @@
 },
 "himalayas:https://himalayas.app/companies/blue-acorn-ici/jobs/business-architect-salesforce-marketing-cloud-specialization-remote-contract": {
 "first_seen": "2026-10-23T05:41:51Z",
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "himalayas:https://himalayas.app/companies/blue-cross-blue-shield-of-rhode-island/jobs/lead-salesforce-software-engineer": {
 "first_seen": "2026-11-05T21:07:10Z",
@@ -1953,7 +1953,7 @@
 },
 "role:blueacornici|business architect salesforce marketing cloud specialization remote": {
 "first_seen": "2026-10-23T05:41:51Z",
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "role:bluecrossandblueshieldofrhodeisland|lead salesforce software engineer": {
 "first_seen": "2026-11-05T21:07:10Z",
@@ -2115,6 +2115,10 @@
 "first_seen": "2026-11-10T20:51:14Z",
 "last_seen": "2026-12-03"
 },
+"role:cognizant|salesforce b2c commerce cloud lead": {
+"first_seen": "2026-12-22T20:25:12Z",
+"last_seen": "2026-12-22"
+},
 "role:cognizant|salesforce data and ai architect": {
 "first_seen": "2026-12-01T17:00:29Z",
 "last_seen": "2026-12-22"
@@ -2138,6 +2142,14 @@
 "role:cognizant|salesforce fsc lead": {
 "first_seen": "2026-11-17T22:17:17Z",
 "last_seen": "2026-12-14"
+},
+"role:cognizant|salesforce fsc solution architect": {
+"first_seen": "2026-12-22T20:25:12Z",
+"last_seen": "2026-12-22"
+},
+"role:cognizant|salesforce fsc technical architect": {
+"first_seen": "2026-12-22T20:25:12Z",
+"last_seen": "2026-12-22"
 },
 "role:cognizant|salesforce lwc developer": {
 "first_seen": "2026-11-14T07:24:14Z",
@@ -4111,8 +4123,24 @@
 "first_seen": "2026-12-22T07:21:54Z",
 "last_seen": "2026-12-22"
 },
+"xmlfeed:careers.cognizant.com:00071586812": {
+"first_seen": "2026-12-22T20:25:12Z",
+"last_seen": "2026-12-22"
+},
+"xmlfeed:careers.cognizant.com:00071623381": {
+"first_seen": "2026-12-22T20:25:12Z",
+"last_seen": "2026-12-22"
+},
 "xmlfeed:careers.cognizant.com:00071763281": {
 "first_seen": "2026-12-19T05:59:26Z",
+"last_seen": "2026-12-22"
+},
+"xmlfeed:careers.cognizant.com:00071783692": {
+"first_seen": "2026-12-22T20:25:12Z",
+"last_seen": "2026-12-22"
+},
+"xmlfeed:careers.cognizant.com:00071783693": {
+"first_seen": "2026-12-22T20:25:12Z",
 "last_seen": "2026-12-22"
 }
 }

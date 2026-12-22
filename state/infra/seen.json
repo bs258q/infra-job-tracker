@@ -957,7 +957,7 @@
 },
 "ashby:crusoe:0aae94c4-9fe6-4275-be3c-6c397345f7f4": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-22"
 },
 "ashby:crusoe:11cd72b6-4bb0-4e32-9d7d-6b5cb72cce37": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -3407,6 +3407,10 @@
 "first_seen": "2026-10-23T05:39:16Z",
 "last_seen": "2026-12-22"
 },
+"greenhouse:databricks:8996166002": {
+"first_seen": "2026-12-22T20:20:11Z",
+"last_seen": "2026-12-22"
+},
 "greenhouse:digitalocean98:7722835": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-02"
@@ -3569,7 +3573,7 @@
 },
 "greenhouse:elastic:8412096": {
 "first_seen": "2026-12-01T04:37:50Z",
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-22"
 },
 "greenhouse:elastic:8412102": {
 "first_seen": "2026-12-02T12:26:50Z",
@@ -5653,7 +5657,7 @@
 },
 "himalayas:https://himalayas.app/companies/beazley-security/jobs/senior-data-ai-platform-engineer": {
 "first_seen": "2026-12-19T18:12:39Z",
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-22"
 },
 "himalayas:https://himalayas.app/companies/beech-valley-solutions/jobs/equity-administration-expert-ai-training": {
 "first_seen": "2026-12-17T18:56:41Z",
@@ -5942,6 +5946,10 @@
 "himalayas:https://himalayas.app/companies/caci-international-inc/jobs/ai-platform-architect": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-11"
+},
+"himalayas:https://himalayas.app/companies/caci-international-inc/jobs/platform-infrastructure-lead": {
+"first_seen": "2026-12-22T20:20:11Z",
+"last_seen": "2026-12-22"
 },
 "himalayas:https://himalayas.app/companies/caci-international-inc/jobs/principal-consultant-hcm-training-developer-instructional-design": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -6655,6 +6663,10 @@
 "first_seen": "2026-11-21T08:00:55Z",
 "last_seen": "2026-12-22"
 },
+"himalayas:https://himalayas.app/companies/education-development-center/jobs/public-health-training-technical-assistance-associate": {
+"first_seen": "2026-12-22T20:20:11Z",
+"last_seen": "2026-12-22"
+},
 "himalayas:https://himalayas.app/companies/egen-ai/jobs/ml-platform-engineer-distributed-training": {
 "first_seen": "2026-10-22T05:40:45Z",
 "last_seen": "2026-12-22"
@@ -6915,6 +6927,10 @@
 "first_seen": "2026-10-25T17:31:08Z",
 "last_seen": "2026-12-12"
 },
+"himalayas:https://himalayas.app/companies/fluxx/jobs/senior-infrastructure-engineer-3494314083": {
+"first_seen": "2026-12-22T20:20:11Z",
+"last_seen": "2026-12-22"
+},
 "himalayas:https://himalayas.app/companies/fly/jobs/infrastructure-ops-engineer": {
 "first_seen": "2026-10-25T17:31:08Z",
 "last_seen": "2026-12-22"
@@ -6925,7 +6941,7 @@
 },
 "himalayas:https://himalayas.app/companies/ford/jobs/cloud-platform-software-engineer-global-connected-vehicle-platform-2298395388": {
 "first_seen": "2026-12-12T07:02:47Z",
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "himalayas:https://himalayas.app/companies/ford/jobs/data-security-platform-engineer": {
 "first_seen": "2026-11-18T21:52:59Z",
@@ -7157,7 +7173,7 @@
 },
 "himalayas:https://himalayas.app/companies/global-healthcare-exchange-ghx/jobs/software-engineer-iii-developer-platform-ai-enablement": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "himalayas:https://himalayas.app/companies/gohealth-urgent-care/jobs/devops-engineer": {
 "first_seen": "2026-12-06T21:48:50Z",
@@ -7185,7 +7201,7 @@
 },
 "himalayas:https://himalayas.app/companies/greystar/jobs/cloud-platform-engineer-8728870992": {
 "first_seen": "2026-12-19T18:12:39Z",
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-22"
 },
 "himalayas:https://himalayas.app/companies/growthloop/jobs/senior-platform-engineer": {
 "first_seen": "2026-10-16T05:20:42Z",
@@ -7566,6 +7582,10 @@
 "himalayas:https://himalayas.app/companies/jfrog/jobs/senior-professional-services-devops-engineer-7294036318": {
 "first_seen": "2026-10-30T06:43:54Z",
 "last_seen": "2026-12-07"
+},
+"himalayas:https://himalayas.app/companies/job-mobz/jobs/cloud-infrastructure-engineer": {
+"first_seen": "2026-12-22T20:20:11Z",
+"last_seen": "2026-12-22"
 },
 "himalayas:https://himalayas.app/companies/joinroot/jobs/lead-platform-engineer": {
 "first_seen": "2026-12-19T05:55:42Z",
@@ -9535,6 +9555,10 @@
 "first_seen": "2026-10-18T05:21:21Z",
 "last_seen": "2026-12-10"
 },
+"himalayas:https://himalayas.app/companies/sysdig/jobs/customer-reliability-escalation-engineer": {
+"first_seen": "2026-12-22T20:20:11Z",
+"last_seen": "2026-12-22"
+},
 "himalayas:https://himalayas.app/companies/sysdig/jobs/staff-customer-reliability-engineer": {
 "first_seen": "2026-11-08T06:53:11Z",
 "last_seen": "2026-12-22"
@@ -9961,7 +9985,7 @@
 },
 "himalayas:https://himalayas.app/companies/vets2pm/jobs/rapidascent-cybersecurity-job-readiness-training": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "himalayas:https://himalayas.app/companies/viateq-corporation/jobs/senior-microsoft-infrastructure-administrator": {
 "first_seen": "2026-11-19T22:08:10Z",
@@ -9989,6 +10013,10 @@
 },
 "himalayas:https://himalayas.app/companies/virtual-service-operations/jobs/infrastructure-engineer": {
 "first_seen": "2026-12-02T12:26:50Z",
+"last_seen": "2026-12-22"
+},
+"himalayas:https://himalayas.app/companies/viso-trust/jobs/senior-software-engineer-ai-platform-and-infrastructure": {
+"first_seen": "2026-12-22T20:20:11Z",
 "last_seen": "2026-12-22"
 },
 "himalayas:https://himalayas.app/companies/volga-partners/jobs/fixed-income-investment-research-expert-ai-training-evaluation-7141231817": {
@@ -10681,6 +10709,10 @@
 },
 "jobicy:170222": {
 "first_seen": "2026-12-21T22:02:05Z",
+"last_seen": "2026-12-22"
+},
+"jobicy:170377": {
+"first_seen": "2026-12-22T20:20:11Z",
 "last_seen": "2026-12-22"
 },
 "lever:zoox:17553007-7510-462d-b51f-be00606f7265": {
@@ -13465,7 +13497,7 @@
 },
 "role:beazleysecurity|senior data and ai platform engineer": {
 "first_seen": "2026-12-19T18:12:39Z",
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-22"
 },
 "role:beechvalleysolutions|equity administration expert ai training": {
 "first_seen": "2026-12-17T18:56:41Z",
@@ -13734,6 +13766,10 @@
 "role:caciinternational|ai platform architect": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-11"
+},
+"role:caciinternational|platform infrastructure lead": {
+"first_seen": "2026-12-22T20:20:11Z",
+"last_seen": "2026-12-22"
 },
 "role:caciinternational|principal consultant hcm training developer and instructional design": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -14973,7 +15009,7 @@
 },
 "role:crusoe|staff applied ai inference engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-22"
 },
 "role:crusoe|staff cloud hypervisor engineer compute": {
 "first_seen": "2026-11-04T07:12:43Z",
@@ -15090,6 +15126,10 @@
 "role:databricks|senior software engineer model serving": {
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-11-18"
+},
+"role:databricks|senior staff certification platform engineer": {
+"first_seen": "2026-12-22T20:20:11Z",
+"last_seen": "2026-12-22"
 },
 "role:databricks|senior staff software engineer ai runtime": {
 "first_seen": "2026-10-23T05:39:16Z",
@@ -15519,6 +15559,10 @@
 "first_seen": "2026-11-09T07:32:44Z",
 "last_seen": "2026-12-22"
 },
+"role:educationdevelopmentcenter|public health training technical assistance associate": {
+"first_seen": "2026-12-22T20:20:11Z",
+"last_seen": "2026-12-22"
+},
 "role:egen|machine learning platform engineer distributed training": {
 "first_seen": "2026-10-22T05:40:45Z",
 "last_seen": "2026-12-22"
@@ -15578,6 +15622,10 @@
 "role:elastic|senior security research engineer mlops": {
 "first_seen": "2026-12-02T12:26:50Z",
 "last_seen": "2026-12-02"
+},
+"role:elastic|senior site reliability engineer platform infrastructure networking": {
+"first_seen": "2026-12-01T04:37:50Z",
+"last_seen": "2026-12-22"
 },
 "role:elastic|senior software engineer builder experience platform engineering productivity": {
 "first_seen": "2026-11-30T09:23:52Z",
@@ -15725,7 +15773,7 @@
 },
 "role:equinix|staff software engineer ai infrastructure": {
 "first_seen": "2026-10-29T19:29:47Z",
-"last_seen": "2026-12-20"
+"last_seen": "2026-12-22"
 },
 "role:erpsuites|data center infrastructure architect": {
 "first_seen": "2026-10-13T20:11:39Z",
@@ -16213,7 +16261,7 @@
 },
 "role:fluxx|senior infrastructure engineer": {
 "first_seen": "2026-10-25T17:31:08Z",
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-22"
 },
 "role:fly|infrastructure ops engineer": {
 "first_seen": "2026-10-25T17:31:08Z",
@@ -16225,7 +16273,7 @@
 },
 "role:ford|cloud platform software engineer global connected vehicle platform": {
 "first_seen": "2026-12-12T07:02:47Z",
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "role:ford|data security platform engineer": {
 "first_seen": "2026-11-18T21:52:59Z",
@@ -16561,7 +16609,7 @@
 },
 "role:globalhealthcareexchange|software engineer 3 developer platform and ai enablement": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "role:godaddy|senior ceph storage engineer site reliability engineer": {
 "first_seen": "2026-11-28T21:43:52Z",
@@ -16605,7 +16653,7 @@
 },
 "role:greystar|cloud platform engineer": {
 "first_seen": "2026-12-19T18:12:39Z",
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-22"
 },
 "role:growthloop|senior platform engineer": {
 "first_seen": "2026-10-16T05:20:42Z",
@@ -17225,6 +17273,10 @@
 },
 "role:jibblegroup|site reliability engineer devops": {
 "first_seen": "2026-12-05T21:54:44Z",
+"last_seen": "2026-12-22"
+},
+"role:jobmobz|cloud infrastructure engineer": {
+"first_seen": "2026-12-22T20:20:11Z",
 "last_seen": "2026-12-22"
 },
 "role:jpmorganchaseand|principal cybersecurity architect distributed systems and applied cryptography": {
@@ -18409,6 +18461,10 @@
 },
 "role:motional|principal engineer data and machine learning infrastructure": {
 "first_seen": "2026-11-01T18:50:49Z",
+"last_seen": "2026-12-22"
+},
+"role:motional|principal engineer team lead simulation infrastructure": {
+"first_seen": "2026-12-22T20:20:11Z",
 "last_seen": "2026-12-22"
 },
 "role:motional|staff engineer team lead core infrastructure": {
@@ -22887,6 +22943,10 @@
 "first_seen": "2026-10-18T05:21:21Z",
 "last_seen": "2026-12-10"
 },
+"role:sysdig|customer reliability escalation engineer": {
+"first_seen": "2026-12-22T20:20:11Z",
+"last_seen": "2026-12-22"
+},
 "role:sysdig|staff customer reliability engineer": {
 "first_seen": "2026-11-08T06:53:11Z",
 "last_seen": "2026-12-22"
@@ -23649,7 +23709,7 @@
 },
 "role:vets2pm|rapidascent cybersecurity job readiness training": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "role:viateq|senior microsoft infrastructure administrator": {
 "first_seen": "2026-11-19T22:08:10Z",
@@ -23677,6 +23737,10 @@
 },
 "role:virtualserviceoperations|infrastructure engineer": {
 "first_seen": "2026-12-02T12:26:50Z",
+"last_seen": "2026-12-22"
+},
+"role:visotrust|senior software engineer ai platform and infrastructure": {
+"first_seen": "2026-12-22T20:20:11Z",
 "last_seen": "2026-12-22"
 },
 "role:volgapartners|fixed income and investment research expert ai training and evaluation": {
@@ -25037,7 +25101,7 @@
 },
 "workday:equinix:/job/Redwood-City/Staff-Software-Engineer--AI-Infrastructure_JR-164105": {
 "first_seen": "2026-10-29T19:29:47Z",
-"last_seen": "2026-12-20"
+"last_seen": "2026-12-22"
 },
 "workday:expedia:/job/Washington---Seattle-Campus/Senior-Software-Development-Engineer---ML-Platform_R-110741-1": {
 "first_seen": "2026-10-19T19:46:42Z",
