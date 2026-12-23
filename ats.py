@@ -47,6 +47,10 @@ class BoardNotFound(Exception):
     pass
 
 
+class BotChallenge(Exception):
+    """The site answered with a Cloudflare JavaScript check, which a retry cannot pass."""
+
+
 def _request(url: str, body: dict | None = None):
     data = json.dumps(body).encode() if body is not None else None
     req = urllib.request.Request(
@@ -65,6 +69,9 @@ def _request(url: str, body: dict | None = None):
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 raise BoardNotFound(url) from e
+            if (e.headers.get("Cf-Mitigated") or "").lower() == "challenge":
+                host = urllib.parse.urlparse(url).netloc
+                raise BotChallenge(f"{host} answered with a Cloudflare bot check (HTTP {e.code})") from e
             # Rate limits are retried longest; server errors and timeouts are often transient too.
             if not (e.code == 429 and attempt < 5 or e.code in (500, 502, 503, 504) and attempt < 2):
                 raise

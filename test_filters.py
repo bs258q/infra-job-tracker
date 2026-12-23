@@ -594,5 +594,51 @@ class ExpiredPostingTests(unittest.TestCase):
         self.assertEqual(set(kept), {"gh:1", "hi:3", "hn:4"})
 
 
+class BotCheckTests(unittest.TestCase):
+    def _http_error(self, code: int, headers: dict):
+        import email.message
+        import io
+        import urllib.error
+
+        msg = email.message.Message()
+        for k, v in headers.items():
+            msg[k] = v
+        return urllib.error.HTTPError("https://acme.wd1.myworkdayjobs.com/wday/cxs/acme/x/jobs", code, "Too Many Requests", msg, io.BytesIO(b""))
+
+    def test_cloudflare_challenge_fails_fast(self):
+        from unittest import mock
+
+        import ats
+
+        calls = []
+
+        def urlopen(*_a, **_k):
+            calls.append(1)
+            raise self._http_error(429, {"Cf-Mitigated": "challenge"})
+
+        with mock.patch("urllib.request.urlopen", urlopen), mock.patch("time.sleep") as sleep:
+            with self.assertRaises(ats.BotChallenge) as ctx:
+                ats._request("https://acme.wd1.myworkdayjobs.com/wday/cxs/acme/x/jobs", {})
+        self.assertEqual(len(calls), 1)
+        sleep.assert_not_called()
+        self.assertIn("acme.wd1.myworkdayjobs.com", str(ctx.exception))
+
+    def test_plain_rate_limit_is_still_retried(self):
+        from unittest import mock
+
+        import ats
+
+        calls = []
+
+        def urlopen(*_a, **_k):
+            calls.append(1)
+            raise self._http_error(429, {"Retry-After": "1"})
+
+        with mock.patch("urllib.request.urlopen", urlopen), mock.patch("time.sleep"):
+            with self.assertRaises(Exception):
+                ats._request("https://boards-api.greenhouse.io/v1/boards/acme/jobs")
+        self.assertEqual(len(calls), 6)
+
+
 if __name__ == "__main__":
     unittest.main()

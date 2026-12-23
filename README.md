@@ -19,7 +19,11 @@ Twice a day GitHub Actions runs every profile, emails the new roles, and redeplo
 
 Those sites mostly re-list roles from the company boards above, so tracking the companies directly covers
 them; new companies are found weekly (see below). Not covered at all: Google, Meta, Apple, Microsoft,
-Tesla, Uber (no public jobs API); their roles sometimes show up via the job boards.
+Tesla, Uber, Cursor, Magic, Coursera (no public jobs API); their roles sometimes show up via the job boards.
+xAI's roles are on SpaceX's Greenhouse board, which is tracked as "SpaceX (incl. xAI)".
+
+Workday puts most boards behind a Cloudflare bot check that GitHub Actions runners usually fail. The
+tracker doesn't retry a bot check; that board shows "BotChallenge" in the run's fetch errors.
 
 A role is one company + title, however many places it's posted: company names are normalized ("Acme AI,
 Inc." = "acme"), titles too ("Sr. SWE, Infra - San Francisco, CA" = "senior software engineer infrastructure"),
@@ -58,6 +62,8 @@ then `cd web && npm run dev`.
    gh secret set VERCEL_PROJECT_ID  --body "$(jq -r .projectId .vercel/project.json)"
    gh variable set DASHBOARD_URL     # e.g. https://infra-roles.vercel.app (linked from emails)
    ```
+   Only the workflow deploys: `vercel.json` turns off Vercel's Git deployments, which would build without
+   the job data the workflow generates.
 3. `gh workflow run job-tracker` (add `-f profile=salesforce` to run one profile)
 4. Company discovery (optional) — an API key from https://platform.parallel.ai (without it the weekly
    run still checks the YC directory and rechecks earlier finds):

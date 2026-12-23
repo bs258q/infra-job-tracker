@@ -80,11 +80,6 @@ ats = "greenhouse"
 slug = "chime"
 
 [[company]]
-name = "Coursera"
-ats = "greenhouse"
-slug = "coursera"
-
-[[company]]
 name = "Druva"
 ats = "greenhouse"
 slug = "druva"

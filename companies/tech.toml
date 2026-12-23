@@ -17,10 +17,11 @@ name = "OpenAI"
 ats = "ashby"
 slug = "openai"
 
+# x.ai/careers now lists its roles on SpaceX's board.
 [[company]]
-name = "xAI"
+name = "SpaceX (incl. xAI)"
 ats = "greenhouse"
-slug = "xai"
+slug = "spacex"
 
 [[company]]
 name = "Thinking Machines"
@@ -101,11 +102,6 @@ slug = "reka"
 name = "Poolside"
 ats = "ashby"
 slug = "poolside"
-
-[[company]]
-name = "Magic"
-ats = "ashby"
-slug = "magic.dev"
 
 [[company]]
 name = "Imbue"
@@ -239,11 +235,6 @@ ats = "ashby"
 slug = "langchain"
 
 # ---------- AI products with infra teams ----------
-[[company]]
-name = "Cursor"
-ats = "ashby"
-slug = "cursor"
-
 [[company]]
 name = "Cognition"
 ats = "ashby"
