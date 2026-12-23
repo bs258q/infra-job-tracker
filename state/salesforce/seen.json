@@ -35,6 +35,14 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-23"
 },
+"greenhouse:klaviyo:8242556003": {
+"first_seen": "2026-12-23T19:55:50Z",
+"last_seen": "2026-12-23"
+},
+"greenhouse:klaviyo:8242557003": {
+"first_seen": "2026-12-23T19:55:50Z",
+"last_seen": "2026-12-23"
+},
 "greenhouse:mongodb:7948530": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-23"
@@ -315,6 +323,10 @@
 "first_seen": "2026-10-12T22:04:41Z",
 "last_seen": "2026-12-23"
 },
+"himalayas:https://himalayas.app/companies/caci-international-inc/jobs/full-stack-salesforce-developer": {
+"first_seen": "2026-12-23T19:55:50Z",
+"last_seen": "2026-12-23"
+},
 "himalayas:https://himalayas.app/companies/caci-international-inc/jobs/senior-salesforce-developer-technical-architect": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-11-29"
@@ -487,6 +499,10 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-23"
 },
+"himalayas:https://himalayas.app/companies/dhaka-technologies-limited-company/jobs/remote-salesforce-architect-public-sector-enterprise-data-model-and-governan": {
+"first_seen": "2026-12-23T19:55:50Z",
+"last_seen": "2026-12-23"
+},
 "himalayas:https://himalayas.app/companies/dhaka-technologies-limited-company/jobs/sr-salesforce-architect-menlo-park-ca-dtlc_556_job": {
 "first_seen": "2026-12-12T07:08:10Z",
 "last_seen": "2026-12-23"
@@ -622,6 +638,10 @@
 "himalayas:https://himalayas.app/companies/fullbay/jobs/salesforce-developer": {
 "first_seen": "2026-10-25T05:37:43Z",
 "last_seen": "2026-12-19"
+},
+"himalayas:https://himalayas.app/companies/fundingo/jobs/lead-salesforce-developer": {
+"first_seen": "2026-12-23T19:55:50Z",
+"last_seen": "2026-12-23"
 },
 "himalayas:https://himalayas.app/companies/fundingo/jobs/salesforce-technical-lead": {
 "first_seen": "2026-10-24T17:20:37Z",
@@ -917,7 +937,7 @@
 },
 "himalayas:https://himalayas.app/companies/m-s-consulting/jobs/marketing-cloud-next-technical-architect": {
 "first_seen": "2026-10-24T05:17:21Z",
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "himalayas:https://himalayas.app/companies/m-s-consulting/jobs/software-engineer-i-salesforce-integration-tier-2-security-clearance": {
 "first_seen": "2026-11-03T07:33:20Z",
@@ -1334,6 +1354,10 @@
 "himalayas:https://himalayas.app/companies/versapay/jobs/salesforce-developer-9460969751": {
 "first_seen": "2026-11-01T18:53:50Z",
 "last_seen": "2026-12-10"
+},
+"himalayas:https://himalayas.app/companies/vestis/jobs/principal-engineer-salesforce": {
+"first_seen": "2026-12-23T19:55:50Z",
+"last_seen": "2026-12-23"
 },
 "himalayas:https://himalayas.app/companies/viateq-corporation/jobs/senior-salesforce-platform-engineer": {
 "first_seen": "2026-10-24T17:20:37Z",
@@ -1975,6 +1999,10 @@
 "first_seen": "2026-10-12T22:04:41Z",
 "last_seen": "2026-12-23"
 },
+"role:caciinternational|full stack salesforce developer": {
+"first_seen": "2026-12-23T19:55:50Z",
+"last_seen": "2026-12-23"
+},
 "role:caciinternational|senior salesforce developer technical architect": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-11-29"
@@ -2263,6 +2291,10 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-23"
 },
+"role:dhaka|remote salesforce architect public sector enterprise data model and governan": {
+"first_seen": "2026-12-23T19:55:50Z",
+"last_seen": "2026-12-23"
+},
 "role:dhaka|senior salesforce architect menlo park ca dtlc 556 job": {
 "first_seen": "2026-12-12T07:08:10Z",
 "last_seen": "2026-12-23"
@@ -2410,6 +2442,10 @@
 "role:fullbay|salesforce developer": {
 "first_seen": "2026-10-25T05:37:43Z",
 "last_seen": "2026-12-19"
+},
+"role:fundingo|lead salesforce developer": {
+"first_seen": "2026-12-23T19:55:50Z",
+"last_seen": "2026-12-23"
 },
 "role:fundingo|salesforce technical lead": {
 "first_seen": "2026-10-24T17:20:37Z",
@@ -2837,7 +2873,7 @@
 },
 "role:mandsconsulting|marketing cloud next technical architect": {
 "first_seen": "2026-10-24T05:17:21Z",
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "role:mandsconsulting|software engineer i salesforce integration tier 2 security clearance": {
 "first_seen": "2026-11-03T07:33:20Z",
@@ -3559,6 +3595,10 @@
 "first_seen": "2026-10-15T18:10:10Z",
 "last_seen": "2026-12-10"
 },
+"role:vestis|principal engineer salesforce": {
+"first_seen": "2026-12-23T19:55:50Z",
+"last_seen": "2026-12-23"
+},
 "role:viateq|senior salesforce platform engineer": {
 "first_seen": "2026-10-24T17:20:37Z",
 "last_seen": "2026-11-17"
@@ -4085,6 +4125,10 @@
 },
 "xmlfeed:careers.cognizant.com:00071763281": {
 "first_seen": "2026-12-19T05:59:26Z",
+"last_seen": "2026-12-23"
+},
+"xmlfeed:careers.cognizant.com:00071783691": {
+"first_seen": "2026-12-23T19:55:50Z",
 "last_seen": "2026-12-23"
 },
 "xmlfeed:careers.cognizant.com:00071783692": {
