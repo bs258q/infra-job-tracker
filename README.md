@@ -12,22 +12,28 @@ Twice a day GitHub Actions runs every profile, emails the new roles, and redeplo
 
 | | Sites | How |
 |---|---|---|
-| Company boards | Greenhouse, Lever, Ashby, Workable, Gem, Rippling, SmartRecruiters, Recruitee, Breezy, Workday, Oracle Recruiting Cloud, Eightfold, Amazon, YC company pages | each company's own public jobs API (`companies/tech.toml`, `companies/salesforce.toml`, `companies/found/`) |
+| Company boards | Greenhouse, Lever, Ashby, Workable, Gem, Rippling, SmartRecruiters, Recruitee, Breezy, Oracle Recruiting Cloud, Eightfold, Amazon, YC company pages | each company's own public jobs API (`companies/tech.toml`, `companies/salesforce.toml`, `companies/found/`) |
 | Job boards | Himalayas, Remotive, Remote OK, Jobicy, We Work Remotely, Working Nomads, Hacker News "Who is hiring" | public APIs / feeds, shared by every profile (`companies/boards.toml`) |
 | Staffing & prime vendors (`salesforce` only) | TEKsystems, Actalent, Randstad, Robert Half, Judge Group, Motion Recruitment, CyberCoders, Cognizant | keyword search on each vendor's own public job-search API (Cognizant: its XML job feed), a few pages, one at a time (`companies/salesforce.toml`). Not ingested: Kforce (search uses an API key embedded in its site; robots.txt disallows the search service), Apex Systems (no public job API), Insight Global (job API refuses non-browser clients), Experis (robots.txt disallows everything), Kelly, Hays, Akkodis, Collabera, Beacon Hill, Dexian (no public job feed found) |
 | Linked, not ingested | LinkedIn, Indeed, Glassdoor, Dice, Wellfound, Built In, Google Jobs, hiring.cafe, ainfra.dev, Work at a Startup | no public jobs feed and scraping is against their terms; the dashboard's "Search elsewhere" menu opens the profile's saved searches there (`[elsewhere]` in the profile) |
 
 Those sites mostly re-list roles from the company boards above, so tracking the companies directly covers
 them; new companies are found weekly (see below). Not covered at all: Google, Meta, Apple, Microsoft,
-Tesla, Uber (no public jobs API); their roles sometimes show up via the job boards.
+Tesla, Uber, Cursor, Magic, Coursera (no public jobs API); their roles sometimes show up via the job boards.
+xAI's roles are on SpaceX's Greenhouse board, which is tracked as "SpaceX (incl. xAI)".
+
+Workday boards aren't tracked: Workday puts them behind a Cloudflare bot check that GitHub Actions runners
+fail. That leaves out NVIDIA, Intel, Salesforce, Adobe, Snap, Cisco, HPE, PayPal, Workday, Equinix,
+Autodesk, Zillow, Expedia, and, for `salesforce`, Capital One, Mastercard, Humana, Booz Allen, Guidehouse,
+Accenture, PwC, Bank of America, Citi, Fidelity, Morgan Stanley, T-Mobile, Target, CVS Health, and Cigna.
+`ats.workday` still works where the API answers (e.g. a local `--only` run). A board that answers with a bot
+check fails on the first response with "BotChallenge" in the run's fetch errors.
 
 A role is one company + title, however many places it's posted: company names are normalized ("Acme AI,
 Inc." = "acme"), titles too ("Sr. SWE, Infra - San Francisco, CA" = "senior software engineer infrastructure"),
 postings of the same role in several cities or on several boards collapse into one row, a reposted role is
 not alerted again, a job board's copy of a role is dropped when the company's own board is tracked, and a
-board listed in two company files is fetched once. Workday boards are listed in full within the profile's
-location facet (keyword search past Workday's 2,000-result cap or when the facet is nationwide), and
-Amazon lists every posting in the profile's state.
+board listed in two company files is fetched once. Amazon lists every posting in the profile's state.
 
 ## Dashboard (`web/`)
 
@@ -58,6 +64,8 @@ then `cd web && npm run dev`.
    gh secret set VERCEL_PROJECT_ID  --body "$(jq -r .projectId .vercel/project.json)"
    gh variable set DASHBOARD_URL     # e.g. https://infra-roles.vercel.app (linked from emails)
    ```
+   Only the workflow deploys: `vercel.json` turns off Vercel's Git deployments, which would build without
+   the job data the workflow generates.
 3. `gh workflow run job-tracker` (add `-f profile=salesforce` to run one profile)
 4. Company discovery (optional) — an API key from https://platform.parallel.ai (without it the weekly
    run still checks the YC directory and rechecks earlier finds):
