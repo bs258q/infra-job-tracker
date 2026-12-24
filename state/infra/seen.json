@@ -1311,12 +1311,20 @@
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-24"
 },
+"ashby:fireworks:a2dc65b3-2ffb-4d2c-96c0-46aab7ddcd3e": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
 "ashby:fireworks:a8abf746-17f5-45e3-a72e-085ccb8f2d74": {
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-24"
 },
 "ashby:fireworks:ad58a098-ef75-4a4b-8475-55c2653213ef": {
 "first_seen": "2026-10-11T22:20:38Z",
+"last_seen": "2026-12-24"
+},
+"ashby:fireworks:b04aeb44-a1f4-4851-8637-f84c95f3b744": {
+"first_seen": "2026-12-24T19:52:47Z",
 "last_seen": "2026-12-24"
 },
 "ashby:fireworks:bcf1530f-b720-4244-92c4-d3a1d68905f4": {
@@ -4515,6 +4523,170 @@
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-24"
 },
+"greenhouse:spacex:8584920002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8632322002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8654199002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8717350002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8829677002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8829681002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8829684002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8852119002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8852122002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8861768002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8861903002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8932368002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8946075002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8946087002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8946103002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8946105002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8946224002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8946226002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8946228002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8946231002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8946233002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8946296002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8946298002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8946304002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8946346002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8946360002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8956991002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8957282002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8957633002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8959035002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8959058002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8966030002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8966178002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8966188002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8966458002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8966709002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8967956002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8967960002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8968122002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8968124002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"greenhouse:spacex:8968127002": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
 "greenhouse:stripe:7939868": {
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-24"
@@ -5513,7 +5685,7 @@
 },
 "himalayas:https://himalayas.app/companies/arctiq/jobs/senior-site-reliability-engineer-sre-2839781749": {
 "first_seen": "2026-10-25T05:35:02Z",
-"last_seen": "2026-12-23"
+"last_seen": "2026-12-24"
 },
 "himalayas:https://himalayas.app/companies/arion-care/jobs/bilingual-team-scheduler": {
 "first_seen": "2026-11-08T18:45:31Z",
@@ -5566,6 +5738,10 @@
 "himalayas:https://himalayas.app/companies/atria-physician-practice-new-york-pc/jobs/software-engineer-devops-3368134910": {
 "first_seen": "2026-11-01T18:50:49Z",
 "last_seen": "2026-11-30"
+},
+"himalayas:https://himalayas.app/companies/autodesk/jobs/senior-devops-engineer": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
 },
 "himalayas:https://himalayas.app/companies/avantor/jobs/cdp-system-developer-customer-data-platform": {
 "first_seen": "2026-12-10T05:00:50Z",
@@ -8321,7 +8497,7 @@
 },
 "himalayas:https://himalayas.app/companies/my-it-crew/jobs/senior-infrastructure-project-engineer-8909917230": {
 "first_seen": "2026-10-25T05:35:02Z",
-"last_seen": "2026-12-23"
+"last_seen": "2026-12-24"
 },
 "himalayas:https://himalayas.app/companies/my-recruiter-inc/jobs/platform-engineer-remote-initially": {
 "first_seen": "2026-11-01T18:50:49Z",
@@ -8457,6 +8633,170 @@
 },
 "himalayas:https://himalayas.app/companies/nowsecure/jobs/senior-platform-engineer": {
 "first_seen": "2026-12-06T08:32:50Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/cluster-architecture-and-deployment-engineer-dsx-delivery": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/deep-learning-software-engineer-inference-and-model-optimization-new-college": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/gpu-power-architect": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-ai-compiler-engineer-algorithms-and-code-generation": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-ai-infrastructure-engineer-eda-infrastructure-7098851882": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-ai-infrastructure-software-engineer-dgx-cloud": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-application-engineer-hpc-and-ai-for-physics": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-compiler-engineer-ai": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-compiler-engineer-ai-inference-platforms": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-compiler-engineer-backend-gpu": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-dgx-cloud-ai-infrastructure-software-engineer": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-gpu-compiler-engineer": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-gpu-functional-modeling-architect": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-hpc-storage-engineer-eda-infrastructure": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-infrastructure-automation-engineer-compute-platform": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-infrastructure-automation-engineer-compute-platform-eda-infrastructure": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-linux-systems-engineer-eda-infrastructure": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-llvm-compiler-engineer": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-machine-learning-applications-and-compiler-engineer-lpx-5773549064": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-network-reliability-engineer-dgx-cloud-4884344998": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-performance-engineer-dgx-cloud": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-platform-engineer-ai-platform-security": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-platform-engineer-network-infrastructure-dgx-cloud": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-production-engineer-dgx-cloud-2634274823": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-reliability-engineer-dgx-cloud": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-site-reliability-engineer-distributed-storage": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-software-engineer-accelerated-kubernetes-runtime-team": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-software-engineer-accelerated-quantum-chemistry-and-cuest": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-software-engineer-agent-infrastructure": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-software-engineer-ai-storage-infrastructure": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-software-engineer-cluster-networking": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-software-engineer-core-infrastructure-services-dgx-cloud-3362752422": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-software-engineer-dgx-cloud-ai-infrastructure": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-software-engineer-gpu-code-generation-for-machine-learning-inference": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-software-engineer-platform-engineering-eda-infrastructure": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-storage-production-engineer-dgx-cloud": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-system-software-engineer-gpu-performance-1017822389": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-system-software-engineer-observability-and-telemetry": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-systems-software-engineer-containers-and-kubernetes": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-systems-software-engineer-eda-infrastructure": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-systems-software-engineer-gpu-performance-at-scale": {
+"first_seen": "2026-12-24T19:52:47Z",
 "last_seen": "2026-12-24"
 },
 "himalayas:https://himalayas.app/companies/nvision-infotech/jobs/devops-consultant": {
@@ -9223,6 +9563,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-24"
 },
+"himalayas:https://himalayas.app/companies/salesforce/jobs/senior-lead-principal-software-engineer-foundations-team-infrastructure-p-4695702338": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
 "himalayas:https://himalayas.app/companies/salvo-software/jobs/senior-mlops-engineer-2868102100": {
 "first_seen": "2026-11-16T07:37:50Z",
 "last_seen": "2026-12-24"
@@ -9647,6 +9991,10 @@
 "first_seen": "2026-11-05T07:39:54Z",
 "last_seen": "2026-12-02"
 },
+"himalayas:https://himalayas.app/companies/terracon/jobs/infrastructure-engineer": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
 "himalayas:https://himalayas.app/companies/terzo/jobs/senior-staff-platform-engineer": {
 "first_seen": "2026-10-25T17:31:08Z",
 "last_seen": "2026-11-24"
@@ -9674,6 +10022,10 @@
 "himalayas:https://himalayas.app/companies/the-kinetic-group/jobs/cloud-server-infrastructure-engineer": {
 "first_seen": "2026-12-05T08:47:45Z",
 "last_seen": "2026-12-09"
+},
+"himalayas:https://himalayas.app/companies/therapynotes-com/jobs/cloud-systems-engineer-infrastructure": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
 },
 "himalayas:https://himalayas.app/companies/therapynotes-com/jobs/cloud-systems-engineer-site-reliability-3621372782": {
 "first_seen": "2026-11-08T18:45:31Z",
@@ -10089,6 +10441,10 @@
 },
 "himalayas:https://himalayas.app/companies/wikimedia-foundation/jobs/staff-site-reliability-engineer": {
 "first_seen": "2026-11-26T09:10:10Z",
+"last_seen": "2026-12-24"
+},
+"himalayas:https://himalayas.app/companies/wilcore-technologies-inc/jobs/devops-engineer": {
+"first_seen": "2026-12-24T19:52:47Z",
 "last_seen": "2026-12-24"
 },
 "himalayas:https://himalayas.app/companies/wintermeyer-ventures/jobs/industrial-plant-reliability-maintenance-expert-ai-evaluation": {
@@ -10713,6 +11069,10 @@
 },
 "jobicy:171003": {
 "first_seen": "2026-12-24T06:59:39Z",
+"last_seen": "2026-12-24"
+},
+"jobicy:171167": {
+"first_seen": "2026-12-24T19:52:47Z",
 "last_seen": "2026-12-24"
 },
 "lever:zoox:17553007-7510-462d-b51f-be00606f7265": {
@@ -11789,7 +12149,7 @@
 },
 "oracle:eeho.fa.us2.oraclecloud.com:353229": {
 "first_seen": "2026-12-11T07:03:55Z",
-"last_seen": "2026-12-17"
+"last_seen": "2026-12-24"
 },
 "oracle:eeho.fa.us2.oraclecloud.com:353231": {
 "first_seen": "2026-12-10T05:00:50Z",
@@ -11901,6 +12261,10 @@
 },
 "oracle:eeho.fa.us2.oraclecloud.com:354179": {
 "first_seen": "2026-12-23T06:49:39Z",
+"last_seen": "2026-12-24"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:354258": {
+"first_seen": "2026-12-24T19:52:47Z",
 "last_seen": "2026-12-24"
 },
 "oracle:eeho.fa.us2.oraclecloud.com:354317": {
@@ -13233,7 +13597,7 @@
 },
 "role:arctiq|senior site reliability engineer site reliability engineer": {
 "first_seen": "2026-10-15T18:07:32Z",
-"last_seen": "2026-12-23"
+"last_seen": "2026-12-24"
 },
 "role:arioncare|bilingual team scheduler": {
 "first_seen": "2026-11-08T18:45:31Z",
@@ -13298,6 +13662,10 @@
 "role:attentive|senior software engineer data platform": {
 "first_seen": "2026-11-24T23:32:58Z",
 "last_seen": "2026-12-01"
+},
+"role:autodesk|senior devops engineer": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
 },
 "role:avantor|cdp system developer customer data platform": {
 "first_seen": "2026-10-26T19:52:07Z",
@@ -16083,6 +16451,14 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-12"
 },
+"role:fireworks|compute acquisition lead": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:fireworks|compute planning and due diligence lead": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
 "role:fireworks|member of technical staff ai infrastructure reliability": {
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-24"
@@ -18553,7 +18929,7 @@
 },
 "role:myitcrew|senior infrastructure project engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-23"
+"last_seen": "2026-12-24"
 },
 "role:myrecruiter|platform engineer remote initially": {
 "first_seen": "2026-11-01T18:50:49Z",
@@ -19031,6 +19407,10 @@
 "first_seen": "2026-11-26T22:59:46Z",
 "last_seen": "2026-12-01"
 },
+"role:nvidia|cluster architecture and deployment engineer dsx delivery": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
 "role:nvidia|data and platform engineer": {
 "first_seen": "2026-11-21T20:32:58Z",
 "last_seen": "2026-12-01"
@@ -19038,6 +19418,10 @@
 "role:nvidia|deep learning compiler engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-10"
+},
+"role:nvidia|deep learning software engineer inference and model optimization new college": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
 },
 "role:nvidia|deep learning software engineer inference and model optimization new college grad 2027": {
 "first_seen": "2026-12-01T04:37:50Z",
@@ -19062,6 +19446,10 @@
 "role:nvidia|gpu performance profiling engineer": {
 "first_seen": "2026-10-11T22:44:12Z",
 "last_seen": "2026-12-01"
+},
+"role:nvidia|gpu power architect": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
 },
 "role:nvidia|gpu sw security engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -19197,7 +19585,7 @@
 },
 "role:nvidia|senior ai compiler engineer algorithms and code generation": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior ai compute engineer nvis": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -19209,7 +19597,11 @@
 },
 "role:nvidia|senior ai infrastructure engineer eda infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
+},
+"role:nvidia|senior ai infrastructure software engineer dgx cloud": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior ai systems and algorithms engineer": {
 "first_seen": "2026-11-02T22:42:24Z",
@@ -19229,7 +19621,7 @@
 },
 "role:nvidia|senior application engineer hpc and ai for physics": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior applied power architect gpu": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -19261,15 +19653,15 @@
 },
 "role:nvidia|senior compiler engineer ai": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior compiler engineer ai inference platforms": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior compiler engineer backend gpu": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior compiler engineer gpu compute": {
 "first_seen": "2026-10-21T05:37:26Z",
@@ -19333,7 +19725,7 @@
 },
 "role:nvidia|senior dgx cloud ai infrastructure software engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior dl compiler engineer cuda tile": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -19373,11 +19765,11 @@
 },
 "role:nvidia|senior gpu compiler engineer": {
 "first_seen": "2026-10-16T05:20:42Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior gpu functional modeling architect": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior gpu memory architect": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -19421,15 +19813,19 @@
 },
 "role:nvidia|senior hpc storage engineer eda infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior inference engineer gpu kernel optimization": {
 "first_seen": "2026-10-11T22:44:12Z",
 "last_seen": "2026-12-01"
 },
+"role:nvidia|senior infrastructure automation engineer compute platform": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
 "role:nvidia|senior infrastructure automation engineer compute platform eda infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior infrastructure engineer ai automation observability and monitoring": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -19453,15 +19849,15 @@
 },
 "role:nvidia|senior linux systems engineer eda infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior llvm compiler engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior machine learning applications and compiler engineer lpx": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior machine learning engineer accelerated apache spark": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -19481,7 +19877,7 @@
 },
 "role:nvidia|senior network reliability engineer dgx cloud": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior performance compiler engineer triton": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -19497,15 +19893,15 @@
 },
 "role:nvidia|senior performance engineer dgx cloud": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior platform engineer ai platform security": {
 "first_seen": "2026-12-01T04:37:50Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior platform engineer network infrastructure dgx cloud": {
 "first_seen": "2026-12-01T04:37:50Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior power and performance engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -19517,15 +19913,19 @@
 },
 "role:nvidia|senior production engineer dgx cloud": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior production engineer object store dgx cloud": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior reliability engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-01"
+},
+"role:nvidia|senior reliability engineer dgx cloud": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior research engineer foundation model training infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -19533,7 +19933,7 @@
 },
 "role:nvidia|senior site reliability engineer distributed storage": {
 "first_seen": "2026-11-19T22:08:10Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior site reliability engineer kubernetes platform": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -19553,11 +19953,15 @@
 },
 "role:nvidia|senior software engineer accelerated kubernetes runtime team": {
 "first_seen": "2026-11-09T23:23:01Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior software engineer accelerated quantum chemistry and cuest": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
+},
+"role:nvidia|senior software engineer agent infrastructure": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior software engineer ai compute scheduling": {
 "first_seen": "2026-11-10T20:48:18Z",
@@ -19570,6 +19974,10 @@
 "role:nvidia|senior software engineer ai infrastructure solutions": {
 "first_seen": "2026-10-23T05:39:16Z",
 "last_seen": "2026-12-01"
+},
+"role:nvidia|senior software engineer ai storage infrastructure": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior software engineer aiops and observability": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -19589,11 +19997,11 @@
 },
 "role:nvidia|senior software engineer cluster networking": {
 "first_seen": "2026-10-14T18:25:44Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior software engineer core infrastructure services dgx cloud": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-11-25"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior software engineer cuda umd gpu kernel scheduling": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -19605,7 +20013,7 @@
 },
 "role:nvidia|senior software engineer dgx cloud ai infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior software engineer distributed systems": {
 "first_seen": "2026-11-19T22:08:10Z",
@@ -19629,7 +20037,7 @@
 },
 "role:nvidia|senior software engineer gpu code generation for machine learning inference": {
 "first_seen": "2026-10-21T18:31:58Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior software engineer kubernetes runtime and release": {
 "first_seen": "2026-11-09T23:23:01Z",
@@ -19649,7 +20057,7 @@
 },
 "role:nvidia|senior software engineer platform engineering eda infrastructure": {
 "first_seen": "2026-11-11T07:32:01Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior software engineer site reliability engineer and production engineering dgx cloud": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -19677,7 +20085,7 @@
 },
 "role:nvidia|senior storage production engineer dgx cloud": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior system and scheduling architect gpu": {
 "first_seen": "2026-10-24T05:15:35Z",
@@ -19701,7 +20109,7 @@
 },
 "role:nvidia|senior system software engineer gpu performance": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior system software engineer gpu performance profiling": {
 "first_seen": "2026-11-20T21:51:00Z",
@@ -19714,6 +20122,10 @@
 "role:nvidia|senior system software engineer gpu sw": {
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-01"
+},
+"role:nvidia|senior system software engineer observability and telemetry": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior systems performance engineer": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -19733,7 +20145,7 @@
 },
 "role:nvidia|senior systems software engineer containers and kubernetes": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior systems software engineer containers kubernetes and confidential computing": {
 "first_seen": "2026-10-11T22:44:12Z",
@@ -19741,7 +20153,7 @@
 },
 "role:nvidia|senior systems software engineer eda infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior systems software engineer gpu diagnostics": {
 "first_seen": "2026-10-13T20:11:39Z",
@@ -19749,7 +20161,7 @@
 },
 "role:nvidia|senior systems software engineer gpu performance at scale": {
 "first_seen": "2026-10-11T22:44:12Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-24"
 },
 "role:nvidia|senior systems software engineer gpu software": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -20458,6 +20870,10 @@
 "role:oracle|principal software infrastructure engineer oci networking": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-16"
+},
+"role:oracle|security architect core infrastructure engineering": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
 },
 "role:oracle|senior core infrastructure engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -22071,6 +22487,10 @@
 "first_seen": "2026-10-22T18:25:58Z",
 "last_seen": "2026-12-24"
 },
+"role:salesforce|senior lead principal software engineer foundations team infrastructure p": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
 "role:salesforce|senior lead principal software engineer foundations team infrastructure platform": {
 "first_seen": "2026-10-11T22:44:12Z",
 "last_seen": "2026-12-24"
@@ -22755,6 +23175,170 @@
 "first_seen": "2026-11-06T07:35:29Z",
 "last_seen": "2026-12-24"
 },
+"role:spacex|infrastructure engineer starlink": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|infrastructure security engineer bare metal and platform": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|model engineer post training and rl": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|model engineer rl inference": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|model engineer rl training framework": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|security engineer kubernetes": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|senior infrastructure engineer starlink": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|senior machine learning infrastructure engineer": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|senior model engineer post training and rl": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|senior model engineer rl inference": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|senior model engineer rl training framework": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|senior network engineer ai infrastructure starshield": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|senior network engineer high speed interconnects machine learning infrastructure": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|senior site reliability engineer ai infrastructure starshield": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|senior site reliability engineer observability starlink": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|senior site reliability engineer starlink": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|senior software engineer ads serving": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|senior software engineer ai infrastructure starshield": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|senior software engineer data platform": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|senior software engineer kernels cuda c++": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|senior software engineer linux kernel": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|senior software engineer observability": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|senior software engineer platform infrastructure": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|senior software engineer training inference c++": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|senior software engineer voice and media infrastructure": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|senior software engineer x developer platform": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|site reliability engineer ai infrastructure starshield": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|site reliability engineer observability starlink": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|site reliability engineer starlink": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|software engineer ads serving": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|software engineer ai infrastructure starshield": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|software engineer evaluation infrastructure": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|software engineer inference ai data engineering": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|software engineer infrastructure": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|software engineer kernels cuda c++": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|software engineer linux kernel": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|software engineer linux kernel starlink": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|software engineer platform infrastructure starlink": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|software engineer supercomputer network starlink": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|software engineer training inference c++": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"role:spacex|software infrastructure engineer starlink": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
 "role:spear|horizon infrastructure engineer senior": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-24"
@@ -23187,6 +23771,10 @@
 "first_seen": "2026-11-05T07:39:54Z",
 "last_seen": "2026-12-02"
 },
+"role:terracon|infrastructure engineer": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
 "role:terzo|senior staff platform engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-24"
@@ -23202,6 +23790,10 @@
 "role:thatsnomoonentertainment|infrastructure engineer": {
 "first_seen": "2026-11-12T21:29:02Z",
 "last_seen": "2026-12-11"
+},
+"role:therapynotescom|cloud systems engineer infrastructure": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
 },
 "role:therapynotescom|cloud systems engineer site reliability": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -24003,6 +24595,10 @@
 "first_seen": "2026-11-26T09:10:10Z",
 "last_seen": "2026-12-24"
 },
+"role:wilcore|devops engineer": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
 "role:wintermeyerventures|industrial plant reliability and maintenance expert ai evaluation": {
 "first_seen": "2026-12-01T04:37:50Z",
 "last_seen": "2026-12-08"
@@ -24751,6 +25347,10 @@
 "first_seen": "2026-12-05T08:47:45Z",
 "last_seen": "2026-12-24"
 },
+"weworkremotely:crowdstrike-network-development-engineer-it-cloud-infrastructure-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
 "weworkremotely:descript-software-engineer-infrastructure": {
 "first_seen": "2026-11-02T22:42:24Z",
 "last_seen": "2026-11-18"
@@ -24881,6 +25481,14 @@
 },
 "weworkremotely:mercury-senior-software-engineer-sre?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
 "first_seen": "2026-12-08T11:33:58Z",
+"last_seen": "2026-12-24"
+},
+"weworkremotely:nvidia-senior-production-engineer-object-store-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+"first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-24"
+},
+"weworkremotely:nvidia-senior-software-engineer-agent-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+"first_seen": "2026-12-24T19:52:47Z",
 "last_seen": "2026-12-24"
 },
 "weworkremotely:oscilar-sr-staff-infrastructure-site-reliability-engineer-sre?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
