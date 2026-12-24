@@ -51,8 +51,7 @@ include = [
 remote_us = true
 
 [search]
-# Amazon and Eightfold boards are too big to list in full, so they are searched with these terms.
-# Workday boards list every posting in [location] instead, and use these only when that is too large.
+# Amazon, Eightfold, and Oracle boards are too big to list in full, so they are searched with these terms.
 queries = [
   'infrastructure', 'reliability', 'platform', 'inference', 'training',
   'distributed systems', 'GPU', 'kubernetes', 'machine learning systems',

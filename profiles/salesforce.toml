@@ -36,7 +36,7 @@ mode = "us"
 workplaces = ["remote", "hybrid", "unknown"]
 
 [search]
-# Workday, Himalayas, etc. are searched with these terms.
+# Oracle, Himalayas, staffing vendors, etc. are searched with these terms.
 queries = ['salesforce developer', 'salesforce administrator', 'salesforce architect', 'salesforce engineer']
 
 [discovery]
