@@ -6511,6 +6511,10 @@
 "first_seen": "2026-11-01T18:50:49Z",
 "last_seen": "2026-12-25"
 },
+"himalayas:https://himalayas.app/companies/corvex/jobs/network-automation-engineer-gpu-cloud-infrastructure": {
+"first_seen": "2026-12-25T19:39:47Z",
+"last_seen": "2026-12-25"
+},
 "himalayas:https://himalayas.app/companies/cotiviti/jobs/senior-operations-engineer-edi-developer-kubernetes": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-23"
@@ -6585,6 +6589,10 @@
 },
 "himalayas:https://himalayas.app/companies/crowdstrike/jobs/sr-platform-engineer-kubernetes": {
 "first_seen": "2026-11-05T21:03:30Z",
+"last_seen": "2026-12-25"
+},
+"himalayas:https://himalayas.app/companies/crowdstrike/jobs/sr-principal-engineer-agentic-ai-platform": {
+"first_seen": "2026-12-25T19:39:47Z",
 "last_seen": "2026-12-25"
 },
 "himalayas:https://himalayas.app/companies/crowdstrike/jobs/sr-software-engineer-infrastructure": {
@@ -7689,7 +7697,7 @@
 },
 "himalayas:https://himalayas.app/companies/ivanti/jobs/senior-site-reliability-engineer-sat-wed-night-shift": {
 "first_seen": "2026-10-26T05:40:51Z",
-"last_seen": "2026-12-24"
+"last_seen": "2026-12-25"
 },
 "himalayas:https://himalayas.app/companies/ivanti/jobs/senior-site-reliability-engineer-tu-sat-night-shift": {
 "first_seen": "2026-10-26T05:40:51Z",
@@ -7965,6 +7973,10 @@
 },
 "himalayas:https://himalayas.app/companies/lemon-io/jobs/infrastructure-security-engineer": {
 "first_seen": "2026-12-16T07:00:10Z",
+"last_seen": "2026-12-25"
+},
+"himalayas:https://himalayas.app/companies/lentech-inc/jobs/databricks-platform-engineer": {
+"first_seen": "2026-12-25T19:39:47Z",
 "last_seen": "2026-12-25"
 },
 "himalayas:https://himalayas.app/companies/leolabs/jobs/senior-site-reliability-engineer-sre-5421900163": {
@@ -8401,6 +8413,10 @@
 },
 "himalayas:https://himalayas.app/companies/moonlite/jobs/sr-site-reliability-engineer-sre-2917895824": {
 "first_seen": "2026-10-11T23:44:47Z",
+"last_seen": "2026-12-25"
+},
+"himalayas:https://himalayas.app/companies/moring-ai/jobs/ai-observability-engineer": {
+"first_seen": "2026-12-25T19:39:47Z",
 "last_seen": "2026-12-25"
 },
 "himalayas:https://himalayas.app/companies/moring-ai/jobs/senior-ai-platform-architect": {
@@ -9149,7 +9165,7 @@
 },
 "himalayas:https://himalayas.app/companies/prizepicks/jobs/machine-learning-platform-engineer": {
 "first_seen": "2026-10-26T05:40:51Z",
-"last_seen": "2026-12-24"
+"last_seen": "2026-12-25"
 },
 "himalayas:https://himalayas.app/companies/prizepicks/jobs/senior-infrastructure-engineer": {
 "first_seen": "2026-10-30T19:06:55Z",
@@ -9701,7 +9717,7 @@
 },
 "himalayas:https://himalayas.app/companies/soracom/jobs/customer-reliability-engineer": {
 "first_seen": "2026-10-26T05:40:51Z",
-"last_seen": "2026-12-24"
+"last_seen": "2026-12-25"
 },
 "himalayas:https://himalayas.app/companies/sosi/jobs/devops-engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -10113,7 +10129,7 @@
 },
 "himalayas:https://himalayas.app/companies/unisys/jobs/data-center-infrastructure-solution-leader": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-25"
 },
 "himalayas:https://himalayas.app/companies/unity/jobs/principal-infrastructure-security-engineer": {
 "first_seen": "2026-11-30T09:23:52Z",
@@ -10381,6 +10397,10 @@
 },
 "himalayas:https://himalayas.app/companies/warner-music-group/jobs/senior-software-engineer-backend-ai-platform-sureel-ai": {
 "first_seen": "2026-11-01T18:50:49Z",
+"last_seen": "2026-12-25"
+},
+"himalayas:https://himalayas.app/companies/washington-university-in-st-louis/jobs/hpc-research-facilitator-iii-washu-it": {
+"first_seen": "2026-12-25T19:39:47Z",
 "last_seen": "2026-12-25"
 },
 "himalayas:https://himalayas.app/companies/wellsaid-labs/jobs/senior-software-engineer-site-reliability-security": {
@@ -11033,6 +11053,14 @@
 },
 "jobicy:171167": {
 "first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-25"
+},
+"jobicy:171460": {
+"first_seen": "2026-12-25T19:39:47Z",
+"last_seen": "2026-12-25"
+},
+"jobicy:171516": {
+"first_seen": "2026-12-25T19:39:47Z",
 "last_seen": "2026-12-25"
 },
 "lever:zoox:17553007-7510-462d-b51f-be00606f7265": {
@@ -12177,6 +12205,10 @@
 },
 "oracle:eeho.fa.us2.oraclecloud.com:353878": {
 "first_seen": "2026-12-16T07:00:10Z",
+"last_seen": "2026-12-25"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:353980": {
+"first_seen": "2026-12-25T19:39:47Z",
 "last_seen": "2026-12-25"
 },
 "oracle:eeho.fa.us2.oraclecloud.com:353990": {
@@ -15191,6 +15223,10 @@
 "first_seen": "2026-11-01T18:50:49Z",
 "last_seen": "2026-12-25"
 },
+"role:corvex|network automation engineer gpu cloud infrastructure": {
+"first_seen": "2026-12-25T19:39:47Z",
+"last_seen": "2026-12-25"
+},
 "role:cotiviti|senior operations engineer edi developer kubernetes": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-11-23"
@@ -15277,6 +15313,10 @@
 },
 "role:crowdstrike|senior platform engineer kubernetes": {
 "first_seen": "2026-11-05T21:03:30Z",
+"last_seen": "2026-12-25"
+},
+"role:crowdstrike|senior principal engineer agentic ai platform": {
+"first_seen": "2026-12-25T19:39:47Z",
 "last_seen": "2026-12-25"
 },
 "role:crowdstrike|senior software engineer infrastructure": {
@@ -17585,7 +17625,7 @@
 },
 "role:ivanti|senior site reliability engineer sat wed night shift": {
 "first_seen": "2026-10-26T05:40:51Z",
-"last_seen": "2026-12-24"
+"last_seen": "2026-12-25"
 },
 "role:ivanti|senior site reliability engineer tu sat night shift": {
 "first_seen": "2026-10-26T05:40:51Z",
@@ -18082,6 +18122,10 @@
 "role:lemonio|senior devops engineer": {
 "first_seen": "2026-10-23T18:13:38Z",
 "last_seen": "2026-11-20"
+},
+"role:lentech|databricks platform engineer": {
+"first_seen": "2026-12-25T19:39:47Z",
+"last_seen": "2026-12-25"
 },
 "role:leolabs|senior site reliability engineer site reliability engineer": {
 "first_seen": "2026-10-12T06:49:27Z",
@@ -18789,6 +18833,10 @@
 },
 "role:moonlite|senior software engineer platform infrastructure": {
 "first_seen": "2026-10-11T23:44:47Z",
+"last_seen": "2026-12-25"
+},
+"role:moring|ai observability engineer": {
+"first_seen": "2026-12-25T19:39:47Z",
 "last_seen": "2026-12-25"
 },
 "role:moring|senior ai platform architect": {
@@ -21461,7 +21509,7 @@
 },
 "role:prizepicks|machine learning platform engineer": {
 "first_seen": "2026-10-26T05:40:51Z",
-"last_seen": "2026-12-24"
+"last_seen": "2026-12-25"
 },
 "role:prizepicks|senior infrastructure engineer": {
 "first_seen": "2026-10-30T19:06:55Z",
@@ -23077,7 +23125,7 @@
 },
 "role:soracom|customer reliability engineer": {
 "first_seen": "2026-10-26T05:40:51Z",
-"last_seen": "2026-12-24"
+"last_seen": "2026-12-25"
 },
 "role:sosi|devops engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -24057,7 +24105,7 @@
 },
 "role:unisys|data center and infrastructure solution leader": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-25"
 },
 "role:unisys|monitoring and observability us region software engineer": {
 "first_seen": "2026-12-23T19:51:58Z",
@@ -24353,6 +24401,10 @@
 },
 "role:warnermusicgroup|senior software engineer backend and ai platform sureel ai": {
 "first_seen": "2026-11-01T18:50:49Z",
+"last_seen": "2026-12-25"
+},
+"role:washingtonuniversityinstlouis|hpc research facilitator 3 washu it": {
+"first_seen": "2026-12-25T19:39:47Z",
 "last_seen": "2026-12-25"
 },
 "role:waymo|av compliance lead fleet and operator compliance": {
