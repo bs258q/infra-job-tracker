@@ -6907,6 +6907,10 @@
 "first_seen": "2026-10-13T20:11:39Z",
 "last_seen": "2026-12-26"
 },
+"himalayas:https://himalayas.app/companies/esimplicity/jobs/lead-platform-engineer": {
+"first_seen": "2026-12-26T18:43:48Z",
+"last_seen": "2026-12-26"
+},
 "himalayas:https://himalayas.app/companies/esimplicity/jobs/senior-site-reliability-engineer-4124018537": {
 "first_seen": "2026-12-05T08:47:45Z",
 "last_seen": "2026-12-14"
@@ -7417,7 +7421,7 @@
 },
 "himalayas:https://himalayas.app/companies/hexion-inc/jobs/reliability-engineer-us-remote-east-houston-tx-us": {
 "first_seen": "2026-11-25T23:07:06Z",
-"last_seen": "2026-12-25"
+"last_seen": "2026-12-26"
 },
 "himalayas:https://himalayas.app/companies/hexion-inc/jobs/reliability-engineer-us-remote-west-springfield-or-us": {
 "first_seen": "2026-11-18T21:52:59Z",
@@ -7898,6 +7902,10 @@
 "himalayas:https://himalayas.app/companies/leidos/jobs/cryptography-security-infrastructure-engineer-mid-level": {
 "first_seen": "2026-11-24T10:43:10Z",
 "last_seen": "2026-12-19"
+},
+"himalayas:https://himalayas.app/companies/leidos/jobs/devsecops-infrastructure-automation-engineer-senior": {
+"first_seen": "2026-12-26T18:43:48Z",
+"last_seen": "2026-12-26"
 },
 "himalayas:https://himalayas.app/companies/leidos/jobs/infrastructure-vulnerability-remediation-engineer-mid": {
 "first_seen": "2026-11-27T22:39:44Z",
@@ -8753,6 +8761,10 @@
 },
 "himalayas:https://himalayas.app/companies/oneforma/jobs/research-scientist-llm-evaluation-post-training": {
 "first_seen": "2026-10-11T23:44:47Z",
+"last_seen": "2026-12-26"
+},
+"himalayas:https://himalayas.app/companies/oneview-commerce/jobs/technical-product-owner-devops-platform-us": {
+"first_seen": "2026-12-26T18:43:48Z",
 "last_seen": "2026-12-26"
 },
 "himalayas:https://himalayas.app/companies/onterris/jobs/strategic-growth-lead-critical-digital-infrastructure": {
@@ -11001,6 +11013,10 @@
 },
 "jobicy:171649": {
 "first_seen": "2026-12-26T06:57:00Z",
+"last_seen": "2026-12-26"
+},
+"jobicy:171865": {
+"first_seen": "2026-12-26T18:43:48Z",
 "last_seen": "2026-12-26"
 },
 "lever:zoox:17553007-7510-462d-b51f-be00606f7265": {
@@ -14185,7 +14201,7 @@
 },
 "role:canonical|system software engineer gcc llvm compiler tooling and ecosystem": {
 "first_seen": "2026-11-24T23:32:58Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-12-26"
 },
 "role:capitalgroup|senior platform engineer lead": {
 "first_seen": "2026-11-01T07:04:38Z",
@@ -16067,6 +16083,10 @@
 "first_seen": "2026-10-13T20:11:39Z",
 "last_seen": "2026-12-26"
 },
+"role:esimplicity|lead platform engineer": {
+"first_seen": "2026-12-26T18:43:48Z",
+"last_seen": "2026-12-26"
+},
 "role:esimplicity|senior site reliability engineer": {
 "first_seen": "2026-12-05T08:47:45Z",
 "last_seen": "2026-12-26"
@@ -17133,7 +17153,7 @@
 },
 "role:hexion|reliability engineer us remote east": {
 "first_seen": "2026-11-25T23:07:06Z",
-"last_seen": "2026-12-25"
+"last_seen": "2026-12-26"
 },
 "role:hiddenlayer|platform engineer": {
 "first_seen": "2026-10-18T05:21:21Z",
@@ -17986,6 +18006,10 @@
 "role:leidos|cryptography and security infrastructure engineer mid level": {
 "first_seen": "2026-11-24T10:43:10Z",
 "last_seen": "2026-12-19"
+},
+"role:leidos|devsecops infrastructure automation engineer senior": {
+"first_seen": "2026-12-26T18:43:48Z",
+"last_seen": "2026-12-26"
 },
 "role:leidos|infrastructure vulnerability remediation engineer mid": {
 "first_seen": "2026-11-27T22:39:44Z",
@@ -20097,6 +20121,10 @@
 },
 "role:oneforma|research scientist llm evaluation and post training": {
 "first_seen": "2026-10-11T23:44:47Z",
+"last_seen": "2026-12-26"
+},
+"role:oneviewcommerce|# technical product owner devops platform": {
+"first_seen": "2026-12-26T18:43:48Z",
 "last_seen": "2026-12-26"
 },
 "role:onterris|strategic growth lead critical and digital infrastructure": {
