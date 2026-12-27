@@ -863,6 +863,10 @@
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-27"
 },
+"ashby:clickhouse:bce68475-1f05-4e12-93b9-913bc16fc74d": {
+"first_seen": "2026-12-27T18:47:42Z",
+"last_seen": "2026-12-27"
+},
 "ashby:clickhouse:cad55156-d34b-4071-9c0f-c730a1d09d55": {
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-27"
@@ -7119,6 +7123,10 @@
 "first_seen": "2026-11-29T21:44:59Z",
 "last_seen": "2026-12-08"
 },
+"himalayas:https://himalayas.app/companies/general-dynamics-information-technology/jobs/aws-databricks-platform-engineer": {
+"first_seen": "2026-12-27T18:47:42Z",
+"last_seen": "2026-12-27"
+},
 "himalayas:https://himalayas.app/companies/general-dynamics-information-technology/jobs/cloud-infrastructure-engineer": {
 "first_seen": "2026-11-14T19:07:00Z",
 "last_seen": "2026-11-18"
@@ -7246,6 +7254,10 @@
 "himalayas:https://himalayas.app/companies/gormat/jobs/cloud-platform-engineer-3": {
 "first_seen": "2026-12-08T11:33:58Z",
 "last_seen": "2026-12-18"
+},
+"himalayas:https://himalayas.app/companies/gormat/jobs/cloud-platform-engineer-3-6275651516": {
+"first_seen": "2026-12-27T18:47:42Z",
+"last_seen": "2026-12-27"
 },
 "himalayas:https://himalayas.app/companies/gradle/jobs/senior-site-reliability-engineer": {
 "first_seen": "2026-11-01T07:04:38Z",
@@ -8605,6 +8617,10 @@
 },
 "himalayas:https://himalayas.app/companies/nvidia/jobs/senior-software-engineer-platform-engineering-eda-infrastructure": {
 "first_seen": "2026-12-24T19:52:47Z",
+"last_seen": "2026-12-27"
+},
+"himalayas:https://himalayas.app/companies/nvidia/jobs/senior-software-engineer-system-validation-eda-infrastructure": {
+"first_seen": "2026-12-27T18:47:42Z",
 "last_seen": "2026-12-27"
 },
 "himalayas:https://himalayas.app/companies/nvidia/jobs/senior-storage-production-engineer-dgx-cloud": {
@@ -10109,7 +10125,7 @@
 },
 "himalayas:https://himalayas.app/companies/veltris/jobs/ai-platform-engineer-gen-ai": {
 "first_seen": "2026-10-27T19:19:54Z",
-"last_seen": "2026-12-26"
+"last_seen": "2026-12-27"
 },
 "himalayas:https://himalayas.app/companies/verantos/jobs/senior-platform-engineer": {
 "first_seen": "2026-10-17T05:15:14Z",
@@ -10925,6 +10941,14 @@
 },
 "jobicy:172050": {
 "first_seen": "2026-12-27T06:47:41Z",
+"last_seen": "2026-12-27"
+},
+"jobicy:172131": {
+"first_seen": "2026-12-27T18:47:42Z",
+"last_seen": "2026-12-27"
+},
+"jobicy:172195": {
+"first_seen": "2026-12-27T18:47:42Z",
 "last_seen": "2026-12-27"
 },
 "lever:zoox:17553007-7510-462d-b51f-be00606f7265": {
@@ -11825,7 +11849,7 @@
 },
 "oracle:eeho.fa.us2.oraclecloud.com:352065": {
 "first_seen": "2026-12-12T07:02:47Z",
-"last_seen": "2026-12-26"
+"last_seen": "2026-12-27"
 },
 "oracle:eeho.fa.us2.oraclecloud.com:352066": {
 "first_seen": "2026-12-12T07:02:47Z",
@@ -14595,6 +14619,10 @@
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-27"
 },
+"role:clickhouse|senior cloud platform engineer control plane": {
+"first_seen": "2026-12-27T18:47:42Z",
+"last_seen": "2026-12-27"
+},
 "role:clickhouse|senior cloud software engineer observability platform": {
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-27"
@@ -16555,6 +16583,10 @@
 "first_seen": "2026-11-24T10:43:10Z",
 "last_seen": "2026-12-02"
 },
+"role:generaldynamicsinformation|aws databricks platform engineer": {
+"first_seen": "2026-12-27T18:47:42Z",
+"last_seen": "2026-12-27"
+},
 "role:generaldynamicsinformation|cloud infrastructure engineer": {
 "first_seen": "2026-11-14T19:07:00Z",
 "last_seen": "2026-11-18"
@@ -16817,7 +16849,7 @@
 },
 "role:gormat|cloud platform engineer 3": {
 "first_seen": "2026-12-08T11:33:58Z",
-"last_seen": "2026-12-18"
+"last_seen": "2026-12-27"
 },
 "role:govsignals|platform engineer": {
 "first_seen": "2026-12-05T21:54:44Z",
@@ -18157,7 +18189,7 @@
 },
 "role:makai|senior azure platform devops engineer": {
 "first_seen": "2026-11-24T01:39:02Z",
-"last_seen": "2026-11-27"
+"last_seen": "2026-12-27"
 },
 "role:makerble|devops volunteer": {
 "first_seen": "2026-10-17T05:15:14Z",
@@ -19717,7 +19749,7 @@
 },
 "role:nvidia|senior software engineer system validation eda infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-27"
 },
 "role:nvidia|senior software engineer virtualization and linux kernel": {
 "first_seen": "2026-10-23T05:39:16Z",
@@ -22423,6 +22455,10 @@
 "first_seen": "2026-12-04T21:59:45Z",
 "last_seen": "2026-12-06"
 },
+"role:serverobotics|senior site reliability engineer": {
+"first_seen": "2026-12-27T18:47:42Z",
+"last_seen": "2026-12-27"
+},
 "role:servicenow|agentic search infrastructure engineer moveworks": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-02"
@@ -23897,7 +23933,7 @@
 },
 "role:veltris|ai platform engineer gen ai": {
 "first_seen": "2026-10-27T19:19:54Z",
-"last_seen": "2026-12-26"
+"last_seen": "2026-12-27"
 },
 "role:verantos|senior platform engineer": {
 "first_seen": "2026-10-17T05:15:14Z",
