@@ -933,7 +933,7 @@
 },
 "himalayas:https://himalayas.app/companies/momsmeals/jobs/manager-software-engineering-salesforce-engineering": {
 "first_seen": "2026-10-28T19:29:36Z",
-"last_seen": "2026-12-27"
+"last_seen": "2026-12-28"
 },
 "himalayas:https://himalayas.app/companies/mozilla/jobs/staff-application-engineer-salesforce": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -2035,6 +2035,10 @@
 "first_seen": "2026-12-24T07:04:18Z",
 "last_seen": "2026-12-28"
 },
+"role:cognizant|mulesoft tech lead": {
+"first_seen": "2026-12-28T23:46:25Z",
+"last_seen": "2026-12-28"
+},
 "role:cognizant|oracle apex developer and platform support specialist": {
 "first_seen": "2026-11-15T07:35:16Z",
 "last_seen": "2026-11-30"
@@ -2769,7 +2773,7 @@
 },
 "role:momsmeals|manager software engineering salesforce engineering": {
 "first_seen": "2026-10-28T19:29:36Z",
-"last_seen": "2026-12-27"
+"last_seen": "2026-12-28"
 },
 "role:mongodb|salesforce engineer 3 fedramp": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -3933,6 +3937,10 @@
 },
 "xmlfeed:careers.cognizant.com:00071763281": {
 "first_seen": "2026-12-19T05:59:26Z",
+"last_seen": "2026-12-28"
+},
+"xmlfeed:careers.cognizant.com:00071766341": {
+"first_seen": "2026-12-28T23:46:25Z",
 "last_seen": "2026-12-28"
 },
 "xmlfeed:careers.cognizant.com:00071783691": {
