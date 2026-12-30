@@ -145,7 +145,7 @@
 },
 "amazon:10523909": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-30"
 },
 "amazon:10523913": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -1687,12 +1687,20 @@
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-30"
 },
+"ashby:liquid-ai:2a3d0db8-e6d3-4f1d-98a3-eb7a8cd4920e": {
+"first_seen": "2026-12-30T20:38:42Z",
+"last_seen": "2026-12-30"
+},
 "ashby:liquid-ai:3914c96f-0fbe-4bae-92fa-5a98f9a927f1": {
 "first_seen": "2026-12-13T14:04:24Z",
 "last_seen": "2026-12-30"
 },
 "ashby:liquid-ai:a25b97f4-02ee-4453-a2e1-f8d5cfe2c4b4": {
 "first_seen": "2026-10-11T23:44:47Z",
+"last_seen": "2026-12-30"
+},
+"ashby:liquid-ai:a596c7da-bfbe-4d6e-a469-dc346c977738": {
+"first_seen": "2026-12-30T20:38:42Z",
 "last_seen": "2026-12-30"
 },
 "ashby:liquid-ai:a9f4af46-7714-4ec4-8a74-eb1c903aa5f5": {
@@ -5121,7 +5129,7 @@
 },
 "himalayas:https://himalayas.app/companies/15five/jobs/senior-ai-platform-engineer": {
 "first_seen": "2026-12-29T07:52:53Z",
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "himalayas:https://himalayas.app/companies/3cloud/jobs/senior-consultant-data-platforms-architecture-9160361106": {
 "first_seen": "2026-11-18T08:13:05Z",
@@ -5445,7 +5453,7 @@
 },
 "himalayas:https://himalayas.app/companies/alphasense/jobs/principal-engineer-data-platform": {
 "first_seen": "2026-10-31T06:32:23Z",
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "himalayas:https://himalayas.app/companies/alphasense/jobs/principal-software-engineer-financial-data-platform-gensearch-agent": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -5577,7 +5585,7 @@
 },
 "himalayas:https://himalayas.app/companies/armada/jobs/infrastructure-lead-dod-dow": {
 "first_seen": "2026-10-28T06:32:39Z",
-"last_seen": "2026-12-18"
+"last_seen": "2026-12-30"
 },
 "himalayas:https://himalayas.app/companies/arthrex/jobs/engineer-sr-i-product-security-ai-platform-engineer-remote-us-remote": {
 "first_seen": "2026-11-22T20:44:48Z",
@@ -5633,7 +5641,7 @@
 },
 "himalayas:https://himalayas.app/companies/avaya/jobs/principal-agentic-ai-platform-engineer-virtual-us": {
 "first_seen": "2026-12-29T07:52:53Z",
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "himalayas:https://himalayas.app/companies/avaya/jobs/principal-ai-platform-engineer-virtual-us": {
 "first_seen": "2026-11-12T08:01:44Z",
@@ -6677,7 +6685,7 @@
 },
 "himalayas:https://himalayas.app/companies/eisai/jobs/assoc-dir-market-access-account-mgmt-training": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "himalayas:https://himalayas.app/companies/elb-learning/jobs/training-operations-sme": {
 "first_seen": "2026-12-04T01:46:48Z",
@@ -6763,6 +6771,10 @@
 "first_seen": "2026-11-18T08:13:05Z",
 "last_seen": "2026-12-30"
 },
+"himalayas:https://himalayas.app/companies/eon-io/jobs/software-engineer-gtm-ai-systems": {
+"first_seen": "2026-12-30T20:38:42Z",
+"last_seen": "2026-12-30"
+},
 "himalayas:https://himalayas.app/companies/epistemix/jobs/infrastructure-architect": {
 "first_seen": "2026-10-16T05:20:42Z",
 "last_seen": "2026-12-14"
@@ -6801,7 +6813,7 @@
 },
 "himalayas:https://himalayas.app/companies/excyl-inc/jobs/sr-devops-engineer": {
 "first_seen": "2026-11-01T18:50:49Z",
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "himalayas:https://himalayas.app/companies/exemplar-companies/jobs/ai-platform-developer-3150660890": {
 "first_seen": "2026-11-18T21:52:59Z",
@@ -7385,7 +7397,7 @@
 },
 "himalayas:https://himalayas.app/companies/ibility/jobs/training-solution-consultant": {
 "first_seen": "2026-10-31T18:20:53Z",
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "himalayas:https://himalayas.app/companies/icf/jobs/senior-devops-engineer-remote-6520453599": {
 "first_seen": "2026-10-25T05:35:02Z",
@@ -8569,7 +8581,7 @@
 },
 "himalayas:https://himalayas.app/companies/nvs-consulting/jobs/sr-infrastructure-cloud-engineer": {
 "first_seen": "2026-10-31T06:32:23Z",
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "himalayas:https://himalayas.app/companies/och-technologies-llc/jobs/senior-devops-engineer": {
 "first_seen": "2026-12-06T21:48:50Z",
@@ -8849,6 +8861,14 @@
 },
 "himalayas:https://himalayas.app/companies/plutus21/jobs/platform-engineer": {
 "first_seen": "2026-12-20T05:52:41Z",
+"last_seen": "2026-12-30"
+},
+"himalayas:https://himalayas.app/companies/point-c/jobs/cloud-infrastructure-telephony-engineer": {
+"first_seen": "2026-12-30T20:38:42Z",
+"last_seen": "2026-12-30"
+},
+"himalayas:https://himalayas.app/companies/point-c/jobs/senior-cloud-infrastructure-engineer-azure-aws": {
+"first_seen": "2026-12-30T20:38:42Z",
 "last_seen": "2026-12-30"
 },
 "himalayas:https://himalayas.app/companies/pointclickcare/jobs/int-database-reliability-engineer-dbre-7191830417": {
@@ -9513,7 +9533,7 @@
 },
 "himalayas:https://himalayas.app/companies/sparkhound/jobs/aws-platform-engineer-tier-2": {
 "first_seen": "2026-12-29T07:52:53Z",
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "himalayas:https://himalayas.app/companies/sparq/jobs/senior-azure-devops-engineer": {
 "first_seen": "2026-12-29T07:52:53Z",
@@ -9553,6 +9573,10 @@
 },
 "himalayas:https://himalayas.app/companies/sporty-group/jobs/database-reliability-engineer": {
 "first_seen": "2026-12-16T22:10:00Z",
+"last_seen": "2026-12-30"
+},
+"himalayas:https://himalayas.app/companies/spry-methods/jobs/senior-systems-administrator-data-platform-sme": {
+"first_seen": "2026-12-30T20:38:42Z",
 "last_seen": "2026-12-30"
 },
 "himalayas:https://himalayas.app/companies/ss-c-technologies/jobs/senior-data-platform-engineer": {
@@ -9713,6 +9737,10 @@
 },
 "himalayas:https://himalayas.app/companies/techstarsgroup/jobs/senior-platform-engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
+"last_seen": "2026-12-30"
+},
+"himalayas:https://himalayas.app/companies/telnyx/jobs/network-platform-engineer": {
+"first_seen": "2026-12-30T20:38:42Z",
 "last_seen": "2026-12-30"
 },
 "himalayas:https://himalayas.app/companies/telus-digital/jobs/rsi-training-ready-made-dataset-expert": {
@@ -10887,6 +10915,14 @@
 "first_seen": "2026-12-30T07:34:27Z",
 "last_seen": "2026-12-30"
 },
+"jobicy:173484": {
+"first_seen": "2026-12-30T20:38:42Z",
+"last_seen": "2026-12-30"
+},
+"jobicy:173514": {
+"first_seen": "2026-12-30T20:38:42Z",
+"last_seen": "2026-12-30"
+},
 "lever:zoox:17553007-7510-462d-b51f-be00606f7265": {
 "first_seen": "2026-12-04T01:46:48Z",
 "last_seen": "2026-12-30"
@@ -11461,6 +11497,10 @@
 },
 "oracle:eeho.fa.us2.oraclecloud.com:347901": {
 "first_seen": "2026-10-20T05:36:42Z",
+"last_seen": "2026-12-30"
+},
+"oracle:eeho.fa.us2.oraclecloud.com:347953": {
+"first_seen": "2026-12-30T20:38:42Z",
 "last_seen": "2026-12-30"
 },
 "oracle:eeho.fa.us2.oraclecloud.com:348011": {
@@ -12231,9 +12271,13 @@
 "first_seen": "2026-12-29T21:08:46Z",
 "last_seen": "2026-12-30"
 },
+"remoteok:1139576": {
+"first_seen": "2026-12-30T20:38:42Z",
+"last_seen": "2026-12-30"
+},
 "role:15five|senior ai platform engineer": {
 "first_seen": "2026-12-29T07:52:53Z",
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "role:1password|developer device trust reliability": {
 "first_seen": "2026-12-12T15:17:19Z",
@@ -12641,7 +12685,7 @@
 },
 "role:alphasense|principal engineer data platform": {
 "first_seen": "2026-10-31T06:32:23Z",
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "role:alphasense|principal software engineer financial data platform and gensearch agent": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -13345,7 +13389,7 @@
 },
 "role:armada|infrastructure lead dod dow": {
 "first_seen": "2026-10-28T06:32:39Z",
-"last_seen": "2026-12-18"
+"last_seen": "2026-12-30"
 },
 "role:arthrex|engineer senior i product security ai platform engineer remote": {
 "first_seen": "2026-11-22T20:44:48Z",
@@ -13405,7 +13449,7 @@
 },
 "role:avaya|principal agentic ai platform engineer": {
 "first_seen": "2026-12-29T07:52:53Z",
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "role:avaya|principal ai platform engineer": {
 "first_seen": "2026-11-12T08:01:44Z",
@@ -15625,7 +15669,7 @@
 },
 "role:eisai|assoc dir market access and account mgmt training": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "role:elastic|principal java engineer distributed systems serverless elasticsearch": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -15787,6 +15831,10 @@
 "first_seen": "2026-11-18T08:13:05Z",
 "last_seen": "2026-12-30"
 },
+"role:eon|software engineer gtm ai systems": {
+"first_seen": "2026-12-30T20:38:42Z",
+"last_seen": "2026-12-30"
+},
 "role:epamsystems|senior devops engineer": {
 "first_seen": "2026-11-16T23:19:52Z",
 "last_seen": "2026-12-16"
@@ -15913,7 +15961,7 @@
 },
 "role:excyl|senior devops engineer": {
 "first_seen": "2026-11-01T18:50:49Z",
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "role:exemplarcompanies|ai platform developer": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -17037,7 +17085,7 @@
 },
 "role:ibility|training solution consultant": {
 "first_seen": "2026-10-31T18:20:53Z",
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "role:icf|senior devops engineer remote": {
 "first_seen": "2026-10-25T05:35:02Z",
@@ -17771,6 +17819,10 @@
 "first_seen": "2026-12-10T15:01:05Z",
 "last_seen": "2026-12-30"
 },
+"role:life360|senior staff ai security engineer ai platform ai native": {
+"first_seen": "2026-12-30T20:38:42Z",
+"last_seen": "2026-12-30"
+},
 "role:life360|staff ai platform engineer": {
 "first_seen": "2026-11-12T08:01:44Z",
 "last_seen": "2026-12-30"
@@ -17857,6 +17909,14 @@
 },
 "role:lilasciences|staff engineer data platform": {
 "first_seen": "2026-10-11T23:44:47Z",
+"last_seen": "2026-12-30"
+},
+"role:liquid|member of technical staff compute infrastructure and security": {
+"first_seen": "2026-12-30T20:38:42Z",
+"last_seen": "2026-12-30"
+},
+"role:liquid|member of technical staff distributed machine learning systems and algorithms": {
+"first_seen": "2026-12-30T20:38:42Z",
 "last_seen": "2026-12-30"
 },
 "role:liquid|member of technical staff distributed training": {
@@ -19529,7 +19589,7 @@
 },
 "role:nvidia|senior software engineer distributed systems engineer eda infrastructure": {
 "first_seen": "2026-10-11T22:20:38Z",
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-30"
 },
 "role:nvidia|senior software engineer distributed systems engineering dgx cloud": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -19713,7 +19773,7 @@
 },
 "role:nvsconsulting|senior infrastructure cloud engineer": {
 "first_seen": "2026-10-31T06:32:23Z",
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "role:och|senior devops engineer": {
 "first_seen": "2026-12-06T21:48:50Z",
@@ -20883,6 +20943,14 @@
 "first_seen": "2026-10-21T18:31:58Z",
 "last_seen": "2026-11-20"
 },
+"role:pointc|cloud infrastructure and telephony engineer": {
+"first_seen": "2026-12-30T20:38:42Z",
+"last_seen": "2026-12-30"
+},
+"role:pointc|senior cloud infrastructure engineer azure and aws": {
+"first_seen": "2026-12-30T20:38:42Z",
+"last_seen": "2026-12-30"
+},
 "role:polar|platform engineering": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-18"
@@ -21091,9 +21159,13 @@
 "first_seen": "2026-12-01T16:56:42Z",
 "last_seen": "2026-12-30"
 },
+"role:proxifyab|senior data engineer pyspark and cloud data platforms": {
+"first_seen": "2026-12-30T20:38:42Z",
+"last_seen": "2026-12-30"
+},
 "role:proxifyab|senior devops engineer azure": {
 "first_seen": "2026-10-19T19:46:42Z",
-"last_seen": "2026-11-24"
+"last_seen": "2026-12-30"
 },
 "role:ptc|senior technical training engineer onshape": {
 "first_seen": "2026-12-04T01:46:48Z",
@@ -22785,7 +22857,7 @@
 },
 "role:sparkhound|aws platform engineer tier 2": {
 "first_seen": "2026-12-29T07:52:53Z",
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "role:sparq|senior azure devops engineer": {
 "first_seen": "2026-12-29T07:52:53Z",
@@ -22818,6 +22890,10 @@
 "role:spotify|backend engineer data infrastructure": {
 "first_seen": "2026-12-03T16:29:48Z",
 "last_seen": "2026-12-10"
+},
+"role:sprymethods|senior systems administrator data platform sme": {
+"first_seen": "2026-12-30T20:38:42Z",
+"last_seen": "2026-12-30"
 },
 "role:ssandc|senior data platform engineer": {
 "first_seen": "2026-11-24T23:32:58Z",
@@ -23081,6 +23157,10 @@
 },
 "role:teleport|staff backend engineer infrastructure access": {
 "first_seen": "2026-12-26T06:57:00Z",
+"last_seen": "2026-12-30"
+},
+"role:telnyx|network platform engineer": {
+"first_seen": "2026-12-30T20:38:42Z",
 "last_seen": "2026-12-30"
 },
 "role:telusdigital|rsi training and ready made dataset expert": {
@@ -24907,9 +24987,17 @@
 "first_seen": "2026-12-05T08:47:45Z",
 "last_seen": "2026-12-19"
 },
+"weworkremotely:proxify-ab-senior-data-engineer-pyspark-cloud-data-platforms?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs": {
+"first_seen": "2026-12-30T20:38:42Z",
+"last_seen": "2026-12-30"
+},
 "weworkremotely:proxify-ab-senior-devops-engineer-azure-10": {
 "first_seen": "2026-11-24T10:43:10Z",
 "last_seen": "2026-11-24"
+},
+"weworkremotely:proxify-ab-senior-devops-engineer-azure-11?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+"first_seen": "2026-12-30T20:38:42Z",
+"last_seen": "2026-12-30"
 },
 "weworkremotely:red-hat-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
 "first_seen": "2026-12-21T22:02:05Z",

@@ -837,7 +837,7 @@
 },
 "himalayas:https://himalayas.app/companies/koniag-government-services/jobs/senior-salesforce-marketing-cloud-architect": {
 "first_seen": "2026-11-20T21:55:12Z",
-"last_seen": "2026-12-23"
+"last_seen": "2026-12-30"
 },
 "himalayas:https://himalayas.app/companies/koniag-government-services/jobs/senior-salesforce-platform-engineer": {
 "first_seen": "2026-10-21T18:35:34Z",
@@ -1139,6 +1139,10 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-30"
 },
+"himalayas:https://himalayas.app/companies/ryz-labs/jobs/integration-architect-mulesoft-anypoint-oracle-integration-cloud-oic-boomi": {
+"first_seen": "2026-12-30T20:40:07Z",
+"last_seen": "2026-12-30"
+},
 "himalayas:https://himalayas.app/companies/salesforce/jobs/mulesoft-integration-senior-architect-missionforce": {
 "first_seen": "2026-12-24T19:53:53Z",
 "last_seen": "2026-12-30"
@@ -1329,6 +1333,14 @@
 },
 "himalayas:https://himalayas.app/companies/vistex/jobs/salesforce-architect": {
 "first_seen": "2026-10-11T22:45:08Z",
+"last_seen": "2026-12-30"
+},
+"himalayas:https://himalayas.app/companies/vivsoft-technologies/jobs/junior-salesforce-developer": {
+"first_seen": "2026-12-30T20:40:07Z",
+"last_seen": "2026-12-30"
+},
+"himalayas:https://himalayas.app/companies/vivsoft-technologies/jobs/salesforce-administrator": {
+"first_seen": "2026-12-30T20:40:07Z",
 "last_seen": "2026-12-30"
 },
 "himalayas:https://himalayas.app/companies/vivsoft-technologies/jobs/salesforce-developer": {
@@ -2681,7 +2693,7 @@
 },
 "role:koniaggovernmentservices|senior salesforce marketing cloud architect": {
 "first_seen": "2026-11-20T21:55:12Z",
-"last_seen": "2026-12-23"
+"last_seen": "2026-12-30"
 },
 "role:koniaggovernmentservices|senior salesforce platform engineer": {
 "first_seen": "2026-10-21T18:35:34Z",
@@ -3143,6 +3155,10 @@
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-30"
 },
+"role:ryz|integration architect mulesoft anypoint oracle integration cloud oic boomi": {
+"first_seen": "2026-12-30T20:40:07Z",
+"last_seen": "2026-12-30"
+},
 "role:salesforce|consumption lead data foundation mulesoft + informatica": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-24"
@@ -3457,6 +3473,14 @@
 },
 "role:vistex|salesforce architect": {
 "first_seen": "2026-10-11T22:45:08Z",
+"last_seen": "2026-12-30"
+},
+"role:vivsoft|junior salesforce developer": {
+"first_seen": "2026-12-30T20:40:07Z",
+"last_seen": "2026-12-30"
+},
+"role:vivsoft|salesforce administrator": {
+"first_seen": "2026-12-30T20:40:07Z",
 "last_seen": "2026-12-30"
 },
 "role:vivsoft|salesforce developer": {
