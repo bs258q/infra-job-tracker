@@ -5695,6 +5695,10 @@
 "first_seen": "2026-11-04T07:12:43Z",
 "last_seen": "2026-12-28"
 },
+"himalayas:https://himalayas.app/companies/bakertilly/jobs/sr-systems-engineer-ai-platforms": {
+"first_seen": "2026-12-31T20:51:49Z",
+"last_seen": "2026-12-31"
+},
 "himalayas:https://himalayas.app/companies/baldwin-risk-partners-llc/jobs/sr-platform-engineer": {
 "first_seen": "2026-12-12T07:02:47Z",
 "last_seen": "2026-12-19"
@@ -6093,7 +6097,7 @@
 },
 "himalayas:https://himalayas.app/companies/capital-technology-group/jobs/sr-platform-engineer-lead": {
 "first_seen": "2026-11-01T07:04:38Z",
-"last_seen": "2026-12-30"
+"last_seen": "2026-12-31"
 },
 "himalayas:https://himalayas.app/companies/cdw/jobs/ai-infrastructure-consulting-engineer-converged-compute-storage": {
 "first_seen": "2026-10-23T18:13:38Z",
@@ -7173,7 +7177,7 @@
 },
 "himalayas:https://himalayas.app/companies/gradle/jobs/senior-site-reliability-engineer": {
 "first_seen": "2026-11-01T07:04:38Z",
-"last_seen": "2026-12-30"
+"last_seen": "2026-12-31"
 },
 "himalayas:https://himalayas.app/companies/granicus/jobs/senior-site-reliability-engineer-aws-ai-ml-apm": {
 "first_seen": "2026-11-27T09:25:50Z",
@@ -7381,6 +7385,10 @@
 },
 "himalayas:https://himalayas.app/companies/huntridge-labs-llc/jobs/kubernetes-admin-engineer": {
 "first_seen": "2026-11-15T07:31:10Z",
+"last_seen": "2026-12-31"
+},
+"himalayas:https://himalayas.app/companies/hupo/jobs/staff-platform-engineer": {
+"first_seen": "2026-12-31T20:51:49Z",
 "last_seen": "2026-12-31"
 },
 "himalayas:https://himalayas.app/companies/huzzle/jobs/senior-devops-engineer-9262563092": {
@@ -9533,7 +9541,7 @@
 },
 "himalayas:https://himalayas.app/companies/sparq/jobs/senior-azure-devops-engineer": {
 "first_seen": "2026-12-29T07:52:53Z",
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-31"
 },
 "himalayas:https://himalayas.app/companies/spear-ai/jobs/horizon-infrastructure-engineer-senior": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -10213,6 +10221,10 @@
 },
 "himalayas:https://himalayas.app/companies/wintermeyer-ventures/jobs/senior-software-engineer-infrastructure": {
 "first_seen": "2026-12-31T07:37:10Z",
+"last_seen": "2026-12-31"
+},
+"himalayas:https://himalayas.app/companies/wintermeyer-ventures/jobs/staff-software-engineer-infrastructure": {
+"first_seen": "2026-12-31T20:51:49Z",
 "last_seen": "2026-12-31"
 },
 "himalayas:https://himalayas.app/companies/wix/jobs/site-reliability-engineer-deviantart": {
@@ -10933,6 +10945,14 @@
 },
 "jobicy:173707": {
 "first_seen": "2026-12-31T07:37:10Z",
+"last_seen": "2026-12-31"
+},
+"jobicy:173746": {
+"first_seen": "2026-12-31T20:51:49Z",
+"last_seen": "2026-12-31"
+},
+"jobicy:173773": {
+"first_seen": "2026-12-31T20:51:49Z",
 "last_seen": "2026-12-31"
 },
 "lever:zoox:17553007-7510-462d-b51f-be00606f7265": {
@@ -11717,11 +11737,11 @@
 },
 "oracle:eeho.fa.us2.oraclecloud.com:350922": {
 "first_seen": "2026-12-01T04:37:50Z",
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-31"
 },
 "oracle:eeho.fa.us2.oraclecloud.com:350923": {
 "first_seen": "2026-12-01T04:37:50Z",
-"last_seen": "2026-12-02"
+"last_seen": "2026-12-31"
 },
 "oracle:eeho.fa.us2.oraclecloud.com:350980": {
 "first_seen": "2026-11-19T22:08:10Z",
@@ -12289,6 +12309,10 @@
 },
 "remoteok:1139576": {
 "first_seen": "2026-12-30T20:38:42Z",
+"last_seen": "2026-12-31"
+},
+"remoteok:1139601": {
+"first_seen": "2026-12-31T20:51:49Z",
 "last_seen": "2026-12-31"
 },
 "role:15five|senior ai platform engineer": {
@@ -13521,7 +13545,7 @@
 },
 "role:bakertilly|senior systems engineer ai platforms": {
 "first_seen": "2026-11-04T07:12:43Z",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-31"
 },
 "role:baldwinriskpartners|senior platform engineer": {
 "first_seen": "2026-12-12T07:02:47Z",
@@ -14065,7 +14089,7 @@
 },
 "role:capitalgroup|senior platform engineer lead": {
 "first_seen": "2026-11-01T07:04:38Z",
-"last_seen": "2026-12-30"
+"last_seen": "2026-12-31"
 },
 "role:capitalonenationalassociation|senior staff ai engineer agentic ai platform remote eligible": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -16745,7 +16769,7 @@
 },
 "role:gradle|senior site reliability engineer": {
 "first_seen": "2026-11-01T07:04:38Z",
-"last_seen": "2026-12-30"
+"last_seen": "2026-12-31"
 },
 "role:grafana|senior fullstack engineer grafana cloud observability us": {
 "first_seen": "2026-10-11T22:20:38Z",
@@ -17093,6 +17117,10 @@
 },
 "role:huntridge|kubernetes admin engineer": {
 "first_seen": "2026-11-15T07:31:10Z",
+"last_seen": "2026-12-31"
+},
+"role:hupo|staff platform engineer": {
+"first_seen": "2026-12-31T20:51:49Z",
 "last_seen": "2026-12-31"
 },
 "role:huzzle|senior devops engineer": {
@@ -19438,6 +19466,10 @@
 "role:nvidia|senior infrastructure engineer infrastructure security and core services": {
 "first_seen": "2026-10-11T22:20:38Z",
 "last_seen": "2026-12-01"
+},
+"role:nvidia|senior infrastructure engineer kubernetes platform eda": {
+"first_seen": "2026-12-31T20:51:49Z",
+"last_seen": "2026-12-31"
 },
 "role:nvidia|senior infrastructure security engineer eda clusters": {
 "first_seen": "2026-10-21T05:37:26Z",
@@ -22889,7 +22921,7 @@
 },
 "role:sparq|senior azure devops engineer": {
 "first_seen": "2026-12-29T07:52:53Z",
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-31"
 },
 "role:spear|horizon infrastructure engineer senior": {
 "first_seen": "2026-10-11T23:44:47Z",
@@ -23177,6 +23209,10 @@
 },
 "role:techstarsgroup|senior platform engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
+"last_seen": "2026-12-31"
+},
+"role:tekion|senior product learning expert automotive retail crm training": {
+"first_seen": "2026-12-31T20:51:49Z",
 "last_seen": "2026-12-31"
 },
 "role:teleport|site reliability engineer forward deployed": {
@@ -24139,6 +24175,10 @@
 "first_seen": "2026-12-31T07:37:10Z",
 "last_seen": "2026-12-31"
 },
+"role:wintermeyerventures|staff software engineer infrastructure": {
+"first_seen": "2026-12-31T20:51:49Z",
+"last_seen": "2026-12-31"
+},
 "role:wix|site reliability engineer deviantart": {
 "first_seen": "2026-10-12T06:49:27Z",
 "last_seen": "2026-12-18"
@@ -24977,6 +25017,14 @@
 },
 "weworkremotely:mercury-senior-software-engineer-sre?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
 "first_seen": "2026-12-08T11:33:58Z",
+"last_seen": "2026-12-31"
+},
+"weworkremotely:nvidia-senior-infrastructure-engineer-kubernetes-platform-eda?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+"first_seen": "2026-12-31T20:51:49Z",
+"last_seen": "2026-12-31"
+},
+"weworkremotely:nvidia-senior-performance-engineer-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+"first_seen": "2026-12-31T20:51:49Z",
 "last_seen": "2026-12-31"
 },
 "weworkremotely:nvidia-senior-production-engineer-object-store-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
