@@ -435,6 +435,10 @@
 "first_seen": "2026-11-11T21:19:20Z",
 "last_seen": "2026-11-24"
 },
+"himalayas:https://himalayas.app/companies/cracker-barrel-old-country-store/jobs/intermediate-salesforce-administrator": {
+"first_seen": "2027-01-01T21:17:06Z",
+"last_seen": "2027-01-01"
+},
 "himalayas:https://himalayas.app/companies/crosscountry-consulting/jobs/salesforce-developer": {
 "first_seen": "2026-10-11T22:45:08Z",
 "last_seen": "2026-12-01"
@@ -1217,7 +1221,7 @@
 },
 "himalayas:https://himalayas.app/companies/steampunk/jobs/senior-salesforce-marketing-cloud-developer": {
 "first_seen": "2026-11-02T07:16:35Z",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 "himalayas:https://himalayas.app/companies/tcp-software/jobs/senior-salesforce-administrator": {
 "first_seen": "2026-11-01T07:07:24Z",
@@ -2154,6 +2158,10 @@
 "role:counciladvisors|council advisors senior salesforce developer administrator": {
 "first_seen": "2026-11-11T21:19:20Z",
 "last_seen": "2026-11-24"
+},
+"role:crackerbarreloldcountrystore|intermediate salesforce administrator": {
+"first_seen": "2027-01-01T21:17:06Z",
+"last_seen": "2027-01-01"
 },
 "role:crosscountryconsulting|salesforce developer": {
 "first_seen": "2026-10-11T22:45:08Z",
@@ -3317,7 +3325,7 @@
 },
 "role:steampunk|senior salesforce marketing cloud developer": {
 "first_seen": "2026-11-02T07:16:35Z",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 "role:tcpsoftware|senior salesforce administrator": {
 "first_seen": "2026-11-01T07:07:24Z",
