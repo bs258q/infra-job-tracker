@@ -5255,6 +5255,10 @@
 "first_seen": "2026-11-26T22:59:46Z",
 "last_seen": "2027-01-02"
 },
+"himalayas:https://himalayas.app/companies/akido-labs/jobs/senior-platform-engineer": {
+"first_seen": "2027-01-02T19:18:58Z",
+"last_seen": "2027-01-02"
+},
 "himalayas:https://himalayas.app/companies/akuna-capital/jobs/platform-engineer": {
 "first_seen": "2026-10-12T22:02:31Z",
 "last_seen": "2026-12-16"
@@ -5507,6 +5511,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-23"
 },
+"himalayas:https://himalayas.app/companies/arka-group-lp/jobs/senior-mlops-platform-engineer-s": {
+"first_seen": "2027-01-02T19:18:58Z",
+"last_seen": "2027-01-02"
+},
 "himalayas:https://himalayas.app/companies/armada/jobs/infrastructure-lead-dod-dow": {
 "first_seen": "2026-10-28T06:32:39Z",
 "last_seen": "2027-01-02"
@@ -5521,6 +5529,10 @@
 },
 "himalayas:https://himalayas.app/companies/ascending/jobs/sme-senior-kubernetes-architecture-engineer": {
 "first_seen": "2026-10-11T23:44:47Z",
+"last_seen": "2027-01-02"
+},
+"himalayas:https://himalayas.app/companies/assemblyai/jobs/senior-research-engineer-pre-training": {
+"first_seen": "2027-01-02T19:18:58Z",
 "last_seen": "2027-01-02"
 },
 "himalayas:https://himalayas.app/companies/astreya/jobs/ai-infrastructure-dc-design-engineer-iii": {
@@ -6494,6 +6506,10 @@
 "himalayas:https://himalayas.app/companies/democratic-national-committee/jobs/infrastructure-security-engineer": {
 "first_seen": "2026-11-20T21:51:00Z",
 "last_seen": "2026-12-07"
+},
+"himalayas:https://himalayas.app/companies/devry-university/jobs/ai-platform-engineer": {
+"first_seen": "2027-01-02T19:18:58Z",
+"last_seen": "2027-01-02"
 },
 "himalayas:https://himalayas.app/companies/dimensional-fund-advisors/jobs/senior-database-platform-engineer-5593893286": {
 "first_seen": "2026-11-21T08:00:55Z",
@@ -7833,7 +7849,7 @@
 },
 "himalayas:https://himalayas.app/companies/loopreturns/jobs/senior-platform-engineer": {
 "first_seen": "2026-10-31T06:32:23Z",
-"last_seen": "2027-01-01"
+"last_seen": "2027-01-02"
 },
 "himalayas:https://himalayas.app/companies/loti-ai-inc/jobs/staff-platform-engineer": {
 "first_seen": "2026-11-01T18:50:49Z",
@@ -7881,7 +7897,7 @@
 },
 "himalayas:https://himalayas.app/companies/mantech/jobs/additive-manufacturing-fleet-liaison": {
 "first_seen": "2026-12-18T18:44:48Z",
-"last_seen": "2027-01-01"
+"last_seen": "2027-01-02"
 },
 "himalayas:https://himalayas.app/companies/mantech/jobs/network-infrastructure-engineer": {
 "first_seen": "2026-12-13T05:35:58Z",
@@ -8217,7 +8233,7 @@
 },
 "himalayas:https://himalayas.app/companies/nationwide-it-services/jobs/senior-linux-systems-engineer-infrastructure-operations": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-07"
+"last_seen": "2027-01-02"
 },
 "himalayas:https://himalayas.app/companies/nava/jobs/senior-security-engineer-isso-infrastructure": {
 "first_seen": "2026-12-29T07:52:53Z",
@@ -9165,7 +9181,7 @@
 },
 "himalayas:https://himalayas.app/companies/rew-technology/jobs/middle-devops-engineer-gcp-migration-7755615562": {
 "first_seen": "2026-12-09T12:15:12Z",
-"last_seen": "2027-01-01"
+"last_seen": "2027-01-02"
 },
 "himalayas:https://himalayas.app/companies/rew-technology/jobs/principal-architect-hpc-ai-nvidia-ecosystem": {
 "first_seen": "2026-12-08T03:27:50Z",
@@ -9178,6 +9194,10 @@
 "himalayas:https://himalayas.app/companies/righteye/jobs/platform-engineer": {
 "first_seen": "2026-11-05T07:39:54Z",
 "last_seen": "2026-12-22"
+},
+"himalayas:https://himalayas.app/companies/righteye/jobs/principal-platform-engineer": {
+"first_seen": "2027-01-02T19:18:58Z",
+"last_seen": "2027-01-02"
 },
 "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/advanced-sciences-phd-expert-ai-training-evaluation": {
 "first_seen": "2026-11-30T09:23:52Z",
@@ -9341,11 +9361,11 @@
 },
 "himalayas:https://himalayas.app/companies/sentinelone/jobs/staff-ai-platform-engineer-infrastructure-services-6267004392": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-02"
 },
 "himalayas:https://himalayas.app/companies/sentinelone/jobs/staff-site-reliability-engineer-government": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-02"
 },
 "himalayas:https://himalayas.app/companies/sequoia-connect/jobs/aws-devops": {
 "first_seen": "2026-11-01T18:50:49Z",
@@ -10865,6 +10885,18 @@
 },
 "jobicy:174490": {
 "first_seen": "2027-01-02T07:25:46Z",
+"last_seen": "2027-01-02"
+},
+"jobicy:174635": {
+"first_seen": "2027-01-02T19:18:58Z",
+"last_seen": "2027-01-02"
+},
+"jobicy:174674": {
+"first_seen": "2027-01-02T19:18:58Z",
+"last_seen": "2027-01-02"
+},
+"jobicy:174694": {
+"first_seen": "2027-01-02T19:18:58Z",
 "last_seen": "2027-01-02"
 },
 "lever:zoox:17553007-7510-462d-b51f-be00606f7265": {
@@ -12483,6 +12515,10 @@
 "first_seen": "2026-11-26T22:59:46Z",
 "last_seen": "2027-01-02"
 },
+"role:akido|senior platform engineer": {
+"first_seen": "2027-01-02T19:18:58Z",
+"last_seen": "2027-01-02"
+},
 "role:akunacapital|platform engineer": {
 "first_seen": "2026-10-12T22:02:31Z",
 "last_seen": "2026-12-16"
@@ -13299,6 +13335,10 @@
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-23"
 },
+"role:arkagrouplp|senior mlops platform engineer s": {
+"first_seen": "2027-01-02T19:18:58Z",
+"last_seen": "2027-01-02"
+},
 "role:armada|federal infrastructure lead dod dow": {
 "first_seen": "2026-12-02T22:25:05Z",
 "last_seen": "2026-12-04"
@@ -13322,6 +13362,10 @@
 "role:ashby|staff platform engineer": {
 "first_seen": "2026-10-29T19:29:47Z",
 "last_seen": "2026-12-05"
+},
+"role:assemblyai|senior research engineer pre training": {
+"first_seen": "2027-01-02T19:18:58Z",
+"last_seen": "2027-01-02"
 },
 "role:astreya|ai infrastructure dc design engineer 3": {
 "first_seen": "2026-11-01T18:50:49Z",
@@ -15287,6 +15331,10 @@
 "first_seen": "2026-11-02T22:42:24Z",
 "last_seen": "2026-11-18"
 },
+"role:devryuniversity|ai platform engineer": {
+"first_seen": "2027-01-02T19:18:58Z",
+"last_seen": "2027-01-02"
+},
 "role:digitalocean|staff engineer inference optimizations": {
 "first_seen": "2026-10-11T23:44:47Z",
 "last_seen": "2026-12-02"
@@ -15457,7 +15505,7 @@
 },
 "role:doximity|senior software engineer data platform": {
 "first_seen": "2026-11-22T20:44:48Z",
-"last_seen": "2026-12-22"
+"last_seen": "2027-01-02"
 },
 "role:draftkings|database reliability engineer": {
 "first_seen": "2026-12-13T05:35:58Z",
@@ -17889,7 +17937,7 @@
 },
 "role:loop|senior platform engineer": {
 "first_seen": "2026-10-31T06:32:23Z",
-"last_seen": "2027-01-01"
+"last_seen": "2027-01-02"
 },
 "role:loti|staff platform engineer": {
 "first_seen": "2026-11-01T18:50:49Z",
@@ -17973,7 +18021,7 @@
 },
 "role:mantech|additive manufacturing fleet liaison": {
 "first_seen": "2026-12-18T18:44:48Z",
-"last_seen": "2027-01-01"
+"last_seen": "2027-01-02"
 },
 "role:mantech|devops engineer": {
 "first_seen": "2026-12-01T04:37:50Z",
@@ -18465,7 +18513,7 @@
 },
 "role:nationwideitservices|senior linux systems engineer infrastructure and operations": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-07"
+"last_seen": "2027-01-02"
 },
 "role:nava|senior security engineer isso infrastructure": {
 "first_seen": "2026-12-29T07:52:53Z",
@@ -21381,7 +21429,7 @@
 },
 "role:rew|middle devops engineer gcp migration": {
 "first_seen": "2026-12-09T12:15:12Z",
-"last_seen": "2027-01-01"
+"last_seen": "2027-01-02"
 },
 "role:rew|principal architect hpc and ai nvidia ecosystem": {
 "first_seen": "2026-12-08T03:27:50Z",
@@ -21394,6 +21442,10 @@
 "role:righteye|platform engineer": {
 "first_seen": "2026-11-05T07:39:54Z",
 "last_seen": "2026-12-22"
+},
+"role:righteye|principal platform engineer": {
+"first_seen": "2027-01-02T19:18:58Z",
+"last_seen": "2027-01-02"
 },
 "role:rise8|platform engineer 3": {
 "first_seen": "2026-10-28T19:26:30Z",
@@ -22081,11 +22133,11 @@
 },
 "role:sentinelone|staff ai platform engineer infrastructure services": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-02"
 },
 "role:sentinelone|staff site reliability engineer government": {
 "first_seen": "2026-10-11T23:44:47Z",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-02"
 },
 "role:sequoiaconnect|aws devops": {
 "first_seen": "2026-11-01T18:50:49Z",
@@ -23301,6 +23353,10 @@
 },
 "role:trm|senior software engineer data infrastructure rdbms": {
 "first_seen": "2026-11-26T22:59:46Z",
+"last_seen": "2027-01-02"
+},
+"role:trm|senior staff threat intelligence engagement lead critical infrastructure": {
+"first_seen": "2027-01-02T19:18:58Z",
 "last_seen": "2027-01-02"
 },
 "role:trm|staff infrastructure engineer": {
